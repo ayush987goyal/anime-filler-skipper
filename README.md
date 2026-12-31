@@ -4,7 +4,7 @@ Automatically skip **pure filler** anime episodes on Crunchyroll in **one hop** 
 
 Built from one zero-dependency modular codebase targeting:
 - **Chrome / Brave / Edge** (Manifest V3 Extension)
-- **Firefox** (Manifest V3 Extension, Firefox 140+)
+- **Firefox** (Manifest V3 Extension, Firefox 142+)
 - **Tampermonkey / Violentmonkey** (single-file `.user.js` userscript)
 
 ---
@@ -31,7 +31,7 @@ Download the ready-to-use files directly from the [**Latest GitHub Release**](ht
 3. Click **Load unpacked** and select the unzipped folder.
 4. Open any anime episode on Crunchyroll!
 
-### Firefox (MV3 Extension, Firefox 140+)
+### Firefox (MV3 Extension, Firefox 142+)
 1. Download [**`anime-filler-skipper-firefox.zip`**](https://github.com/ayush987goyal/anime-filler-skipper/releases/latest/download/anime-filler-skipper-firefox.zip) and unzip it.
 2. Open `about:debugging#/runtime/this-firefox` → **Load Temporary Add-on…** → select `manifest.json` from the unzipped folder.
 *(Temporary add-ons reset when Firefox restarts unless self-signed as an unlisted add-on on AMO.)*
