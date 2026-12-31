@@ -116,8 +116,21 @@ function buildUserscript() {
     'utf8'
   );
 
-  // In Tampermonkey, run the passive main-world hook on `unsafeWindow` (page window)
-  const mainWorldPrefix = `  // --- Inline Crunchyroll passive fetch/route hook on page window ---\n  (function (window) {\n${mainWorldRaw}\n  })(typeof unsafeWindow !== 'undefined' ? unsafeWindow : window);`;
+  // Capture unpatched fetch inside this private IIFE closure BEFORE patching page fetch,
+  // so adapter.js's cmsGetJson never self-intercepts when unsafeWindow shares window.fetch.
+  const mainWorldPrefix = [
+    `  const __AFS_PAGE_WINDOW__ = typeof unsafeWindow !== 'undefined' ? unsafeWindow : window;`,
+    `  const __AFS_UNPATCHED_FETCH__ =`,
+    `    typeof window.fetch === 'function'`,
+    `      ? window.fetch.bind(window)`,
+    `      : typeof __AFS_PAGE_WINDOW__.fetch === 'function'`,
+    `        ? __AFS_PAGE_WINDOW__.fetch.bind(__AFS_PAGE_WINDOW__)`,
+    `        : null;`,
+    `  // --- Inline Crunchyroll passive fetch/route hook on page window ---`,
+    `  (function (window) {`,
+    mainWorldRaw,
+    `  })(__AFS_PAGE_WINDOW__);`,
+  ].join('\n');
 
   const releaseScriptUrl =
     'https://github.com/ayush987goyal/anime-filler-skipper/releases/latest/download/anime-filler-skipper.user.js';

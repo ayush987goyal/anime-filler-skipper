@@ -38,7 +38,8 @@ function fetchJsonViaGM(url) {
       });
       return;
     }
-    fetch(url)
+    const baseFetch = typeof __AFS_UNPATCHED_FETCH__ === 'function' ? __AFS_UNPATCHED_FETCH__ : fetch;
+    baseFetch(url)
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
       .then(resolve, reject);
   });
@@ -54,6 +55,7 @@ const dataClient = createDataClient({
 const controller = createCrunchyrollController({
   storage,
   dataClient,
+  fetchImpl: typeof __AFS_UNPATCHED_FETCH__ === 'function' ? __AFS_UNPATCHED_FETCH__ : null,
 });
 
 if (typeof GM_registerMenuCommand === 'function') {
