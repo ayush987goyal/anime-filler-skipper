@@ -19,7 +19,11 @@ import {
   isSeriesAutoSkipEnabled,
   shouldSkipType,
 } from '../../core/filler-engine.js';
-import { resolveAbsoluteEpisode, resolveAflSlug } from '../../core/episode-matcher.js';
+import {
+  findTargetEpisodeInSeasons,
+  resolveAbsoluteEpisode,
+  resolveAflSlug,
+} from '../../core/episode-matcher.js';
 import {
   SESSION_CHAIN_KEY,
   SESSION_TOAST_KEY,
@@ -77,6 +81,30 @@ export function normalizeCmsEpisode(raw) {
   };
 }
 
+const STATUS_COMPARE_KEYS = [
+  'state',
+  'episodeId',
+  'seriesId',
+  'seriesTitle',
+  'rawEpisodeNumber',
+  'absoluteEpisodeNumber',
+  'aflSlug',
+  'matchSource',
+  'episodeType',
+  'verified',
+  'verifyReason',
+  'detectionMode',
+  'autoSkipEnabledForShow',
+];
+
+export function isStatusSemanticallyEqual(a, b) {
+  if (!a || !b) return false;
+  for (const key of STATUS_COMPARE_KEYS) {
+    if (a[key] !== b[key]) return false;
+  }
+  return true;
+}
+
 export function createCrunchyrollController({
   storage,
   dataClient,
@@ -89,7 +117,6 @@ export function createCrunchyrollController({
       : typeof window !== 'undefined' && typeof window.fetch === 'function'
         ? window.fetch.bind(window)
         : (...args) => fetch(...args);
-
   let capturedAuthHeader = null;
   const episodeMetaCache = new Map(); // episodeId -> normalized episode
   const seriesSeasonsCache = new Map(); // `${seriesId}|${audioLocale}` -> orderedSeasons[]
@@ -100,6 +127,7 @@ export function createCrunchyrollController({
   let lastSkippedDomSignature = null;
   let lastSkipAt = 0;
   let evaluatedSafeEpisodeId = null;
+  let lastEmittedStatus = null;
 
   let currentStatus = {
     state: 'idle',
@@ -120,12 +148,21 @@ export function createCrunchyrollController({
   };
 
   function publishStatus(patch) {
-    currentStatus = {
+    const nextStatus = {
       ...currentStatus,
       ...patch,
       url: window.location.href,
+    };
+    const changed = !lastEmittedStatus || !isStatusSemanticallyEqual(lastEmittedStatus, nextStatus);
+    if (!changed) {
+      currentStatus = { ...currentStatus, url: nextStatus.url };
+      return;
+    }
+    currentStatus = {
+      ...nextStatus,
       updatedAt: new Date().toISOString(),
     };
+    lastEmittedStatus = currentStatus;
     if (typeof onStatusChange === 'function') {
       try {
         onStatusChange(currentStatus);
@@ -257,32 +294,6 @@ export function createCrunchyrollController({
       seriesSeasonsCache.set(cacheKey, orderedSeasons);
     }
     return orderedSeasons;
-  }
-
-  /**
-   * Build a map of absoluteEpisodeNumber -> Crunchyroll episode object for 1-hop jumping.
-   */
-  function findTargetEpisodeInSeasons(orderedSeasons, currentMeta, targetAbsoluteEp, showDetails) {
-    // Pass 1: direct match by episodeNumber when numbering is continuous
-    for (const season of orderedSeasons) {
-      for (const ep of season.episodes) {
-        if (ep.episodeNumber === targetAbsoluteEp) {
-          // Verify if this season uses reset numbering: only direct-match when continuous or season 1
-          const res = resolveAbsoluteEpisode({ currentMeta: ep, orderedSeasons, showDetails });
-          if (res.epNum === targetAbsoluteEp) return ep;
-        }
-      }
-    }
-
-    // Pass 2: walk every episode across seasons using resolveAbsoluteEpisode (handles S2 E1 resets!)
-    for (const season of orderedSeasons) {
-      for (const ep of season.episodes) {
-        const res = resolveAbsoluteEpisode({ currentMeta: ep, orderedSeasons, showDetails });
-        if (res.epNum === targetAbsoluteEp) return ep;
-      }
-    }
-
-    return null;
   }
 
   function getDomSignature() {
@@ -601,7 +612,11 @@ export function createCrunchyrollController({
 
       // 1-hop instant CMS jump directly to the next canon/mixed episode!
       if (block.nextWatchableEp && orderedSeasons.length > 0) {
-        const target = findTargetEpisodeInSeasons(orderedSeasons, meta, block.nextWatchableEp, showDetails);
+        const target = findTargetEpisodeInSeasons({
+          orderedSeasons,
+          targetAbsoluteEp: block.nextWatchableEp,
+          showDetails,
+        });
         if (target && target.id && target.id !== episodeId) {
           writeSessionJson(SESSION_CHAIN_KEY, null);
           writeSessionJson(SESSION_TOAST_KEY, {

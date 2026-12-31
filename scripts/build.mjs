@@ -54,8 +54,8 @@ function bundleLocalEsm(entryFile, { prefixCode = '', banner = '' } = {}) {
   walk(entryFile);
 
   const injectedData = [
-    `  const __AFS_BUNDLED_INDEX__ = ${JSON.stringify(bundledIndex)};`,
-    `  const __AFS_BUNDLED_MAPPINGS__ = ${JSON.stringify(bundledMappings)};`,
+    `  const __AFS_GET_BUNDLED_INDEX__ = (() => { let v; return () => (v ??= JSON.parse(${JSON.stringify(JSON.stringify(bundledIndex))})); })();`,
+    `  const __AFS_GET_BUNDLED_MAPPINGS__ = (() => { let v; return () => (v ??= JSON.parse(${JSON.stringify(JSON.stringify(bundledMappings))})); })();`,
   ].join('\n');
 
   const body = [injectedData, prefixCode, ...ordered].filter(Boolean).join('\n\n');
@@ -116,9 +116,16 @@ function buildUserscript() {
     'utf8'
   );
 
-  // Capture unpatched fetch inside this private IIFE closure BEFORE patching page fetch,
-  // so adapter.js's cmsGetJson never self-intercepts when unsafeWindow shares window.fetch.
+  // Defense-in-depth top-frame guard + capture unpatched fetch inside this private IIFE
+  // closure BEFORE patching page fetch, so adapter.js's cmsGetJson never self-intercepts
+  // when unsafeWindow shares window.fetch.
   const mainWorldPrefix = [
+    `  // Defense-in-depth top-frame guard alongside @noframes`,
+    `  try {`,
+    `    if (typeof window !== 'undefined' && window.self !== window.top) return;`,
+    `  } catch (_) {`,
+    `    return;`,
+    `  }`,
     `  const __AFS_PAGE_WINDOW__ = typeof unsafeWindow !== 'undefined' ? unsafeWindow : window;`,
     `  const __AFS_UNPATCHED_FETCH__ =`,
     `    typeof window.fetch === 'function'`,
@@ -148,6 +155,7 @@ function buildUserscript() {
 // @updateURL    ${releaseScriptUrl}
 // @match        https://www.crunchyroll.com/*
 // @run-at       document-start
+// @noframes
 // @connect      cdn.jsdelivr.net
 // @grant        unsafeWindow
 // @grant        GM_getValue

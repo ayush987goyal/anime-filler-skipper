@@ -58,6 +58,10 @@ export function createDataClient({
       return stored.value;
     }
 
+    if (typeof fallbackValue === 'function') {
+      return fallbackValue() || null;
+    }
+
     return fallbackValue || null;
   }
 
