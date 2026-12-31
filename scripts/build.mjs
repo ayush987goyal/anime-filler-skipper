@@ -54,8 +54,8 @@ function bundleLocalEsm(entryFile, { prefixCode = '', banner = '' } = {}) {
   walk(entryFile);
 
   const injectedData = [
-    `  const __AFS_BUNDLED_INDEX__ = ${JSON.stringify(bundledIndex)};`,
-    `  const __AFS_BUNDLED_MAPPINGS__ = ${JSON.stringify(bundledMappings)};`,
+    `  const __AFS_GET_BUNDLED_INDEX__ = (() => { let v; return () => (v ??= JSON.parse(${JSON.stringify(JSON.stringify(bundledIndex))})); })();`,
+    `  const __AFS_GET_BUNDLED_MAPPINGS__ = (() => { let v; return () => (v ??= JSON.parse(${JSON.stringify(JSON.stringify(bundledMappings))})); })();`,
   ].join('\n');
 
   const body = [injectedData, prefixCode, ...ordered].filter(Boolean).join('\n\n');
@@ -117,7 +117,16 @@ function buildUserscript() {
   );
 
   // In Tampermonkey, run the passive main-world hook on `unsafeWindow` (page window)
-  const mainWorldPrefix = `  // --- Inline Crunchyroll passive fetch/route hook on page window ---\n  (function (window) {\n${mainWorldRaw}\n  })(typeof unsafeWindow !== 'undefined' ? unsafeWindow : window);`;
+  const mainWorldPrefix = [
+    `  // Defense-in-depth top-frame guard alongside @noframes`,
+    `  try {`,
+    `    if (typeof window !== 'undefined' && window.self !== window.top) return;`,
+    `  } catch (_) {`,
+    `    return;`,
+    `  }`,
+    `  // --- Inline Crunchyroll passive fetch/route hook on page window ---`,
+    `  (function (window) {\n${mainWorldRaw}\n  })(typeof unsafeWindow !== 'undefined' ? unsafeWindow : window);`,
+  ].join('\n');
 
   const releaseScriptUrl =
     'https://github.com/ayush987goyal/anime-filler-skipper/releases/latest/download/anime-filler-skipper.user.js';
@@ -135,6 +144,7 @@ function buildUserscript() {
 // @updateURL    ${releaseScriptUrl}
 // @match        https://www.crunchyroll.com/*
 // @run-at       document-start
+// @noframes
 // @connect      cdn.jsdelivr.net
 // @grant        unsafeWindow
 // @grant        GM_getValue

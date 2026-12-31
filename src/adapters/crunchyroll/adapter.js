@@ -77,6 +77,30 @@ export function normalizeCmsEpisode(raw) {
   };
 }
 
+const STATUS_COMPARE_KEYS = [
+  'state',
+  'episodeId',
+  'seriesId',
+  'seriesTitle',
+  'rawEpisodeNumber',
+  'absoluteEpisodeNumber',
+  'aflSlug',
+  'matchSource',
+  'episodeType',
+  'verified',
+  'verifyReason',
+  'detectionMode',
+  'autoSkipEnabledForShow',
+];
+
+export function isStatusSemanticallyEqual(a, b) {
+  if (!a || !b) return false;
+  for (const key of STATUS_COMPARE_KEYS) {
+    if (a[key] !== b[key]) return false;
+  }
+  return true;
+}
+
 export function createCrunchyrollController({ storage, dataClient, onStatusChange = null }) {
   let capturedAuthHeader = null;
   const episodeMetaCache = new Map(); // episodeId -> normalized episode
@@ -88,6 +112,7 @@ export function createCrunchyrollController({ storage, dataClient, onStatusChang
   let lastSkippedDomSignature = null;
   let lastSkipAt = 0;
   let evaluatedSafeEpisodeId = null;
+  let lastEmittedStatus = null;
 
   let currentStatus = {
     state: 'idle',
@@ -108,12 +133,21 @@ export function createCrunchyrollController({ storage, dataClient, onStatusChang
   };
 
   function publishStatus(patch) {
-    currentStatus = {
+    const nextStatus = {
       ...currentStatus,
       ...patch,
       url: window.location.href,
+    };
+    const changed = !lastEmittedStatus || !isStatusSemanticallyEqual(lastEmittedStatus, nextStatus);
+    if (!changed) {
+      currentStatus = { ...currentStatus, url: nextStatus.url };
+      return;
+    }
+    currentStatus = {
+      ...nextStatus,
       updatedAt: new Date().toISOString(),
     };
+    lastEmittedStatus = currentStatus;
     if (typeof onStatusChange === 'function') {
       try {
         onStatusChange(currentStatus);

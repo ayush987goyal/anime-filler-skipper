@@ -8,7 +8,7 @@ import {
   clearSessionAllowlist,
   createExtensionStorage,
 } from '../core/storage.js';
-import { createCrunchyrollController } from '../adapters/crunchyroll/adapter.js';
+import { createCrunchyrollController, getWatchEpisodeId } from '../adapters/crunchyroll/adapter.js';
 
 const extApi = typeof browser !== 'undefined' ? browser : chrome;
 
@@ -23,24 +23,50 @@ async function fetchJsonViaBackground(url) {
 const dataClient = createDataClient({
   storage,
   fetchJson: fetchJsonViaBackground,
-  bundledIndex: typeof __AFS_BUNDLED_INDEX__ !== 'undefined' ? __AFS_BUNDLED_INDEX__ : null,
-  bundledMappings: typeof __AFS_BUNDLED_MAPPINGS__ !== 'undefined' ? __AFS_BUNDLED_MAPPINGS__ : null,
+  bundledIndex:
+    typeof __AFS_GET_BUNDLED_INDEX__ === 'function'
+      ? __AFS_GET_BUNDLED_INDEX__
+      : typeof __AFS_BUNDLED_INDEX__ !== 'undefined'
+        ? __AFS_BUNDLED_INDEX__
+        : null,
+  bundledMappings:
+    typeof __AFS_GET_BUNDLED_MAPPINGS__ === 'function'
+      ? __AFS_GET_BUNDLED_MAPPINGS__
+      : typeof __AFS_BUNDLED_MAPPINGS__ !== 'undefined'
+        ? __AFS_BUNDLED_MAPPINGS__
+        : null,
 });
 
 const controller = createCrunchyrollController({
   storage,
   dataClient,
-  onStatusChange: (status) => {
-    try {
-      extApi.runtime.sendMessage({ type: 'AFS_REPORT_STATUS', status }).catch(() => {});
-    } catch (_) {}
-  },
 });
+
+let pendingVisibilityReevaluate = false;
+
+function scheduleSettingsReevaluate() {
+  if (!getWatchEpisodeId(window.location.pathname)) return;
+  if (document.hidden) {
+    if (pendingVisibilityReevaluate) return;
+    pendingVisibilityReevaluate = true;
+    const onVisible = () => {
+      if (document.hidden) return;
+      pendingVisibilityReevaluate = false;
+      document.removeEventListener('visibilitychange', onVisible);
+      if (getWatchEpisodeId(window.location.pathname)) {
+        controller.reevaluate();
+      }
+    };
+    document.addEventListener('visibilitychange', onVisible);
+    return;
+  }
+  controller.reevaluate();
+}
 
 if (extApi.storage && extApi.storage.onChanged) {
   extApi.storage.onChanged.addListener((changes, area) => {
     if (area === 'local' && changes.afs_settings_v1) {
-      controller.reevaluate();
+      scheduleSettingsReevaluate();
     }
   });
 }

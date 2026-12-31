@@ -47,8 +47,18 @@ function fetchJsonViaGM(url) {
 const dataClient = createDataClient({
   storage,
   fetchJson: fetchJsonViaGM,
-  bundledIndex: typeof __AFS_BUNDLED_INDEX__ !== 'undefined' ? __AFS_BUNDLED_INDEX__ : null,
-  bundledMappings: typeof __AFS_BUNDLED_MAPPINGS__ !== 'undefined' ? __AFS_BUNDLED_MAPPINGS__ : null,
+  bundledIndex:
+    typeof __AFS_GET_BUNDLED_INDEX__ === 'function'
+      ? __AFS_GET_BUNDLED_INDEX__
+      : typeof __AFS_BUNDLED_INDEX__ !== 'undefined'
+        ? __AFS_BUNDLED_INDEX__
+        : null,
+  bundledMappings:
+    typeof __AFS_GET_BUNDLED_MAPPINGS__ === 'function'
+      ? __AFS_GET_BUNDLED_MAPPINGS__
+      : typeof __AFS_BUNDLED_MAPPINGS__ !== 'undefined'
+        ? __AFS_BUNDLED_MAPPINGS__
+        : null,
 });
 
 const controller = createCrunchyrollController({
