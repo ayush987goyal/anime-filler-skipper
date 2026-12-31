@@ -7,6 +7,7 @@ import { createDataClient } from '../core/data-client.js';
 import {
   clearSessionAllowlist,
   createExtensionStorage,
+  invalidateSettingsCache,
 } from '../core/storage.js';
 import { createCrunchyrollController } from '../adapters/crunchyroll/adapter.js';
 
@@ -14,14 +15,78 @@ const extApi = typeof browser !== 'undefined' ? browser : chrome;
 
 const storage = createExtensionStorage(extApi);
 
-async function fetchJsonViaBackground(url) {
-  const res = await extApi.runtime.sendMessage({ type: 'AFS_FETCH_JSON', url });
-  if (res && res.ok) return res.data;
-  throw new Error(res?.error || `HTTP ${res?.status || 'error'}`);
+function createBackgroundCacheBridge(api) {
+  const persistedByBg = new Map();
+  const persistedNotFoundByBg = new Set();
+
+  async function fetchJson(url, meta = {}) {
+    const res = await api.runtime.sendMessage({
+      type: 'AFS_FETCH_JSON',
+      url,
+      cacheKey: meta?.cacheKey || null,
+      ttlMs: typeof meta?.ttlMs === 'number' ? meta.ttlMs : 0,
+    });
+    if (res && res.ok) {
+      if (res.persisted && meta?.cacheKey && res.data && typeof res.data === 'object') {
+        persistedByBg.set(meta.cacheKey, res.data);
+      }
+      return res.data;
+    }
+    if (res?.persistedNotFound && meta?.cacheKey) {
+      persistedNotFoundByBg.add(meta.cacheKey);
+    }
+    const err = new Error(res?.error || `HTTP ${res?.status || 'error'}`);
+    if (res?.status) err.status = res.status;
+    throw err;
+  }
+
+  const cacheStorage = {
+    managesLru: true,
+    async get(key, fallback = null) {
+      try {
+        const res = await api.runtime.sendMessage({ type: 'AFS_CACHE_GET', key });
+        return res && res.ok && res.value !== undefined && res.value !== null ? res.value : fallback;
+      } catch (_) {
+        return fallback;
+      }
+    },
+    async set(key, value) {
+      if (value && value.value && persistedByBg.get(key) === value.value) {
+        persistedByBg.delete(key);
+        return;
+      }
+      if (value && value.notFound && persistedNotFoundByBg.has(key)) {
+        persistedNotFoundByBg.delete(key);
+        return;
+      }
+      try {
+        await api.runtime.sendMessage({ type: 'AFS_CACHE_SET', key, value });
+      } catch (_) {}
+    },
+    async remove(key) {
+      persistedByBg.delete(key);
+      persistedNotFoundByBg.delete(key);
+      try {
+        await api.runtime.sendMessage({ type: 'AFS_CACHE_REMOVE', key });
+      } catch (_) {}
+    },
+    async clear() {
+      persistedByBg.clear();
+      persistedNotFoundByBg.clear();
+      try {
+        await api.runtime.sendMessage({ type: 'AFS_CACHE_CLEAR' });
+      } catch (_) {}
+    },
+  };
+
+  return { fetchJson, cacheStorage };
 }
+
+const { fetchJson: fetchJsonViaBackground, cacheStorage } = createBackgroundCacheBridge(extApi);
 
 const dataClient = createDataClient({
   storage,
+  cacheStorage,
   fetchJson: fetchJsonViaBackground,
   bundledIndex: typeof __AFS_BUNDLED_INDEX__ !== 'undefined' ? __AFS_BUNDLED_INDEX__ : null,
   bundledMappings: typeof __AFS_BUNDLED_MAPPINGS__ !== 'undefined' ? __AFS_BUNDLED_MAPPINGS__ : null,
@@ -40,6 +105,7 @@ const controller = createCrunchyrollController({
 if (extApi.storage && extApi.storage.onChanged) {
   extApi.storage.onChanged.addListener((changes, area) => {
     if (area === 'local' && changes.afs_settings_v1) {
+      invalidateSettingsCache(storage, changes.afs_settings_v1.newValue);
       controller.reevaluate();
     }
   });
@@ -53,6 +119,7 @@ if (extApi.runtime && extApi.runtime.onMessage) {
       return false;
     }
     if (msg.type === 'AFS_REEVALUATE') {
+      invalidateSettingsCache(storage);
       controller.reevaluate();
       sendResponse({ ok: true });
       return false;

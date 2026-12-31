@@ -6,43 +6,19 @@
 import { WATCH_MODES } from '../core/filler-engine.js';
 import { createDataClient } from '../core/data-client.js';
 import {
+  SETTINGS_STORAGE_KEY,
   clearSessionAllowlist,
   createUserscriptStorage,
+  invalidateSettingsCache,
   loadSettings,
   saveSettings,
 } from '../core/storage.js';
+import { createUserscriptFetcher } from './network.js';
 import { createCrunchyrollController } from '../adapters/crunchyroll/adapter.js';
 import { showToast } from '../ui/toast.js';
 
 const storage = createUserscriptStorage();
-
-function fetchJsonViaGM(url) {
-  return new Promise((resolve, reject) => {
-    if (typeof GM_xmlhttpRequest === 'function') {
-      GM_xmlhttpRequest({
-        method: 'GET',
-        url,
-        headers: { Accept: 'application/json' },
-        onload: (res) => {
-          if (res.status >= 200 && res.status < 300) {
-            try {
-              resolve(JSON.parse(res.responseText));
-            } catch (err) {
-              reject(err);
-            }
-          } else {
-            reject(new Error(`HTTP ${res.status}`));
-          }
-        },
-        onerror: () => reject(new Error('network-error')),
-      });
-      return;
-    }
-    fetch(url)
-      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
-      .then(resolve, reject);
-  });
-}
+const fetchJsonViaGM = createUserscriptFetcher();
 
 const dataClient = createDataClient({
   storage,
@@ -55,6 +31,15 @@ const controller = createCrunchyrollController({
   storage,
   dataClient,
 });
+
+if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+  window.addEventListener('storage', (event) => {
+    if (!event || event.key === null || event.key === SETTINGS_STORAGE_KEY) {
+      invalidateSettingsCache(storage);
+      controller.reevaluate();
+    }
+  });
+}
 
 if (typeof GM_registerMenuCommand === 'function') {
   try {
