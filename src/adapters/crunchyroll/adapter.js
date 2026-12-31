@@ -19,7 +19,11 @@ import {
   isSeriesAutoSkipEnabled,
   shouldSkipType,
 } from '../../core/filler-engine.js';
-import { resolveAbsoluteEpisode, resolveAflSlug } from '../../core/episode-matcher.js';
+import {
+  findTargetEpisodeInSeasons,
+  resolveAbsoluteEpisode,
+  resolveAflSlug,
+} from '../../core/episode-matcher.js';
 import {
   SESSION_CHAIN_KEY,
   SESSION_SEASONS_KEY,
@@ -228,13 +232,44 @@ export function normalizeCmsEpisode(raw) {
   };
 }
 
+const STATUS_COMPARE_KEYS = [
+  'state',
+  'episodeId',
+  'seriesId',
+  'seriesTitle',
+  'rawEpisodeNumber',
+  'absoluteEpisodeNumber',
+  'aflSlug',
+  'matchSource',
+  'episodeType',
+  'verified',
+  'verifyReason',
+  'detectionMode',
+  'autoSkipEnabledForShow',
+];
+
+export function isStatusSemanticallyEqual(a, b) {
+  if (!a || !b) return false;
+  for (const key of STATUS_COMPARE_KEYS) {
+    if (a[key] !== b[key]) return false;
+  }
+  return true;
+}
+
 export function createCrunchyrollController({
   storage,
   dataClient,
   onStatusChange = null,
+  fetchImpl = null,
   cmsTimeoutMs = CR_DEFAULT_CMS_TIMEOUT_MS,
   seasonConcurrency = CR_DEFAULT_SEASON_CONCURRENCY,
 }) {
+  const doFetch =
+    typeof fetchImpl === 'function'
+      ? fetchImpl
+      : typeof window !== 'undefined' && typeof window.fetch === 'function'
+        ? window.fetch.bind(window)
+        : (...args) => fetch(...args);
   let capturedAuthHeader = null;
   const episodeMetaCache = new Map(); // LRU (max 500): episodeId -> normalized episode
   const seriesSeasonsCache = new Map(); // LRU (max 5): `${seriesId}|${audioLocale}` -> orderedSeasons[]
@@ -251,6 +286,7 @@ export function createCrunchyrollController({
   let evaluatedSafeEpisodeId = null;
   let urlCheckInterval = null;
   let mutationObserver = null;
+  let lastEmittedStatus = null;
 
   let currentStatus = {
     state: 'idle',
@@ -271,12 +307,21 @@ export function createCrunchyrollController({
   };
 
   function publishStatus(patch) {
-    currentStatus = {
+    const nextStatus = {
       ...currentStatus,
       ...patch,
       url: window.location.href,
+    };
+    const changed = !lastEmittedStatus || !isStatusSemanticallyEqual(lastEmittedStatus, nextStatus);
+    if (!changed) {
+      currentStatus = { ...currentStatus, url: nextStatus.url };
+      return;
+    }
+    currentStatus = {
+      ...nextStatus,
       updatedAt: new Date().toISOString(),
     };
+    lastEmittedStatus = currentStatus;
     if (typeof onStatusChange === 'function') {
       try {
         onStatusChange(currentStatus);
@@ -286,7 +331,13 @@ export function createCrunchyrollController({
 
   function ingestCmsPayload(payload, sourceUrl = '') {
     if (!payload || typeof payload !== 'object') return;
-    const items = Array.isArray(payload.data) ? payload.data : payload.data ? [payload.data] : [];
+    const items = Array.isArray(payload)
+      ? payload
+      : Array.isArray(payload.data)
+        ? payload.data
+        : payload.data
+          ? [payload.data]
+          : [];
     const normalizedBatch = [];
     for (const item of items) {
       if (item && (item.type === 'episode' || item.episode_metadata || item.episode_number !== undefined)) {
@@ -384,7 +435,7 @@ export function createCrunchyrollController({
         },
       };
       if (controller) fetchOpts.signal = controller.signal;
-      const res = await fetch(url, fetchOpts);
+      const res = await doFetch(url, fetchOpts);
       if (!res.ok) return null;
       return await res.json();
     } catch (_) {
@@ -610,11 +661,12 @@ export function createCrunchyrollController({
   }
 
   /**
-   * Build a map of absoluteEpisodeNumber -> Crunchyroll episode object for 1-hop jumping.
-   * When `partial: true` (single current season lookup), requires strong title/air-date
-   * verification if the season looks like a per-season reset (S2+ starting at Ep 1).
+   * Look up the Crunchyroll episode object for `targetAbsoluteEp` using the O(1)/WeakMap-indexed
+   * `findTargetEpisodeInSeasons` matcher. When `partial: true` (single current-season lookup),
+   * requires strong title/air-date verification if the season looks like a per-season reset
+   * (S2+ starting at Ep 1) so we never mis-jump without full season offsets.
    */
-  function findTargetEpisodeInSeasons(
+  function findTargetEpisodeForSkip(
     orderedSeasons,
     currentMeta,
     targetAbsoluteEp,
@@ -636,36 +688,22 @@ export function createCrunchyrollController({
       }
     }
 
-    const isAcceptableMatch = (res) => {
-      if (res.epNum !== targetAbsoluteEp) return false;
-      if (requireStrongVerify) {
-        return res.verified && CR_STRONG_VERIFY_REASONS.has(res.reason);
-      }
-      return true;
-    };
+    const candidate = findTargetEpisodeInSeasons({
+      orderedSeasons,
+      targetAbsoluteEp,
+      showDetails,
+    });
+    if (!candidate) return null;
 
-    // Pass 1: direct match by episodeNumber when numbering is continuous
-    for (const season of orderedSeasons) {
-      for (const ep of season.episodes) {
-        if (ep.episodeNumber === targetAbsoluteEp) {
-          // Verify if this season uses reset numbering: only direct-match when continuous or season 1
-          const res = resolveAbsoluteEpisode({ currentMeta: ep, orderedSeasons, showDetails });
-          if (isAcceptableMatch(res)) return ep;
-        }
+    if (requireStrongVerify) {
+      const res = resolveAbsoluteEpisode({ currentMeta: candidate, orderedSeasons, showDetails });
+      if (!(res.epNum === targetAbsoluteEp && res.verified && CR_STRONG_VERIFY_REASONS.has(res.reason))) {
+        return null;
       }
     }
 
-    // Pass 2: walk every episode across seasons using resolveAbsoluteEpisode (handles S2 E1 resets!)
-    for (const season of orderedSeasons) {
-      for (const ep of season.episodes) {
-        const res = resolveAbsoluteEpisode({ currentMeta: ep, orderedSeasons, showDetails });
-        if (isAcceptableMatch(res)) return ep;
-      }
-    }
-
-    return null;
+    return candidate;
   }
-
   function getDomSignature() {
     const h1 =
       document.querySelector('.erc-current-media-info h1')?.textContent ||
@@ -1048,7 +1086,7 @@ export function createCrunchyrollController({
       let target = null;
       if (block.nextWatchableEp) {
         if (orderedSeasons.length > 0) {
-          target = findTargetEpisodeInSeasons(orderedSeasons, meta, block.nextWatchableEp, showDetails);
+          target = findTargetEpisodeForSkip(orderedSeasons, meta, block.nextWatchableEp, showDetails);
         }
 
         // Step A: Current-season-first lookup (1 CMS request handles most intra-season skips!)
@@ -1061,7 +1099,7 @@ export function createCrunchyrollController({
           );
           if (isStale()) return;
           if (currentSeason && currentSeason.episodes.length > 0) {
-            target = findTargetEpisodeInSeasons(
+            target = findTargetEpisodeForSkip(
               [currentSeason],
               meta,
               block.nextWatchableEp,
@@ -1081,7 +1119,7 @@ export function createCrunchyrollController({
           );
           if (isStale()) return;
           if (orderedSeasons.length > 0) {
-            target = findTargetEpisodeInSeasons(orderedSeasons, meta, block.nextWatchableEp, showDetails);
+            target = findTargetEpisodeForSkip(orderedSeasons, meta, block.nextWatchableEp, showDetails);
           }
         }
       }
@@ -1157,12 +1195,12 @@ export function createCrunchyrollController({
   let boundOnMessage = null;
   let boundCheckUrl = null;
   let boundOnFullscreen = null;
+  let activePort = null;
+  const pendingPorts = [];
+  let portConnected = false;
 
   function start() {
-    // Listen to passive MAIN-world messages
-    boundOnMessage = (event) => {
-      if (event.origin !== window.location.origin) return;
-      const msg = event.data;
+    function handleMainMessage(msg) {
       if (!msg || msg.source !== 'afs-cr-main') return;
 
       if (msg.type === 'auth' && msg.token) {
@@ -1180,13 +1218,75 @@ export function createCrunchyrollController({
         if (epId !== evaluatedSafeEpisodeId) evaluatedSafeEpisodeId = null;
         scheduleEvaluation(180);
       }
-    };
-    window.addEventListener('message', boundOnMessage);
+    }
 
-    // Request replay of any auth/CMS messages captured before content script loaded
-    try {
-      window.postMessage({ source: 'afs-cr-isolated', type: 'handshake' }, window.location.origin);
-    } catch (_) {}
+    function sendHandshake() {
+      try {
+        if (typeof MessageChannel === 'function') {
+          const channel = new MessageChannel();
+          const port = channel.port1;
+          pendingPorts.push(port);
+          port.onmessage = (event) => {
+            const msg = event.data;
+            if (!msg || msg.source !== 'afs-cr-main') return;
+            if (msg.type === 'handshake-ack') {
+              if (portConnected) {
+                try {
+                  port.close();
+                } catch (_) {}
+                return;
+              }
+              portConnected = true;
+              activePort = port;
+              window.removeEventListener('message', onWindowMessage);
+              boundOnMessage = null;
+              for (const p of pendingPorts) {
+                if (p !== activePort) {
+                  try {
+                    p.onmessage = null;
+                    p.close();
+                  } catch (_) {}
+                }
+              }
+              pendingPorts.length = 0;
+              return;
+            }
+            handleMainMessage(msg);
+          };
+          window.postMessage(
+            { source: 'afs-cr-isolated', type: 'handshake' },
+            window.location.origin,
+            [channel.port2]
+          );
+          return;
+        }
+      } catch (_) {
+        // Fall through to legacy window.postMessage handshake if MessageChannel is unavailable
+      }
+      try {
+        window.postMessage({ source: 'afs-cr-isolated', type: 'handshake' }, window.location.origin);
+      } catch (_) {}
+    }
+
+    function onWindowMessage(event) {
+      if (event.origin !== window.location.origin) return;
+      if (event.source && event.source !== window) return;
+      const msg = event.data;
+      if (!msg || msg.source !== 'afs-cr-main') return;
+      if (msg.type === 'ready') {
+        if (!portConnected && pendingPorts.length < 3) {
+          sendHandshake();
+        }
+        return;
+      }
+      handleMainMessage(msg);
+    }
+
+    // Temporary window listener for fallback and late main-world ready;
+    // removed immediately once MessagePort handshake-ack arrives.
+    boundOnMessage = onWindowMessage;
+    window.addEventListener('message', onWindowMessage);
+    sendHandshake();
 
     let lastHref = window.location.href;
     boundCheckUrl = () => {
@@ -1244,6 +1344,21 @@ export function createCrunchyrollController({
       } catch (_) {}
       mutationObserver = null;
     }
+    if (activePort) {
+      try {
+        activePort.onmessage = null;
+        activePort.close();
+      } catch (_) {}
+      activePort = null;
+    }
+    for (const p of pendingPorts) {
+      try {
+        p.onmessage = null;
+        p.close();
+      } catch (_) {}
+    }
+    pendingPorts.length = 0;
+    portConnected = false;
     if (boundOnMessage && typeof window.removeEventListener === 'function') {
       window.removeEventListener('message', boundOnMessage);
       boundOnMessage = null;

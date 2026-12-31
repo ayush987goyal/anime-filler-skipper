@@ -38,7 +38,8 @@ function fetchJsonViaGM(url) {
       });
       return;
     }
-    fetch(url)
+    const baseFetch = typeof __AFS_UNPATCHED_FETCH__ === 'function' ? __AFS_UNPATCHED_FETCH__ : fetch;
+    baseFetch(url)
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
       .then(resolve, reject);
   });
@@ -47,13 +48,24 @@ function fetchJsonViaGM(url) {
 const dataClient = createDataClient({
   storage,
   fetchJson: fetchJsonViaGM,
-  bundledIndex: typeof __AFS_BUNDLED_INDEX__ !== 'undefined' ? __AFS_BUNDLED_INDEX__ : null,
-  bundledMappings: typeof __AFS_BUNDLED_MAPPINGS__ !== 'undefined' ? __AFS_BUNDLED_MAPPINGS__ : null,
+  bundledIndex:
+    typeof __AFS_GET_BUNDLED_INDEX__ === 'function'
+      ? __AFS_GET_BUNDLED_INDEX__
+      : typeof __AFS_BUNDLED_INDEX__ !== 'undefined'
+        ? __AFS_BUNDLED_INDEX__
+        : null,
+  bundledMappings:
+    typeof __AFS_GET_BUNDLED_MAPPINGS__ === 'function'
+      ? __AFS_GET_BUNDLED_MAPPINGS__
+      : typeof __AFS_BUNDLED_MAPPINGS__ !== 'undefined'
+        ? __AFS_BUNDLED_MAPPINGS__
+        : null,
 });
 
 const controller = createCrunchyrollController({
   storage,
   dataClient,
+  fetchImpl: typeof __AFS_UNPATCHED_FETCH__ === 'function' ? __AFS_UNPATCHED_FETCH__ : null,
 });
 
 if (typeof GM_registerMenuCommand === 'function') {

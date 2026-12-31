@@ -86,9 +86,32 @@ export function renderBadge({ type, showTitle, epNum, verified = true, skippedPa
   el.style.border = `1px solid ${styleCfg.accent}`;
   el.setAttribute('data-afs-type', type);
 
-  const dot = `<span style="width:8px;height:8px;border-radius:50%;background:${styleCfg.accent};display:inline-block;"></span>`;
   const epTag = Number.isInteger(epNum) ? `Ep ${epNum}` : '';
   const suffix = !verified ? ' (unverified)' : skippedPaused ? ' (paused)' : '';
-  el.innerHTML = `${dot}<span>${styleCfg.label}</span>${epTag ? `<span style="color:#c7cad1;font-weight:500;">${epTag}${suffix}</span>` : ''}`;
+
+  el.textContent = '';
+
+  const dotEl = document.createElement('span');
+  Object.assign(dotEl.style, {
+    width: '8px',
+    height: '8px',
+    borderRadius: '50%',
+    background: styleCfg.accent,
+    display: 'inline-block',
+  });
+  el.appendChild(dotEl);
+
+  const labelEl = document.createElement('span');
+  labelEl.textContent = styleCfg.label;
+  el.appendChild(labelEl);
+
+  if (epTag) {
+    const epEl = document.createElement('span');
+    epEl.style.color = '#c7cad1';
+    epEl.style.fontWeight = '500';
+    epEl.textContent = `${epTag}${suffix}`;
+    el.appendChild(epEl);
+  }
+
   el.title = `${showTitle || 'Anime'} ${epTag} — ${styleCfg.label}${suffix}`;
 }
