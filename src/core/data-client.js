@@ -163,6 +163,13 @@ export function createDataClient({
     return promise;
   }
 
+  function resolveFallback(fallbackValue) {
+    if (typeof fallbackValue === 'function') {
+      return fallbackValue() || null;
+    }
+    return fallbackValue || null;
+  }
+
   async function fetchCached(cacheKey, url, fallbackValue, isShow) {
     const currentTime = now();
     const mem = getMem(cacheKey, isShow);
@@ -181,7 +188,7 @@ export function createDataClient({
 
     // 2. Negative cache / failure backoff hit
     if ((failureBackoff.get(cacheKey) || 0) > currentTime) {
-      return fallbackValue || null;
+      return resolveFallback(fallbackValue);
     }
 
     // 3. Coalesce concurrent cold lookups for the same key
@@ -201,7 +208,7 @@ export function createDataClient({
       }
 
       if (epoch !== cacheEpoch) {
-        return fallbackValue || null;
+        return resolveFallback(fallbackValue);
       }
 
       const checkTime = now();
@@ -211,7 +218,7 @@ export function createDataClient({
         const expiresAt = (stored.fetchedAt || 0) + notFoundBackoffMs;
         if (expiresAt > checkTime) {
           failureBackoff.set(cacheKey, expiresAt);
-          return fallbackValue || null;
+          return resolveFallback(fallbackValue);
         }
       }
 
@@ -229,12 +236,13 @@ export function createDataClient({
       }
 
       // 3c. Cold miss with bundled offline snapshot: return immediately & revalidate in background (SWR)
-      if (fallbackValue) {
-        setMem(cacheKey, { fetchedAt: 0, value: fallbackValue }, isShow);
+      const resolvedFallback = resolveFallback(fallbackValue);
+      if (resolvedFallback) {
+        setMem(cacheKey, { fetchedAt: 0, value: resolvedFallback }, isShow);
         if ((failureBackoff.get(cacheKey) || 0) <= checkTime) {
           revalidate(cacheKey, url, isShow).catch(() => {});
         }
-        return fallbackValue;
+        return resolvedFallback;
       }
 
       // 3d. Cold miss with no fallback (show details): await deduplicated network fetch

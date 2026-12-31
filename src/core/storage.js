@@ -10,6 +10,7 @@ export const SETTINGS_STORAGE_KEY = 'afs_settings_v1';
 export const SESSION_ALLOWED_KEY = 'afs_allowed_v1';
 export const SESSION_TOAST_KEY = 'afs_toast_v1';
 export const SESSION_CHAIN_KEY = 'afs_chain_v1';
+export const SESSION_SEASONS_KEY = 'afs_cr_seasons_v1';
 
 export function createExtensionStorage(chromeApi) {
   const area = chromeApi.storage.local;

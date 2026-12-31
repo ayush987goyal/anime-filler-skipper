@@ -18,18 +18,31 @@ import { createCrunchyrollController } from '../adapters/crunchyroll/adapter.js'
 import { showToast } from '../ui/toast.js';
 
 const storage = createUserscriptStorage();
-const fetchJsonViaGM = createUserscriptFetcher();
+const fetchJsonViaGM = createUserscriptFetcher({
+  fetchImpl: typeof __AFS_UNPATCHED_FETCH__ === 'function' ? __AFS_UNPATCHED_FETCH__ : null,
+});
 
 const dataClient = createDataClient({
   storage,
   fetchJson: fetchJsonViaGM,
-  bundledIndex: typeof __AFS_BUNDLED_INDEX__ !== 'undefined' ? __AFS_BUNDLED_INDEX__ : null,
-  bundledMappings: typeof __AFS_BUNDLED_MAPPINGS__ !== 'undefined' ? __AFS_BUNDLED_MAPPINGS__ : null,
+  bundledIndex:
+    typeof __AFS_GET_BUNDLED_INDEX__ === 'function'
+      ? __AFS_GET_BUNDLED_INDEX__
+      : typeof __AFS_BUNDLED_INDEX__ !== 'undefined'
+        ? __AFS_BUNDLED_INDEX__
+        : null,
+  bundledMappings:
+    typeof __AFS_GET_BUNDLED_MAPPINGS__ === 'function'
+      ? __AFS_GET_BUNDLED_MAPPINGS__
+      : typeof __AFS_BUNDLED_MAPPINGS__ !== 'undefined'
+        ? __AFS_BUNDLED_MAPPINGS__
+        : null,
 });
 
 const controller = createCrunchyrollController({
   storage,
   dataClient,
+  fetchImpl: typeof __AFS_UNPATCHED_FETCH__ === 'function' ? __AFS_UNPATCHED_FETCH__ : null,
 });
 
 if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {

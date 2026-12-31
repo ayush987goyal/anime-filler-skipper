@@ -7,13 +7,16 @@
  *  - Dedicated IndexedDB cache (`afs_cache_db_v1`) with atomic LRU eviction so
  *    large JSON blobs never touch `chrome.storage.local` (zero `storage.onChanged`
  *    broadcast storms and zero 10 MB quota exhaustion)
- *  - Per-tab live status tracking for the toolbar popup
+ *
+ * Note: Per-tab live status is queried directly from the active Crunchyroll tab's
+ * content script via `tabs.sendMessage(tabId, { type: 'AFS_GET_STATUS' })` so the
+ * service worker never wakes up on unrelated tab closes, SPA browsing, or popup opens.
  */
 
 const extApi = typeof browser !== 'undefined' ? browser : chrome;
 
-const ALLOWED_FETCH_HOSTS = new Set(['cdn.jsdelivr.net', 'raw.githubusercontent.com']);
-const TAB_STATUS_PREFIX = 'afs_tab_status_';
+const ALLOWED_FETCH_PREFIX =
+  'https://cdn.jsdelivr.net/gh/ayush987goyal/anime-filler-skipper@main/';
 const FETCH_TIMEOUT_MS = 8000;
 const NOT_FOUND_CACHE_TTL_MS = 15 * 60 * 1000; // 15 minutes
 
@@ -26,7 +29,6 @@ const MAX_PERSISTED_SHOWS = 25;
 const MAX_BG_MEMORY_ENTRIES = 64;
 const CACHE_MISS = Symbol('afs-cache-miss');
 
-const memoryTabStatus = new Map();
 const bgMemoryCache = new Map();
 const inFlightFetches = new Map();
 
@@ -325,29 +327,6 @@ function idbClear() {
   return task;
 }
 
-async function setTabStatus(tabId, status) {
-  if (tabId === undefined || tabId === null) return;
-  memoryTabStatus.set(tabId, status);
-  try {
-    if (extApi.storage && extApi.storage.session) {
-      await extApi.storage.session.set({ [`${TAB_STATUS_PREFIX}${tabId}`]: status });
-    }
-  } catch (_) {}
-}
-
-async function getTabStatus(tabId) {
-  if (tabId === undefined || tabId === null) return null;
-  if (memoryTabStatus.has(tabId)) return memoryTabStatus.get(tabId);
-  try {
-    if (extApi.storage && extApi.storage.session) {
-      const key = `${TAB_STATUS_PREFIX}${tabId}`;
-      const res = await extApi.storage.session.get(key);
-      return res[key] || null;
-    }
-  } catch (_) {}
-  return null;
-}
-
 async function fetchAllowedJson(url, { cacheKey = null, ttlMs = 0 } = {}) {
   let parsed;
   try {
@@ -355,11 +334,11 @@ async function fetchAllowedJson(url, { cacheKey = null, ttlMs = 0 } = {}) {
   } catch {
     return { ok: false, error: 'invalid-url' };
   }
-  if (parsed.protocol !== 'https:' || !ALLOWED_FETCH_HOSTS.has(parsed.hostname)) {
+  const normalizedUrl = parsed.toString();
+  if (parsed.protocol !== 'https:' || !normalizedUrl.startsWith(ALLOWED_FETCH_PREFIX)) {
     return { ok: false, error: 'disallowed-host' };
   }
 
-  const normalizedUrl = parsed.toString();
   const requestEpoch = bgCacheEpoch;
 
   // Short-circuit if another tab already populated a fresh entry in IDB
@@ -426,7 +405,7 @@ async function fetchAllowedJson(url, { cacheKey = null, ttlMs = 0 } = {}) {
   return fetchPromise;
 }
 
-extApi.runtime.onMessage.addListener((message, sender, sendResponse) => {
+extApi.runtime.onMessage.addListener((message, _sender, sendResponse) => {
   if (!message || typeof message !== 'object') return false;
 
   if (message.type === 'AFS_FETCH_JSON') {
@@ -471,15 +450,9 @@ extApi.runtime.onMessage.addListener((message, sender, sendResponse) => {
     return true;
   }
 
-  if (message.type === 'AFS_REPORT_STATUS') {
-    const tabId = sender?.tab?.id;
-    setTabStatus(tabId, message.status).then(() => sendResponse({ ok: true }));
-    return true;
-  }
-
   if (message.type === 'AFS_GET_TAB_STATUS') {
-    getTabStatus(message.tabId).then((status) => sendResponse({ ok: true, status }));
-    return true;
+    sendResponse({ ok: true, status: null });
+    return false;
   }
 
   return false;
@@ -488,16 +461,5 @@ extApi.runtime.onMessage.addListener((message, sender, sendResponse) => {
 if (extApi.runtime && extApi.runtime.onInstalled) {
   extApi.runtime.onInstalled.addListener(() => {
     clearLegacyStorageLocalCache();
-  });
-}
-
-if (extApi.tabs && extApi.tabs.onRemoved) {
-  extApi.tabs.onRemoved.addListener((tabId) => {
-    memoryTabStatus.delete(tabId);
-    try {
-      if (extApi.storage && extApi.storage.session) {
-        extApi.storage.session.remove(`${TAB_STATUS_PREFIX}${tabId}`);
-      }
-    } catch (_) {}
   });
 }
