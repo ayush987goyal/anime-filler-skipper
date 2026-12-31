@@ -152,7 +152,7 @@ async function populateSlugDatalist() {
     const cached = await extApi.storage.local.get(CACHE_INDEX_KEY);
     const indexShows = cached?.[CACHE_INDEX_KEY]?.value?.shows || {};
     const slugs = Object.keys(indexShows).sort();
-    el.slugDatalist.innerHTML = '';
+    el.slugDatalist.textContent = '';
     for (const slug of slugs) {
       const opt = document.createElement('option');
       opt.value = slug;

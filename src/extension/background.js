@@ -8,7 +8,8 @@
 
 const extApi = typeof browser !== 'undefined' ? browser : chrome;
 
-const ALLOWED_FETCH_HOSTS = new Set(['cdn.jsdelivr.net', 'raw.githubusercontent.com']);
+const ALLOWED_FETCH_PREFIX =
+  'https://cdn.jsdelivr.net/gh/ayush987goyal/anime-filler-skipper@main/';
 const TAB_STATUS_PREFIX = 'afs_tab_status_';
 const memoryTabStatus = new Map();
 
@@ -42,7 +43,8 @@ async function fetchAllowedJson(url) {
   } catch {
     return { ok: false, error: 'invalid-url' };
   }
-  if (parsed.protocol !== 'https:' || !ALLOWED_FETCH_HOSTS.has(parsed.hostname)) {
+  const normalized = parsed.toString();
+  if (parsed.protocol !== 'https:' || !normalized.startsWith(ALLOWED_FETCH_PREFIX)) {
     return { ok: false, error: 'disallowed-host' };
   }
   try {

@@ -1,12 +1,18 @@
 {
   "manifest_version": 3,
   "name": "Anime Filler Skipper",
-  "version": "0.1.0",
-  "description": "Automatically skip pure anime filler episodes on Crunchyroll in one hop (keeps Manga Canon & Mixed episodes), with Watch Anyway and Canon/Filler badges.",
+  "version": "0.1.1",
+  "description": "Automatically skip pure anime filler on Crunchyroll in one hop (keeps Manga Canon & Mixed), with Watch Anyway controls.",
+  "homepage_url": "https://github.com/ayush987goyal/anime-filler-skipper",
   "browser_specific_settings": {
     "gecko": {
       "id": "anime-filler-skipper@ayush987goyal.github.io",
-      "strict_min_version": "128.0"
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
     }
   },
   "icons": {
@@ -20,7 +26,7 @@
   ],
   "host_permissions": [
     "https://www.crunchyroll.com/*",
-    "https://cdn.jsdelivr.net/*"
+    "https://cdn.jsdelivr.net/gh/ayush987goyal/anime-filler-skipper@main/*"
   ],
   "background": {
     "scripts": [
