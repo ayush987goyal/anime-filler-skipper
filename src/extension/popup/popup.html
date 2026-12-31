@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Anime Filler Skipper</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand">
+        <img src="../icons/icon-32.png" alt="" class="logo" />
+        <div>
+          <h1>Anime Filler Skipper</h1>
+          <div class="subtitle">Crunchyroll 1-Hop Skip</div>
+        </div>
+      </div>
+      <label class="switch" title="Global auto-skip toggle">
+        <input type="checkbox" id="toggle-enabled" />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="card" id="status-card">
+      <div class="card-row">
+        <span class="label">Current Tab</span>
+        <span class="pill pill-neutral" id="verdict-pill">IDLE</span>
+      </div>
+      <div class="show-title" id="show-title">Open a Crunchyroll episode to start</div>
+      <div class="meta-line" id="episode-meta">—</div>
+
+      <div class="per-show-row hidden" id="per-show-row">
+        <span>Auto-skip for this show</span>
+        <label class="switch switch-sm">
+          <input type="checkbox" id="toggle-show-enabled" />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="field">
+        <label for="watch-mode">Watch Mode</label>
+        <select id="watch-mode">
+          <option value="pure_filler">Skip Pure Filler only (keeps Mixed &amp; Anime Canon)</option>
+          <option value="pure_and_anime_canon">Skip Pure Filler + Anime Canon (keeps Mixed)</option>
+        </select>
+      </div>
+
+      <div class="toggle-row">
+        <span>Show on-page status badge</span>
+        <label class="switch switch-sm">
+          <input type="checkbox" id="toggle-badge" />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <section class="card hidden" id="override-card">
+      <div class="field">
+        <label for="override-slug">AnimeFillerList Slug Override</label>
+        <div class="override-controls">
+          <input type="text" id="override-slug" list="afl-slug-list" placeholder="e.g. naruto-shippuden" />
+          <datalist id="afl-slug-list"></datalist>
+          <button type="button" id="btn-save-override" class="btn btn-primary">Save</button>
+          <button type="button" id="btn-reset-override" class="btn btn-ghost" title="Reset override">Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="actions">
+      <button type="button" id="btn-clear-allowed" class="btn btn-secondary">Clear "Watch anyway"</button>
+      <button type="button" id="btn-refresh-data" class="btn btn-secondary">Refresh Data</button>
+      <button type="button" id="btn-copy-debug" class="btn btn-ghost">Copy Debug Info</button>
+    </footer>
+
+    <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Validate Crunchyroll mappings
+        run: npm run validate:mappings
+
+      - name: Build Chrome, Firefox, and Userscript bundles
+        run: npm run build
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Upload built extension & userscript artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: anime-filler-skipper-dist
+          path: dist/
+          retention-days: 14

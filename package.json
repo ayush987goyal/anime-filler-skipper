@@ -1,0 +1,22 @@
+{
+  "name": "anime-filler-skipper",
+  "version": "0.1.0",
+  "description": "Automatically skip pure anime filler episodes with 1-hop Crunchyroll CMS jumping, Canon/Mixed/Filler badges, Chrome & Firefox MV3 extensions, and a Tampermonkey userscript.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ayush987goyal/anime-filler-skipper.git"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.js",
+    "test:e2e": "python3 tests/e2e/test_chrome_extension.py",
+    "validate:mappings": "node scripts/validate-mappings.mjs",
+    "scrape": "node scraper/scrape.js",
+    "scrape:check": "node scraper/check-regression.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

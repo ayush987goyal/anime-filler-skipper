@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "description": "Curated mapping of Crunchyroll series IDs to AnimeFillerList slugs. PRs welcome!",
+  "series": {
+    "GY9PJ5KWR": { "slug": "naruto", "title": "Naruto" },
+    "GYQ4MW246": { "slug": "naruto-shippuden", "title": "Naruto Shippuden" },
+    "GR75Q020Y": { "slug": "boruto-naruto-next-generations", "title": "Boruto: Naruto Next Generations" },
+    "GRMG8ZQZR": { "slug": "one-piece", "title": "One Piece" },
+    "G63VGG2NY": { "slug": "bleach", "title": "Bleach" },
+    "GRE50KV36": { "slug": "black-clover", "title": "Black Clover" },
+    "G6DQDD3WR": { "slug": "fairy-tail", "title": "Fairy Tail" },
+    "GYQ4MKDZ6": { "slug": "gintama", "title": "Gintama" },
+    "G6NQ5DWZ6": { "slug": "my-hero-academia", "title": "My Hero Academia" },
+    "G649PJ0JY": { "slug": "blue-exorcist", "title": "Blue Exorcist" },
+    "G8DHV7W21": { "slug": "dragon-ball", "title": "Dragon Ball" },
+    "G9VHN9PPW": { "slug": "dragon-ball-z", "title": "Dragon Ball Z" },
+    "GR19V7816": { "slug": "dragon-ball-super", "title": "Dragon Ball Super" },
+    "G4PH0WXXM": { "slug": "dragon-ball-gt", "title": "Dragon Ball GT" },
+    "G6DKW52DR": { "slug": "inuyasha", "title": "Inuyasha" },
+    "GYX0ZW80R": { "slug": "soul-eater", "title": "Soul Eater" },
+    "GY3VKX1MR": { "slug": "hunter-x-hunter", "title": "Hunter x Hunter (2011)" },
+    "GYQ43P3E6": { "slug": "black-butler", "title": "Black Butler" }
+  }
+}
