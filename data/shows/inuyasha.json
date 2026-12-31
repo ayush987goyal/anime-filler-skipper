@@ -1,0 +1,1211 @@
+{
+  "slug": "inuyasha",
+  "title": "Inuyasha",
+  "sourceUrl": "https://www.animefillerlist.com/shows/inuyasha",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 193,
+  "fillerCount": 35,
+  "fillerRanges": [
+    [
+      59,
+      59
+    ],
+    [
+      63,
+      65
+    ],
+    [
+      68,
+      68
+    ],
+    [
+      72,
+      72
+    ],
+    [
+      75,
+      79
+    ],
+    [
+      89,
+      101
+    ],
+    [
+      129,
+      130
+    ],
+    [
+      133,
+      134
+    ],
+    [
+      136,
+      140
+    ],
+    [
+      162,
+      163
+    ]
+  ],
+  "animeCanonRanges": [],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "manga_canon",
+      "title": "The Girl Who Overcame Time...and the Boy Who Was Just Overcome",
+      "aired": "2000-10-16"
+    },
+    {
+      "ep": 2,
+      "type": "manga_canon",
+      "title": "Seekers of the Sacred Jewel",
+      "aired": "2000-10-23"
+    },
+    {
+      "ep": 3,
+      "type": "manga_canon",
+      "title": "Down the Rabbit Hole and Back Again",
+      "aired": "2000-10-30"
+    },
+    {
+      "ep": 4,
+      "type": "manga_canon",
+      "title": "Yura of the Demon-Hair",
+      "aired": "2000-11-06"
+    },
+    {
+      "ep": 5,
+      "type": "manga_canon",
+      "title": "Aristocratic Assassin, Sesshomaru",
+      "aired": "2000-11-13"
+    },
+    {
+      "ep": 6,
+      "type": "manga_canon",
+      "title": "Tetsusaiga, the Phantom Sword",
+      "aired": "2000-11-20"
+    },
+    {
+      "ep": 7,
+      "type": "manga_canon",
+      "title": "Showdown! Inuyasha Vs. Sesshomaru",
+      "aired": "2000-11-27"
+    },
+    {
+      "ep": 8,
+      "type": "manga_canon",
+      "title": "The Toad Who Would Be Prince",
+      "aired": "2000-12-04"
+    },
+    {
+      "ep": 9,
+      "type": "manga_canon",
+      "title": "Shippo and the Thunder Brothers",
+      "aired": "2000-12-11"
+    },
+    {
+      "ep": 10,
+      "type": "manga_canon",
+      "title": "Phantom Showdown: The Thunder Brothers Vs. Tetsusaiga",
+      "aired": "2000-12-18"
+    },
+    {
+      "ep": 11,
+      "type": "manga_canon",
+      "title": "Terror of the Ancient Noh Mask",
+      "aired": "2001-01-15"
+    },
+    {
+      "ep": 12,
+      "type": "manga_canon",
+      "title": "The Soul Piper and the Mischievous Little Soul",
+      "aired": "2001-01-22"
+    },
+    {
+      "ep": 13,
+      "type": "manga_canon",
+      "title": "The Mystery of the New Moon and the Black-haired Inuyasha",
+      "aired": "2001-01-29"
+    },
+    {
+      "ep": 14,
+      "type": "manga_canon",
+      "title": "Kikyo's Stolen Ashes",
+      "aired": "2001-02-05"
+    },
+    {
+      "ep": 15,
+      "type": "manga_canon",
+      "title": "Return of the Tragic Priestess, Kikyo",
+      "aired": "2001-02-12"
+    },
+    {
+      "ep": 16,
+      "type": "manga_canon",
+      "title": "Mystical Hand of the Amorous Monk, Miroku",
+      "aired": "2001-02-19"
+    },
+    {
+      "ep": 17,
+      "type": "manga_canon",
+      "title": "The Cursed Ink of the Hell-Painter",
+      "aired": "2001-02-26"
+    },
+    {
+      "ep": 18,
+      "type": "manga_canon",
+      "title": "Naraku and Sesshomaru Join Forces",
+      "aired": "2001-03-05"
+    },
+    {
+      "ep": 19,
+      "type": "manga_canon",
+      "title": "Go Back to Your Own Time, Kagome!",
+      "aired": "2001-03-12"
+    },
+    {
+      "ep": 20,
+      "type": "manga_canon",
+      "title": "Despicable Villain! The Mystery of Onigumo!",
+      "aired": "2001-03-19"
+    },
+    {
+      "ep": 21,
+      "type": "manga_canon",
+      "title": "Naraku's True Identity Unveiled",
+      "aired": "2001-04-09"
+    },
+    {
+      "ep": 22,
+      "type": "manga_canon",
+      "title": "A Wicked Smile: Kikyo's Wandering Soul",
+      "aired": "2001-04-09"
+    },
+    {
+      "ep": 23,
+      "type": "manga_canon",
+      "title": "Kagome's Voice and Kikyo's Kiss",
+      "aired": "2001-04-16"
+    },
+    {
+      "ep": 24,
+      "type": "manga_canon",
+      "title": "Enter Sango, the Demon Slayer",
+      "aired": "2001-04-23"
+    },
+    {
+      "ep": 25,
+      "type": "manga_canon",
+      "title": "Naraku's Insidious Plot",
+      "aired": "2001-05-07"
+    },
+    {
+      "ep": 26,
+      "type": "mixed_canon_filler",
+      "title": "The Secret of the Sacred Jewel Revealed!",
+      "aired": "2001-05-14"
+    },
+    {
+      "ep": 27,
+      "type": "manga_canon",
+      "title": "The Lake of the Evil Water God",
+      "aired": "2001-05-21"
+    },
+    {
+      "ep": 28,
+      "type": "manga_canon",
+      "title": "Miroku Falls Into a Dangerous Trap",
+      "aired": "2001-05-28"
+    },
+    {
+      "ep": 29,
+      "type": "manga_canon",
+      "title": "Sango's Suffering and Kohaku's Life",
+      "aired": "2001-06-04"
+    },
+    {
+      "ep": 30,
+      "type": "manga_canon",
+      "title": "Tetsusaiga is Stolen! Showdown At Naraku's Castle!",
+      "aired": "2001-06-11"
+    },
+    {
+      "ep": 31,
+      "type": "manga_canon",
+      "title": "Jinenji, Kind Yet Sad",
+      "aired": "2001-06-18"
+    },
+    {
+      "ep": 32,
+      "type": "manga_canon",
+      "title": "Kikyo and Inuyasha, Into the Miasma",
+      "aired": "2001-06-25"
+    },
+    {
+      "ep": 33,
+      "type": "manga_canon",
+      "title": "Kikyo, Captured by Naraku",
+      "aired": "2001-07-02"
+    },
+    {
+      "ep": 34,
+      "type": "manga_canon",
+      "title": "Tetsusaiga and Tenseiga",
+      "aired": "2001-07-09"
+    },
+    {
+      "ep": 35,
+      "type": "manga_canon",
+      "title": "The True Owner of the Great Sword!",
+      "aired": "2001-07-16"
+    },
+    {
+      "ep": 36,
+      "type": "manga_canon",
+      "title": "Kagome Kidnapped by Koga, the Wolf Demon!",
+      "aired": "2001-07-23"
+    },
+    {
+      "ep": 37,
+      "type": "manga_canon",
+      "title": "The Man Who Fell In Love With Kagome!",
+      "aired": "2001-07-30"
+    },
+    {
+      "ep": 38,
+      "type": "manga_canon",
+      "title": "Two Hearts, One Mind",
+      "aired": "2001-08-06"
+    },
+    {
+      "ep": 39,
+      "type": "manga_canon",
+      "title": "Trapped In A Duel To The Death!",
+      "aired": "2001-08-13"
+    },
+    {
+      "ep": 40,
+      "type": "manga_canon",
+      "title": "The Deadly Trap of Kagura the Wind Sorceress!",
+      "aired": "2001-08-20"
+    },
+    {
+      "ep": 41,
+      "type": "manga_canon",
+      "title": "Kagura's Dance and Kanna's Mirror",
+      "aired": "2001-08-27"
+    },
+    {
+      "ep": 42,
+      "type": "manga_canon",
+      "title": "The Wind Scar Fails",
+      "aired": "2001-09-03"
+    },
+    {
+      "ep": 43,
+      "type": "manga_canon",
+      "title": "Tetsusaiga Breaks",
+      "aired": "2001-09-10"
+    },
+    {
+      "ep": 44,
+      "type": "manga_canon",
+      "title": "Kaijinbo's Evil Sword",
+      "aired": "2001-09-17"
+    },
+    {
+      "ep": 45,
+      "type": "manga_canon",
+      "title": "Sesshomaru Wields Tokijin",
+      "aired": "2001-10-08"
+    },
+    {
+      "ep": 46,
+      "type": "manga_canon",
+      "title": "Juromaru and Kageromaru",
+      "aired": "2001-10-15"
+    },
+    {
+      "ep": 47,
+      "type": "manga_canon",
+      "title": "Onigumo's Heart Still Beats Within Naraku",
+      "aired": "2001-10-22"
+    },
+    {
+      "ep": 48,
+      "type": "manga_canon",
+      "title": "Return to the Place Where We First Met",
+      "aired": "2001-10-29"
+    },
+    {
+      "ep": 49,
+      "type": "manga_canon",
+      "title": "Kohaku's Lost Memory",
+      "aired": "2001-11-05"
+    },
+    {
+      "ep": 50,
+      "type": "manga_canon",
+      "title": "That Unforgettable Face!",
+      "aired": "2001-11-12"
+    },
+    {
+      "ep": 51,
+      "type": "manga_canon",
+      "title": "Inuyasha's Soul, Devoured",
+      "aired": "2001-11-19"
+    },
+    {
+      "ep": 52,
+      "type": "manga_canon",
+      "title": "The Demon's True Nature",
+      "aired": "2001-11-26"
+    },
+    {
+      "ep": 53,
+      "type": "manga_canon",
+      "title": "Father's Old Enemy: Ryukotsusei",
+      "aired": "2001-12-03"
+    },
+    {
+      "ep": 54,
+      "type": "manga_canon",
+      "title": "The Backlash Wave: Tetsusaiga's Ultimate Technique",
+      "aired": "2001-12-10"
+    },
+    {
+      "ep": 55,
+      "type": "manga_canon",
+      "title": "The Stone Flower and Shippo's First Love",
+      "aired": "2001-12-17"
+    },
+    {
+      "ep": 56,
+      "type": "manga_canon",
+      "title": "Temptress In The Mist",
+      "aired": "2002-01-14"
+    },
+    {
+      "ep": 57,
+      "type": "mixed_canon_filler",
+      "title": "Fateful Night in Togenkyo, Part 1",
+      "aired": "2002-01-21"
+    },
+    {
+      "ep": 58,
+      "type": "mixed_canon_filler",
+      "title": "Fateful Night in Togenkyo, Part 2",
+      "aired": "2002-01-28"
+    },
+    {
+      "ep": 59,
+      "type": "filler",
+      "title": "The Beautiful Sister Apprentices",
+      "aired": "2002-02-04"
+    },
+    {
+      "ep": 60,
+      "type": "manga_canon",
+      "title": "The 50 Year-Old Curse Of The Dark Priestess",
+      "aired": "2002-02-11"
+    },
+    {
+      "ep": 61,
+      "type": "manga_canon",
+      "title": "Kikyo and the Dark Priestess",
+      "aired": "2002-02-18"
+    },
+    {
+      "ep": 62,
+      "type": "manga_canon",
+      "title": "Tsubaki's Unrelenting Evil Spell",
+      "aired": "2002-03-04"
+    },
+    {
+      "ep": 63,
+      "type": "filler",
+      "title": "The Red and White Priestesses",
+      "aired": "2002-03-11"
+    },
+    {
+      "ep": 64,
+      "type": "filler",
+      "title": "Giant Ogre of the Forbidden Tower",
+      "aired": "2002-03-18"
+    },
+    {
+      "ep": 65,
+      "type": "filler",
+      "title": "Farewell Days of My Youth",
+      "aired": "2002-04-08"
+    },
+    {
+      "ep": 66,
+      "type": "manga_canon",
+      "title": "Naraku's Barrier: Kagura's Decision",
+      "aired": "2002-04-15"
+    },
+    {
+      "ep": 67,
+      "type": "manga_canon",
+      "title": "The Howling Wind of Betrayal",
+      "aired": "2002-04-22"
+    },
+    {
+      "ep": 68,
+      "type": "filler",
+      "title": "Shippo Gets an Angry Challenge",
+      "aired": "2002-05-06"
+    },
+    {
+      "ep": 69,
+      "type": "mixed_canon_filler",
+      "title": "Terror of the Faceless Man",
+      "aired": "2002-05-13"
+    },
+    {
+      "ep": 70,
+      "type": "manga_canon",
+      "title": "Onigumo's Memory Restored",
+      "aired": "2002-05-20"
+    },
+    {
+      "ep": 71,
+      "type": "manga_canon",
+      "title": "Three-Sided Battle to the Death",
+      "aired": "2002-05-27"
+    },
+    {
+      "ep": 72,
+      "type": "filler",
+      "title": "Totosai's Rigid Training",
+      "aired": "2002-06-03"
+    },
+    {
+      "ep": 73,
+      "type": "manga_canon",
+      "title": "Shiori's Family and Inuyasha's Feelings",
+      "aired": "2002-06-10"
+    },
+    {
+      "ep": 74,
+      "type": "manga_canon",
+      "title": "The Red Tetsusaiga Breaks the Barrier!",
+      "aired": "2002-06-17"
+    },
+    {
+      "ep": 75,
+      "type": "filler",
+      "title": "The Plot of the Panther Devas",
+      "aired": "2002-06-24"
+    },
+    {
+      "ep": 76,
+      "type": "filler",
+      "title": "Target: Sesshomaru and Inuyasha",
+      "aired": "2002-07-01"
+    },
+    {
+      "ep": 77,
+      "type": "filler",
+      "title": "The Panther Tribe and the Two Swords of the Fang",
+      "aired": "2002-07-08"
+    },
+    {
+      "ep": 78,
+      "type": "filler",
+      "title": "Only You, Sango",
+      "aired": "2002-07-15"
+    },
+    {
+      "ep": 79,
+      "type": "filler",
+      "title": "Jaken's Plan to Steal Tetsusaiga",
+      "aired": "2002-07-22"
+    },
+    {
+      "ep": 80,
+      "type": "manga_canon",
+      "title": "Sesshomaru and the Abducted Rin",
+      "aired": "2002-07-29"
+    },
+    {
+      "ep": 81,
+      "type": "manga_canon",
+      "title": "Vanishing Point: Naraku Disappears",
+      "aired": "2002-08-05"
+    },
+    {
+      "ep": 82,
+      "type": "manga_canon",
+      "title": "Gap Between the Ages",
+      "aired": "2002-08-12"
+    },
+    {
+      "ep": 83,
+      "type": "mixed_canon_filler",
+      "title": "The Female Wolf Demon and the Lunar Rainbow Promise",
+      "aired": "2002-08-19"
+    },
+    {
+      "ep": 84,
+      "type": "mixed_canon_filler",
+      "title": "Koga's Bride-to-Be",
+      "aired": "2002-08-26"
+    },
+    {
+      "ep": 85,
+      "type": "manga_canon",
+      "title": "The Evil Within Demon's Head Castle",
+      "aired": "2002-09-02"
+    },
+    {
+      "ep": 86,
+      "type": "manga_canon",
+      "title": "Secret of the Possessed Princess",
+      "aired": "2002-09-09"
+    },
+    {
+      "ep": 87,
+      "type": "mixed_canon_filler",
+      "title": "Kikyo's Lonely Journey",
+      "aired": "2002-09-16"
+    },
+    {
+      "ep": 88,
+      "type": "manga_canon",
+      "title": "Three Sprites of the Monkey God",
+      "aired": "2002-10-14"
+    },
+    {
+      "ep": 89,
+      "type": "filler",
+      "title": "Nursing Battle of the Rival Lovers",
+      "aired": "2002-10-21"
+    },
+    {
+      "ep": 90,
+      "type": "filler",
+      "title": "Sota's Brave Confession of Love",
+      "aired": "2002-10-28"
+    },
+    {
+      "ep": 91,
+      "type": "filler",
+      "title": "The Suspicious Faith Healer and the Black Kirara",
+      "aired": "2002-11-04"
+    },
+    {
+      "ep": 92,
+      "type": "filler",
+      "title": "Plot of the Walking Dead",
+      "aired": "2002-11-18"
+    },
+    {
+      "ep": 93,
+      "type": "filler",
+      "title": "The Mysterious, Lecherous Monk",
+      "aired": "2002-11-25"
+    },
+    {
+      "ep": 94,
+      "type": "filler",
+      "title": "The Sacred Jewel Maker Part I",
+      "aired": "2002-12-02"
+    },
+    {
+      "ep": 95,
+      "type": "filler",
+      "title": "The Sacred Jewel Maker Part II",
+      "aired": "2002-12-09"
+    },
+    {
+      "ep": 96,
+      "type": "filler",
+      "title": "Jaken Falls ill",
+      "aired": "2003-01-13"
+    },
+    {
+      "ep": 97,
+      "type": "filler",
+      "title": "Kirara, Come Home!",
+      "aired": "2003-01-20"
+    },
+    {
+      "ep": 98,
+      "type": "filler",
+      "title": "Kikyo and Kagome: Alone in a Cave",
+      "aired": "2003-01-27"
+    },
+    {
+      "ep": 99,
+      "type": "filler",
+      "title": "Koga and Sesshomaru, A Dangerous Encounter",
+      "aired": "2003-02-03"
+    },
+    {
+      "ep": 100,
+      "type": "filler",
+      "title": "Truth Behind the Nightmare: Battle in the Forest of Sorrow",
+      "aired": "2003-02-10"
+    },
+    {
+      "ep": 101,
+      "type": "filler",
+      "title": "The Snow from Seven Years Past",
+      "aired": "2003-02-17"
+    },
+    {
+      "ep": 102,
+      "type": "mixed_canon_filler",
+      "title": "Assault on the Wolf-Demon Tribe",
+      "aired": "2003-02-24"
+    },
+    {
+      "ep": 103,
+      "type": "manga_canon",
+      "title": "The Band of Seven, Resurrected",
+      "aired": "2003-03-03"
+    },
+    {
+      "ep": 104,
+      "type": "manga_canon",
+      "title": "The Stealthy Poison User, Mukotsu",
+      "aired": "2003-03-10"
+    },
+    {
+      "ep": 105,
+      "type": "manga_canon",
+      "title": "The Ghastly Steel Machine",
+      "aired": "2003-03-17"
+    },
+    {
+      "ep": 106,
+      "type": "manga_canon",
+      "title": "Kagome, Miroku, and Sango: A Desperate Situation",
+      "aired": "2003-04-14"
+    },
+    {
+      "ep": 107,
+      "type": "manga_canon",
+      "title": "InuYasha Shows His Tears For the First Time",
+      "aired": "2003-04-21"
+    },
+    {
+      "ep": 108,
+      "type": "manga_canon",
+      "title": "The Secret of the Pure Light",
+      "aired": "2003-04-28"
+    },
+    {
+      "ep": 109,
+      "type": "manga_canon",
+      "title": "Hidden in the Mist: Onward to Mt. Hakurei",
+      "aired": "2003-05-05"
+    },
+    {
+      "ep": 110,
+      "type": "manga_canon",
+      "title": "Enter Bankotsu, The Leader of the Band of Seven",
+      "aired": "2003-05-12"
+    },
+    {
+      "ep": 111,
+      "type": "manga_canon",
+      "title": "The Big Clash: Banryu vs Wind Scar!",
+      "aired": "2003-05-19"
+    },
+    {
+      "ep": 112,
+      "type": "manga_canon",
+      "title": "Afloat on the Lake Surface: The Barrier of Hijiri Island",
+      "aired": "2003-05-26"
+    },
+    {
+      "ep": 113,
+      "type": "manga_canon",
+      "title": "The Sacred Vajra and the Mystery of the Living Buddha",
+      "aired": "2003-06-02"
+    },
+    {
+      "ep": 114,
+      "type": "manga_canon",
+      "title": "Koga's Solitary Battle",
+      "aired": "2003-06-09"
+    },
+    {
+      "ep": 115,
+      "type": "manga_canon",
+      "title": "Lured by the Black Light",
+      "aired": "2003-06-16"
+    },
+    {
+      "ep": 116,
+      "type": "manga_canon",
+      "title": "The Exposed Face of Truth",
+      "aired": "2003-06-23"
+    },
+    {
+      "ep": 117,
+      "type": "manga_canon",
+      "title": "Vanished in a River of Flames",
+      "aired": "2003-06-30"
+    },
+    {
+      "ep": 118,
+      "type": "manga_canon",
+      "title": "Into the Depths of Mt. Hakurei",
+      "aired": "2003-07-07"
+    },
+    {
+      "ep": 119,
+      "type": "manga_canon",
+      "title": "Divine Malice of the Saint",
+      "aired": "2003-07-14"
+    },
+    {
+      "ep": 120,
+      "type": "manga_canon",
+      "title": "Fare Thee Well: Jakotsu's Requiem",
+      "aired": "2003-07-28"
+    },
+    {
+      "ep": 121,
+      "type": "manga_canon",
+      "title": "Final Battle: The Last and Strongest of the Band of Seven",
+      "aired": "2003-08-04"
+    },
+    {
+      "ep": 122,
+      "type": "manga_canon",
+      "title": "The Power of Banryu! Duel to the Death on Mt. Hakurei",
+      "aired": "2003-08-11"
+    },
+    {
+      "ep": 123,
+      "type": "manga_canon",
+      "title": "Behind the Darkness - Naraku Reborn",
+      "aired": "2003-08-18"
+    },
+    {
+      "ep": 124,
+      "type": "manga_canon",
+      "title": "Farewell Kikyo, My Beloved",
+      "aired": "2003-08-25"
+    },
+    {
+      "ep": 125,
+      "type": "manga_canon",
+      "title": "The Darkness in Kagome's Heart",
+      "aired": "2003-09-01"
+    },
+    {
+      "ep": 126,
+      "type": "manga_canon",
+      "title": "Transform Heartache into Courage",
+      "aired": "2003-09-08"
+    },
+    {
+      "ep": 127,
+      "type": "mixed_canon_filler",
+      "title": "Don't Boil It! The Terrifying Dried-Up Demon",
+      "aired": "2003-09-15"
+    },
+    {
+      "ep": 128,
+      "type": "mixed_canon_filler",
+      "title": "Battle Against the Dried-Up Demons at the Cultural Festival",
+      "aired": "2003-10-13"
+    },
+    {
+      "ep": 129,
+      "type": "filler",
+      "title": "Chokyukai and the Abducted Bride",
+      "aired": "2003-10-20"
+    },
+    {
+      "ep": 130,
+      "type": "filler",
+      "title": "Shippo's New Technique, The Heart Scar!",
+      "aired": "2003-10-27"
+    },
+    {
+      "ep": 131,
+      "type": "manga_canon",
+      "title": "Trap of The Cursed Wall Hanging",
+      "aired": "2003-11-03"
+    },
+    {
+      "ep": 132,
+      "type": "manga_canon",
+      "title": "Miroku's Most Dangerous Confession",
+      "aired": "2003-11-10"
+    },
+    {
+      "ep": 133,
+      "type": "filler",
+      "title": "The Woman Who Loved Sesshomaru (Part 1)",
+      "aired": "2003-11-24"
+    },
+    {
+      "ep": 134,
+      "type": "filler",
+      "title": "The Woman Who Loved Sesshomaru (Part 2)",
+      "aired": "2003-11-24"
+    },
+    {
+      "ep": 135,
+      "type": "mixed_canon_filler",
+      "title": "The Last Banquet of Miroku's Master",
+      "aired": "2003-12-01"
+    },
+    {
+      "ep": 136,
+      "type": "filler",
+      "title": "A Strange Invisible Demon Appears!",
+      "aired": "2003-12-08"
+    },
+    {
+      "ep": 137,
+      "type": "filler",
+      "title": "An Ancestor Named Kagome",
+      "aired": "2004-01-12"
+    },
+    {
+      "ep": 138,
+      "type": "filler",
+      "title": "Mountain of Demons: Survival of the Duo",
+      "aired": "2004-01-19"
+    },
+    {
+      "ep": 139,
+      "type": "filler",
+      "title": "The Great Duel at Shoun Falls",
+      "aired": "2004-01-26"
+    },
+    {
+      "ep": 140,
+      "type": "filler",
+      "title": "Eternal Love, The Naginata of Kenkon",
+      "aired": "2004-02-02"
+    },
+    {
+      "ep": 141,
+      "type": "mixed_canon_filler",
+      "title": "Entei, The Demon Horse Unleashed",
+      "aired": "2004-02-09"
+    },
+    {
+      "ep": 142,
+      "type": "mixed_canon_filler",
+      "title": "Untamed Entei and Horrible Hakudoshi",
+      "aired": "2004-02-16"
+    },
+    {
+      "ep": 143,
+      "type": "manga_canon",
+      "title": "3000 Leagues in Search of Father",
+      "aired": "2004-02-23"
+    },
+    {
+      "ep": 144,
+      "type": "mixed_canon_filler",
+      "title": "Hosenki and the Last Shard",
+      "aired": "2004-03-01"
+    },
+    {
+      "ep": 145,
+      "type": "manga_canon",
+      "title": "Bizarre Guards at the Border of the Afterlife",
+      "aired": "2004-03-08"
+    },
+    {
+      "ep": 146,
+      "type": "manga_canon",
+      "title": "The Fiery Bird Master, Princess Abi",
+      "aired": "2004-03-15"
+    },
+    {
+      "ep": 147,
+      "type": "mixed_canon_filler",
+      "title": "The Tragic Love Song of Destiny (Part 1)",
+      "aired": "2004-04-19"
+    },
+    {
+      "ep": 148,
+      "type": "mixed_canon_filler",
+      "title": "The Tragic Love Song of Destiny (Part 2)",
+      "aired": "2004-04-19"
+    },
+    {
+      "ep": 149,
+      "type": "manga_canon",
+      "title": "The Single Arrow of Chaos",
+      "aired": "2004-04-26"
+    },
+    {
+      "ep": 150,
+      "type": "manga_canon",
+      "title": "The Mysterious Light that Guides the Saint",
+      "aired": "2004-05-03"
+    },
+    {
+      "ep": 151,
+      "type": "manga_canon",
+      "title": "Kagome's Instinctive Choice",
+      "aired": "2004-05-10"
+    },
+    {
+      "ep": 152,
+      "type": "manga_canon",
+      "title": "Protect and Plunder!",
+      "aired": "2004-05-17"
+    },
+    {
+      "ep": 153,
+      "type": "manga_canon",
+      "title": "The Cruel Reunion of Fate",
+      "aired": "2004-05-24"
+    },
+    {
+      "ep": 154,
+      "type": "manga_canon",
+      "title": "The Demon Linked with the Netherworld",
+      "aired": "2004-05-31"
+    },
+    {
+      "ep": 155,
+      "type": "manga_canon",
+      "title": "The Demon Protector of the Sacred Jewel Shard",
+      "aired": "2004-06-07"
+    },
+    {
+      "ep": 156,
+      "type": "manga_canon",
+      "title": "Final Battle at the Graveside! Sesshomaru vs. Inuyasha",
+      "aired": "2004-06-14"
+    },
+    {
+      "ep": 157,
+      "type": "manga_canon",
+      "title": "Destroy Naraku with the Adamant Barrage",
+      "aired": "2004-06-21"
+    },
+    {
+      "ep": 158,
+      "type": "manga_canon",
+      "title": "Stampede of the Countless Demon Rats",
+      "aired": "2004-07-05"
+    },
+    {
+      "ep": 159,
+      "type": "manga_canon",
+      "title": "Kohaku's Decision and Sango's Heart",
+      "aired": "2004-07-12"
+    },
+    {
+      "ep": 160,
+      "type": "mixed_canon_filler",
+      "title": "The Lucky but Two-Timing Scoundrel",
+      "aired": "2004-07-26"
+    },
+    {
+      "ep": 161,
+      "type": "manga_canon",
+      "title": "Miroku's Past Mistake",
+      "aired": "2004-08-02"
+    },
+    {
+      "ep": 162,
+      "type": "filler",
+      "title": "Forever with Lord Sesshomaru",
+      "aired": "2004-08-09"
+    },
+    {
+      "ep": 163,
+      "type": "filler",
+      "title": "Kohaku, Sango and Kirara: The Secret Flower Garden",
+      "aired": "2004-08-23"
+    },
+    {
+      "ep": 164,
+      "type": "manga_canon",
+      "title": "Possessed by a Parasite: Shippo, Our Worst Enemy!",
+      "aired": "2004-08-30"
+    },
+    {
+      "ep": 165,
+      "type": "manga_canon",
+      "title": "The Ultimate Key to Defeating Naraku",
+      "aired": "2004-09-06"
+    },
+    {
+      "ep": 166,
+      "type": "manga_canon",
+      "title": "The Bond Between Them, Use the Sacred Jewel Shard! Part 1",
+      "aired": "2004-09-13"
+    },
+    {
+      "ep": 167,
+      "type": "manga_canon",
+      "title": "The Bond Between Them, Use the Sacred Jewel Shard! Part 2",
+      "aired": "2004-09-13"
+    },
+    {
+      "ep": 168,
+      "type": "manga_canon",
+      "title": "Naraku's Heart",
+      "aired": "2009-10-03"
+    },
+    {
+      "ep": 169,
+      "type": "manga_canon",
+      "title": "Kagura's Wind",
+      "aired": "2009-10-10"
+    },
+    {
+      "ep": 170,
+      "type": "manga_canon",
+      "title": "Meido Zangetsuha",
+      "aired": "2009-10-17"
+    },
+    {
+      "ep": 171,
+      "type": "manga_canon",
+      "title": "Dragon-Scaled Tessaiga",
+      "aired": "2009-10-24"
+    },
+    {
+      "ep": 172,
+      "type": "manga_canon",
+      "title": "The Great Holy Demon Spirit’s Test",
+      "aired": "2009-10-31"
+    },
+    {
+      "ep": 173,
+      "type": "manga_canon",
+      "title": "The End of Moryomaru",
+      "aired": "2009-11-07"
+    },
+    {
+      "ep": 174,
+      "type": "manga_canon",
+      "title": "Mausoleum of Mount Azusa",
+      "aired": "2009-11-14"
+    },
+    {
+      "ep": 175,
+      "type": "manga_canon",
+      "title": "Among the Twinkling Stars",
+      "aired": "2009-11-21"
+    },
+    {
+      "ep": 176,
+      "type": "manga_canon",
+      "title": "Sesshomaru in the Underworld",
+      "aired": "2009-11-28"
+    },
+    {
+      "ep": 177,
+      "type": "manga_canon",
+      "title": "Flowers Drenched in Sadness",
+      "aired": "2009-12-05"
+    },
+    {
+      "ep": 178,
+      "type": "manga_canon",
+      "title": "Kanna's Gravestone",
+      "aired": "2009-12-12"
+    },
+    {
+      "ep": 179,
+      "type": "manga_canon",
+      "title": "Sango's Feelings, Miroku's Resolve",
+      "aired": "2009-12-19"
+    },
+    {
+      "ep": 180,
+      "type": "manga_canon",
+      "title": "A Complete Meido",
+      "aired": "2009-12-26"
+    },
+    {
+      "ep": 181,
+      "type": "manga_canon",
+      "title": "In Pursuit of Naraku",
+      "aired": "2010-01-04"
+    },
+    {
+      "ep": 182,
+      "type": "manga_canon",
+      "title": "True Heir",
+      "aired": "2010-01-11"
+    },
+    {
+      "ep": 183,
+      "type": "manga_canon",
+      "title": "Hitomiko's Barrier",
+      "aired": "2010-01-18"
+    },
+    {
+      "ep": 184,
+      "type": "manga_canon",
+      "title": "Magatsuhi's Evil Will",
+      "aired": "2010-01-25"
+    },
+    {
+      "ep": 185,
+      "type": "manga_canon",
+      "title": "The Day of Days",
+      "aired": "2010-02-01"
+    },
+    {
+      "ep": 186,
+      "type": "manga_canon",
+      "title": "Kohaku's Shard",
+      "aired": "2010-02-08"
+    },
+    {
+      "ep": 187,
+      "type": "manga_canon",
+      "title": "When the Jewel Is Whole",
+      "aired": "2010-02-15"
+    },
+    {
+      "ep": 188,
+      "type": "manga_canon",
+      "title": "Inside Naraku",
+      "aired": "2010-02-22"
+    },
+    {
+      "ep": 189,
+      "type": "manga_canon",
+      "title": "Naraku's Trap of Darkness",
+      "aired": "2010-03-01"
+    },
+    {
+      "ep": 190,
+      "type": "manga_canon",
+      "title": "Naraku's Trap of Light",
+      "aired": "2010-03-08"
+    },
+    {
+      "ep": 191,
+      "type": "manga_canon",
+      "title": "Naraku's Uncertain Wish",
+      "aired": "2010-03-15"
+    },
+    {
+      "ep": 192,
+      "type": "manga_canon",
+      "title": "Thoughts Fall Short",
+      "aired": "2010-03-22"
+    },
+    {
+      "ep": 193,
+      "type": "manga_canon",
+      "title": "Toward Tomorrow",
+      "aired": "2010-03-29"
+    }
+  ]
+}

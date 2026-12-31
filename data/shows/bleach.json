@@ -1,0 +1,2265 @@
+{
+  "slug": "bleach",
+  "title": "BLEACH",
+  "sourceUrl": "https://www.animefillerlist.com/shows/bleach",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 366,
+  "fillerCount": 163,
+  "fillerRanges": [
+    [
+      33,
+      33
+    ],
+    [
+      50,
+      50
+    ],
+    [
+      64,
+      108
+    ],
+    [
+      128,
+      137
+    ],
+    [
+      147,
+      149
+    ],
+    [
+      168,
+      189
+    ],
+    [
+      204,
+      205
+    ],
+    [
+      213,
+      214
+    ],
+    [
+      228,
+      266
+    ],
+    [
+      287,
+      287
+    ],
+    [
+      298,
+      299
+    ],
+    [
+      303,
+      305
+    ],
+    [
+      311,
+      341
+    ],
+    [
+      355,
+      355
+    ]
+  ],
+  "animeCanonRanges": [],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "manga_canon",
+      "title": "The Day I Became a Shinigami",
+      "aired": "2004-10-05"
+    },
+    {
+      "ep": 2,
+      "type": "manga_canon",
+      "title": "The Shinigami's Work",
+      "aired": "2004-10-12"
+    },
+    {
+      "ep": 3,
+      "type": "manga_canon",
+      "title": "The Older Brother's Wish, the Younger Sister's Wish",
+      "aired": "2004-10-19"
+    },
+    {
+      "ep": 4,
+      "type": "manga_canon",
+      "title": "Cursed Parakeet",
+      "aired": "2004-10-26"
+    },
+    {
+      "ep": 5,
+      "type": "manga_canon",
+      "title": "Beat the Invisible Enemy!",
+      "aired": "2004-11-02"
+    },
+    {
+      "ep": 6,
+      "type": "manga_canon",
+      "title": "Fight to the Death! Ichigo vs. Ichigo",
+      "aired": "2004-11-09"
+    },
+    {
+      "ep": 7,
+      "type": "manga_canon",
+      "title": "Greetings from a Stuffed Lion",
+      "aired": "2004-11-16"
+    },
+    {
+      "ep": 8,
+      "type": "mixed_canon_filler",
+      "title": "June 17, Memories in the Rain",
+      "aired": "2004-11-23"
+    },
+    {
+      "ep": 9,
+      "type": "manga_canon",
+      "title": "Unbeatable Enemy",
+      "aired": "2004-11-30"
+    },
+    {
+      "ep": 10,
+      "type": "manga_canon",
+      "title": "Assault on Trip at Sacred Ground!",
+      "aired": "2004-12-07"
+    },
+    {
+      "ep": 11,
+      "type": "manga_canon",
+      "title": "The Legendary Quincy",
+      "aired": "2004-12-14"
+    },
+    {
+      "ep": 12,
+      "type": "manga_canon",
+      "title": "A Gentle Right Arm",
+      "aired": "2004-12-21"
+    },
+    {
+      "ep": 13,
+      "type": "manga_canon",
+      "title": "Flower and Hollow",
+      "aired": "2004-12-28"
+    },
+    {
+      "ep": 14,
+      "type": "manga_canon",
+      "title": "Back to Back, a Fight to the Death!",
+      "aired": "2005-01-11"
+    },
+    {
+      "ep": 15,
+      "type": "manga_canon",
+      "title": "Kon's Great Plan",
+      "aired": "2005-01-18"
+    },
+    {
+      "ep": 16,
+      "type": "manga_canon",
+      "title": "Encounter, Renji Abarai!",
+      "aired": "2005-01-25"
+    },
+    {
+      "ep": 17,
+      "type": "manga_canon",
+      "title": "Ichigo Dies!",
+      "aired": "2005-02-01"
+    },
+    {
+      "ep": 18,
+      "type": "manga_canon",
+      "title": "Reclaim! The Power of the Shinigami!",
+      "aired": "2005-02-08"
+    },
+    {
+      "ep": 19,
+      "type": "manga_canon",
+      "title": "Ichigo Becomes a Hollow!",
+      "aired": "2005-02-15"
+    },
+    {
+      "ep": 20,
+      "type": "manga_canon",
+      "title": "Gin Ichimaru's Shadow",
+      "aired": "2005-02-22"
+    },
+    {
+      "ep": 21,
+      "type": "manga_canon",
+      "title": "Enter! The World of the Shinigami",
+      "aired": "2005-03-01"
+    },
+    {
+      "ep": 22,
+      "type": "manga_canon",
+      "title": "The Man Who Hates Shinigami",
+      "aired": "2005-03-08"
+    },
+    {
+      "ep": 23,
+      "type": "manga_canon",
+      "title": "14 Days Before Rukia's Execution",
+      "aired": "2005-03-15"
+    },
+    {
+      "ep": 24,
+      "type": "manga_canon",
+      "title": "Assemble! The 13 Divisions",
+      "aired": "2005-03-22"
+    },
+    {
+      "ep": 25,
+      "type": "manga_canon",
+      "title": "Penetrate the Center with an Enormous Bombshell?",
+      "aired": "2005-03-29"
+    },
+    {
+      "ep": 26,
+      "type": "manga_canon",
+      "title": "Formation! The Worst Tag",
+      "aired": "2005-04-05"
+    },
+    {
+      "ep": 27,
+      "type": "mixed_canon_filler",
+      "title": "Release the Death Blow!",
+      "aired": "2005-04-12"
+    },
+    {
+      "ep": 28,
+      "type": "manga_canon",
+      "title": "Orihime Targeted",
+      "aired": "2005-04-19"
+    },
+    {
+      "ep": 29,
+      "type": "manga_canon",
+      "title": "Breakthrough! The Shinigami's Encompassing Net",
+      "aired": "2005-04-26"
+    },
+    {
+      "ep": 30,
+      "type": "manga_canon",
+      "title": "Renji's Confrontation",
+      "aired": "2005-05-03"
+    },
+    {
+      "ep": 31,
+      "type": "manga_canon",
+      "title": "The Resolution to Kill",
+      "aired": "2005-05-10"
+    },
+    {
+      "ep": 32,
+      "type": "mixed_canon_filler",
+      "title": "Stars and the Stray",
+      "aired": "2005-05-17"
+    },
+    {
+      "ep": 33,
+      "type": "filler",
+      "title": "Miracle! The Mysterious New Hero",
+      "aired": "2005-05-26"
+    },
+    {
+      "ep": 34,
+      "type": "manga_canon",
+      "title": "Tragedy of Dawn",
+      "aired": "2005-06-01"
+    },
+    {
+      "ep": 35,
+      "type": "manga_canon",
+      "title": "Aizen Assassinated! The Darkness Which Approaches",
+      "aired": "2005-06-07"
+    },
+    {
+      "ep": 36,
+      "type": "manga_canon",
+      "title": "Kenpachi Zaraki Approaches!",
+      "aired": "2005-06-14"
+    },
+    {
+      "ep": 37,
+      "type": "manga_canon",
+      "title": "Motive of the Fist",
+      "aired": "2005-06-21"
+    },
+    {
+      "ep": 38,
+      "type": "manga_canon",
+      "title": "Desperation! The Broken Zangetsu",
+      "aired": "2005-06-28"
+    },
+    {
+      "ep": 39,
+      "type": "manga_canon",
+      "title": "The Immortal Man",
+      "aired": "2005-07-05"
+    },
+    {
+      "ep": 40,
+      "type": "manga_canon",
+      "title": "The Shinigami whom Ganju Met",
+      "aired": "2005-07-12"
+    },
+    {
+      "ep": 41,
+      "type": "manga_canon",
+      "title": "Reunion, Ichigo and Rukia",
+      "aired": "2005-07-19"
+    },
+    {
+      "ep": 42,
+      "type": "manga_canon",
+      "title": "Yoruichi, Goddess of Flash, Dances!",
+      "aired": "2005-07-26"
+    },
+    {
+      "ep": 43,
+      "type": "manga_canon",
+      "title": "The Despicable Shinigami",
+      "aired": "2005-08-02"
+    },
+    {
+      "ep": 44,
+      "type": "manga_canon",
+      "title": "Ishida Ultimate Power!",
+      "aired": "2005-08-09"
+    },
+    {
+      "ep": 45,
+      "type": "manga_canon",
+      "title": "Overcome Your Limits!",
+      "aired": "2005-08-16"
+    },
+    {
+      "ep": 46,
+      "type": "mixed_canon_filler",
+      "title": "Authentic Records! School of Shinigami",
+      "aired": "2005-08-23"
+    },
+    {
+      "ep": 47,
+      "type": "manga_canon",
+      "title": "The Avengers",
+      "aired": "2005-08-30"
+    },
+    {
+      "ep": 48,
+      "type": "manga_canon",
+      "title": "Hitsugaya Roars!",
+      "aired": "2005-09-06"
+    },
+    {
+      "ep": 49,
+      "type": "manga_canon",
+      "title": "Rukia's Nightmare",
+      "aired": "2005-09-13"
+    },
+    {
+      "ep": 50,
+      "type": "filler",
+      "title": "The Reviving Lion",
+      "aired": "2005-09-20"
+    },
+    {
+      "ep": 51,
+      "type": "manga_canon",
+      "title": "Morning of the Sentence",
+      "aired": "2005-09-27"
+    },
+    {
+      "ep": 52,
+      "type": "manga_canon",
+      "title": "Renji, Oath of the Soul! Death Match with Byakuya",
+      "aired": "2005-10-04"
+    },
+    {
+      "ep": 53,
+      "type": "manga_canon",
+      "title": "Gin Ichimaru's Temptation, Resolution Shattered",
+      "aired": "2005-10-04"
+    },
+    {
+      "ep": 54,
+      "type": "manga_canon",
+      "title": "An Accomplished Oath! Get Back Rukia!",
+      "aired": "2005-10-18"
+    },
+    {
+      "ep": 55,
+      "type": "manga_canon",
+      "title": "The Strongest Shinigami! Ultimate Confrontation Between Teacher and Students",
+      "aired": "2005-10-25"
+    },
+    {
+      "ep": 56,
+      "type": "manga_canon",
+      "title": "Supersonic Battle! Determine the Goddess of Battle",
+      "aired": "2005-11-01"
+    },
+    {
+      "ep": 57,
+      "type": "manga_canon",
+      "title": "Senbonzakura, Crushed! Zangetsu Thrusts Through the Sky",
+      "aired": "2005-11-08"
+    },
+    {
+      "ep": 58,
+      "type": "manga_canon",
+      "title": "Unseal! The Black Blade, the Miraculous Power",
+      "aired": "2005-11-15"
+    },
+    {
+      "ep": 59,
+      "type": "manga_canon",
+      "title": "Conclusion of the Death Match! White Pride and Black Desire",
+      "aired": "2005-11-22"
+    },
+    {
+      "ep": 60,
+      "type": "manga_canon",
+      "title": "Reality of the Despair, the Assassin's Dagger is Swung",
+      "aired": "2005-12-06"
+    },
+    {
+      "ep": 61,
+      "type": "manga_canon",
+      "title": "Aizen Stands! Horrible Ambitions",
+      "aired": "2005-12-13"
+    },
+    {
+      "ep": 62,
+      "type": "manga_canon",
+      "title": "Gather Together! Group of the Strongest Shinigami",
+      "aired": "2005-12-20"
+    },
+    {
+      "ep": 63,
+      "type": "manga_canon",
+      "title": "Rukia's Resolution, Ichigo's Feelings",
+      "aired": "2006-01-10"
+    },
+    {
+      "ep": 64,
+      "type": "filler",
+      "title": "New School Term, Renji Has Come to the Material World?!",
+      "aired": "2006-01-17"
+    },
+    {
+      "ep": 65,
+      "type": "filler",
+      "title": "Creeping Terror, the Second Victim",
+      "aired": "2006-01-24"
+    },
+    {
+      "ep": 66,
+      "type": "filler",
+      "title": "Breakthrough! The Trap Hidden in the Labyrinth",
+      "aired": "2006-01-31"
+    },
+    {
+      "ep": 67,
+      "type": "filler",
+      "title": "Death Game! The Missing Classmate",
+      "aired": "2006-02-07"
+    },
+    {
+      "ep": 68,
+      "type": "filler",
+      "title": "True Identity of the Devil, the Secret which Is Revealed",
+      "aired": "2006-02-14"
+    },
+    {
+      "ep": 69,
+      "type": "filler",
+      "title": "Bounts! The Soul Hunters!",
+      "aired": "2006-02-14"
+    },
+    {
+      "ep": 70,
+      "type": "filler",
+      "title": "Rukia's Return! Revival of the Substitute Team!",
+      "aired": "2006-02-21"
+    },
+    {
+      "ep": 71,
+      "type": "filler",
+      "title": "The Moment of Collision! An Evil Hand Draws Near to the Quincy",
+      "aired": "2006-03-07"
+    },
+    {
+      "ep": 72,
+      "type": "filler",
+      "title": "Water Attack! Escape from the Shutdown Hospital",
+      "aired": "2006-03-14"
+    },
+    {
+      "ep": 73,
+      "type": "filler",
+      "title": "Gathering Bounts! The Man Who Makes His Move",
+      "aired": "2006-03-28"
+    },
+    {
+      "ep": 74,
+      "type": "filler",
+      "title": "Memories of an Eternally Living Clan",
+      "aired": "2006-03-28"
+    },
+    {
+      "ep": 75,
+      "type": "filler",
+      "title": "Earth-Shattering Event at 11th Squad! The Shinigami Who Rises Again",
+      "aired": "2006-04-04"
+    },
+    {
+      "ep": 76,
+      "type": "filler",
+      "title": "Crashing Force! Fried vs. Zangetsu",
+      "aired": "2006-04-04"
+    },
+    {
+      "ep": 77,
+      "type": "filler",
+      "title": "Unfading Grudge! The Shinigami whom Kenpachi Killed",
+      "aired": "2006-04-11"
+    },
+    {
+      "ep": 78,
+      "type": "filler",
+      "title": "Shocking Revelations for the 13 Divisions!! The Truth Buried in History",
+      "aired": "2006-05-02"
+    },
+    {
+      "ep": 79,
+      "type": "filler",
+      "title": "Yoshino's Decision of Death",
+      "aired": "2006-05-09"
+    },
+    {
+      "ep": 80,
+      "type": "filler",
+      "title": "Assault from a Formidable Enemy! A Tiny Final Line of Defense?!",
+      "aired": "2006-05-16"
+    },
+    {
+      "ep": 81,
+      "type": "filler",
+      "title": "Hitsugaya Moves! The Attacked City",
+      "aired": "2006-05-23"
+    },
+    {
+      "ep": 82,
+      "type": "filler",
+      "title": "Ichigo vs. Dalk! Appearance of the Faded Darkness",
+      "aired": "2006-05-30"
+    },
+    {
+      "ep": 83,
+      "type": "filler",
+      "title": "Grey Shadow, the Secret of the Dolls",
+      "aired": "2006-06-06"
+    },
+    {
+      "ep": 84,
+      "type": "filler",
+      "title": "Dissension in the Substitute Team? Rukia's Betrayal",
+      "aired": "2006-06-13"
+    },
+    {
+      "ep": 85,
+      "type": "filler",
+      "title": "Deadly Battle of Tears! Rukia vs. Orihime",
+      "aired": "2006-06-13"
+    },
+    {
+      "ep": 86,
+      "type": "filler",
+      "title": "Rangiku Dances! Slice the Invisible Enemy!",
+      "aired": "2006-06-20"
+    },
+    {
+      "ep": 87,
+      "type": "filler",
+      "title": "Byakuya Is Summoned! The Gotei 13 Start to Move",
+      "aired": "2006-07-04"
+    },
+    {
+      "ep": 88,
+      "type": "filler",
+      "title": "Annihilation of the Lieutenants!? Trap in the Underground Cave",
+      "aired": "2006-07-11"
+    },
+    {
+      "ep": 89,
+      "type": "filler",
+      "title": "Rematch?! Ishida vs. Nemu",
+      "aired": "2006-07-18"
+    },
+    {
+      "ep": 90,
+      "type": "filler",
+      "title": "Renji Abarai, Bankai of the Soul!",
+      "aired": "2006-07-25"
+    },
+    {
+      "ep": 91,
+      "type": "filler",
+      "title": "Shinigami and Quincy, the Reviving Power",
+      "aired": "2006-08-01"
+    },
+    {
+      "ep": 92,
+      "type": "filler",
+      "title": "Invasion of the Shinigami World, Again",
+      "aired": "2006-08-08"
+    },
+    {
+      "ep": 93,
+      "type": "filler",
+      "title": "The Bount Assault! The Gotei 13 of Destructive Earthquake",
+      "aired": "2006-08-15"
+    },
+    {
+      "ep": 94,
+      "type": "filler",
+      "title": "Hitsugaya's Decision! The Clash Approaches",
+      "aired": "2006-08-22"
+    },
+    {
+      "ep": 95,
+      "type": "filler",
+      "title": "Byakuya Takes the Field! Dance of the Wind-Splitting Cherry Blossoms",
+      "aired": "2006-09-05"
+    },
+    {
+      "ep": 96,
+      "type": "filler",
+      "title": "Ichigo, Byakuya, Kariya, The Battle of the Three Extremes!",
+      "aired": "2006-09-12"
+    },
+    {
+      "ep": 97,
+      "type": "filler",
+      "title": "Hitsugaya Strikes! Slice the Enemy in the Middle of the Forest",
+      "aired": "2006-09-19"
+    },
+    {
+      "ep": 98,
+      "type": "filler",
+      "title": "Clash! Kenpachi Zaraki vs. Maki Ichinose",
+      "aired": "2006-10-04"
+    },
+    {
+      "ep": 99,
+      "type": "filler",
+      "title": "Shinigami vs. Shinigami! The Uncontrollable Power",
+      "aired": "2006-10-11"
+    },
+    {
+      "ep": 100,
+      "type": "filler",
+      "title": "Suì-Fēng Dies? The Last of the Special Forces",
+      "aired": "2006-10-18"
+    },
+    {
+      "ep": 101,
+      "type": "filler",
+      "title": "Mayuri's Bankai!! Sawatari: Clash of the Demon",
+      "aired": "2006-11-01"
+    },
+    {
+      "ep": 102,
+      "type": "filler",
+      "title": "The Last Quincy! The Exploding Power",
+      "aired": "2006-11-08"
+    },
+    {
+      "ep": 103,
+      "type": "filler",
+      "title": "Ishida, Exceeding the Limits to Attack!",
+      "aired": "2006-11-15"
+    },
+    {
+      "ep": 104,
+      "type": "filler",
+      "title": "10th Division's Death Struggle! The Release of Hyōrinmaru",
+      "aired": "2006-11-22"
+    },
+    {
+      "ep": 105,
+      "type": "filler",
+      "title": "Kariya! Countdown to the Detonation",
+      "aired": "2006-11-29"
+    },
+    {
+      "ep": 106,
+      "type": "filler",
+      "title": "Life and Revenge! Ishida, the Ultimate Choice",
+      "aired": "2006-12-06"
+    },
+    {
+      "ep": 107,
+      "type": "filler",
+      "title": "The Swung-Down Edge! The Moment of Ruin",
+      "aired": "2006-12-13"
+    },
+    {
+      "ep": 108,
+      "type": "filler",
+      "title": "The Wailing Bount! The Last Clash",
+      "aired": "2006-12-20"
+    },
+    {
+      "ep": 109,
+      "type": "mixed_canon_filler",
+      "title": "Ichigo and Rukia, Thoughts in the Revolving Around Heaven",
+      "aired": "2007-01-04"
+    },
+    {
+      "ep": 110,
+      "type": "manga_canon",
+      "title": "Reopening of the Substitute Business! The Terrifying Transfer Student",
+      "aired": "2007-01-10"
+    },
+    {
+      "ep": 111,
+      "type": "mixed_canon_filler",
+      "title": "Shock! The Father's True Identity",
+      "aired": "2007-01-17"
+    },
+    {
+      "ep": 112,
+      "type": "manga_canon",
+      "title": "The Commencement of War, Visoreds and the Arrancars",
+      "aired": "2007-01-24"
+    },
+    {
+      "ep": 113,
+      "type": "manga_canon",
+      "title": "Prelude to the Apocalypse, The Arrancar's Offensive",
+      "aired": "2007-01-31"
+    },
+    {
+      "ep": 114,
+      "type": "manga_canon",
+      "title": "Reunion, Ichigo and Rukia and Soul Reapers",
+      "aired": "2007-02-07"
+    },
+    {
+      "ep": 115,
+      "type": "manga_canon",
+      "title": "Mission! The Soul Reapers Have Come",
+      "aired": "2007-02-14"
+    },
+    {
+      "ep": 116,
+      "type": "mixed_canon_filler",
+      "title": "The Evil Eye, Aizen Returns",
+      "aired": "2007-02-21"
+    },
+    {
+      "ep": 117,
+      "type": "manga_canon",
+      "title": "Rukia's Battle Commences! The Freezing White Blade",
+      "aired": "2007-02-28"
+    },
+    {
+      "ep": 118,
+      "type": "manga_canon",
+      "title": "Ikkaku's Bankai! The Power That Breaks Everything",
+      "aired": "2007-03-07"
+    },
+    {
+      "ep": 119,
+      "type": "mixed_canon_filler",
+      "title": "Zaraki Division's Secret Story! The Lucky Men",
+      "aired": "2007-03-21"
+    },
+    {
+      "ep": 120,
+      "type": "mixed_canon_filler",
+      "title": "Hitsugaya Scatters! The Broken Hyōrinmaru",
+      "aired": "2007-03-28"
+    },
+    {
+      "ep": 121,
+      "type": "manga_canon",
+      "title": "Clash! The Protector vs. The Bearer",
+      "aired": "2007-04-11"
+    },
+    {
+      "ep": 122,
+      "type": "manga_canon",
+      "title": "Visored! The Power of the Awakened",
+      "aired": "2007-04-18"
+    },
+    {
+      "ep": 123,
+      "type": "manga_canon",
+      "title": "Ichigo, Complete Hollowification!?",
+      "aired": "2007-04-25"
+    },
+    {
+      "ep": 124,
+      "type": "mixed_canon_filler",
+      "title": "Collision! Black Bankai and the White Bankai",
+      "aired": "2007-05-02"
+    },
+    {
+      "ep": 125,
+      "type": "manga_canon",
+      "title": "Urgent Report! Aizen's Terrifying Plan!",
+      "aired": "2007-05-09"
+    },
+    {
+      "ep": 126,
+      "type": "manga_canon",
+      "title": "Uryū vs. Ryūken! Clash of the Parent-Child Quincys",
+      "aired": "2007-05-16"
+    },
+    {
+      "ep": 127,
+      "type": "manga_canon",
+      "title": "Urahara's Decision, Orihime's Thoughts",
+      "aired": "2007-05-30"
+    },
+    {
+      "ep": 128,
+      "type": "filler",
+      "title": "The Nightmare Arrancar! Team Hitsugaya moves out",
+      "aired": "2007-06-06"
+    },
+    {
+      "ep": 129,
+      "type": "filler",
+      "title": "The Swooping Descent of the Dark Emissary! The Propagation of Malice",
+      "aired": "2007-06-13"
+    },
+    {
+      "ep": 130,
+      "type": "filler",
+      "title": "The Invisible Enemy! Hitsugaya's Merciless Decision",
+      "aired": "2007-06-20"
+    },
+    {
+      "ep": 131,
+      "type": "filler",
+      "title": "Rangiku's Tears, the Sorrowful Parting of Brother and Sister",
+      "aired": "2007-06-27"
+    },
+    {
+      "ep": 132,
+      "type": "filler",
+      "title": "Hitsugaya, Karin, and Soccer Ball",
+      "aired": "2007-07-04"
+    },
+    {
+      "ep": 133,
+      "type": "filler",
+      "title": "Ikkaku: The Hot-Blooded Kendo Tale",
+      "aired": "2007-07-11"
+    },
+    {
+      "ep": 134,
+      "type": "filler",
+      "title": "The Beautiful Patissier, Yumichika!",
+      "aired": "2007-07-18"
+    },
+    {
+      "ep": 135,
+      "type": "filler",
+      "title": "Kon is Deceived! Rangiku on the Lookout...",
+      "aired": "2007-07-25"
+    },
+    {
+      "ep": 136,
+      "type": "filler",
+      "title": "Civil War in Hueco Mundo! Ulquiorra's Death",
+      "aired": "2007-08-08"
+    },
+    {
+      "ep": 137,
+      "type": "filler",
+      "title": "The Malicious Battle, Aizen's Trap",
+      "aired": "2007-08-15"
+    },
+    {
+      "ep": 138,
+      "type": "manga_canon",
+      "title": "Hueco Mundo moves again! Hitsugaya vs. Yammy",
+      "aired": "2007-08-29"
+    },
+    {
+      "ep": 139,
+      "type": "manga_canon",
+      "title": "Ichigo vs. Grimmjow, the 11-second battle!",
+      "aired": "2007-09-05"
+    },
+    {
+      "ep": 140,
+      "type": "manga_canon",
+      "title": "Ulquiorra's Scheme, the Moment when the Sun Sets!",
+      "aired": "2007-09-12"
+    },
+    {
+      "ep": 141,
+      "type": "mixed_canon_filler",
+      "title": "Goodbye..., Kurosaki!",
+      "aired": "2007-09-19"
+    },
+    {
+      "ep": 142,
+      "type": "manga_canon",
+      "title": "Strict Order! The Forbidden Rescue of Orihime Inoue",
+      "aired": "2007-09-26"
+    },
+    {
+      "ep": 143,
+      "type": "mixed_canon_filler",
+      "title": "Grimmjow Revived",
+      "aired": "2007-10-03"
+    },
+    {
+      "ep": 144,
+      "type": "manga_canon",
+      "title": "Ishida and Chad, The Quickening of a New Power",
+      "aired": "2007-10-17"
+    },
+    {
+      "ep": 145,
+      "type": "manga_canon",
+      "title": "The Espada Gather! Aizen's Royal Assembly",
+      "aired": "2007-10-24"
+    },
+    {
+      "ep": 146,
+      "type": "mixed_canon_filler",
+      "title": "The Name's Nel! The Appearance of a Strange Arrancar",
+      "aired": "2007-10-31"
+    },
+    {
+      "ep": 147,
+      "type": "filler",
+      "title": "Forest of Menos! Search for the Missing Rukia",
+      "aired": "2007-11-07"
+    },
+    {
+      "ep": 148,
+      "type": "filler",
+      "title": "Ashido, The Soul Reaper Who Came from the Past",
+      "aired": "2007-11-14"
+    },
+    {
+      "ep": 149,
+      "type": "filler",
+      "title": "Through the Crumbling Forest, a Million Menos",
+      "aired": "2007-11-21"
+    },
+    {
+      "ep": 150,
+      "type": "manga_canon",
+      "title": "Oath! Back Here Alive Again",
+      "aired": "2007-11-28"
+    },
+    {
+      "ep": 151,
+      "type": "manga_canon",
+      "title": "The Raging Storm! Encounter with the Dancing Arrancar",
+      "aired": "2007-12-05"
+    },
+    {
+      "ep": 152,
+      "type": "manga_canon",
+      "title": "Ichigo Strikes Back! This Is My Bankai",
+      "aired": "2007-12-12"
+    },
+    {
+      "ep": 153,
+      "type": "manga_canon",
+      "title": "The Devilish Research! Szayel Aporro's Plan",
+      "aired": "2007-12-19"
+    },
+    {
+      "ep": 154,
+      "type": "manga_canon",
+      "title": "Rukia and Kaien, the Sorrowful Reunion",
+      "aired": "2007-12-26"
+    },
+    {
+      "ep": 155,
+      "type": "manga_canon",
+      "title": "Rukia Retaliates! Release the Desperate Kidō",
+      "aired": "2008-01-09"
+    },
+    {
+      "ep": 156,
+      "type": "mixed_canon_filler",
+      "title": "Ishida & Pesche, the United Attack of Friendship",
+      "aired": "2008-01-16"
+    },
+    {
+      "ep": 157,
+      "type": "manga_canon",
+      "title": "Ishida's Trump Card, Seele Schneider",
+      "aired": "2008-01-23"
+    },
+    {
+      "ep": 158,
+      "type": "manga_canon",
+      "title": "Right Arm of the Giant, Left Arm of the Devil",
+      "aired": "2008-01-30"
+    },
+    {
+      "ep": 159,
+      "type": "manga_canon",
+      "title": "Yasutora Sado Dies! Orihime's Tears",
+      "aired": "2008-02-06"
+    },
+    {
+      "ep": 160,
+      "type": "mixed_canon_filler",
+      "title": "Testament, Your Heart is Right Here...",
+      "aired": "2008-02-13"
+    },
+    {
+      "ep": 161,
+      "type": "mixed_canon_filler",
+      "title": "The Cruel Arrancar, Ulquiorra's Provocation",
+      "aired": "2008-02-20"
+    },
+    {
+      "ep": 162,
+      "type": "manga_canon",
+      "title": "Szayel Aporro Laughs, The Net Trapping Renji is Complete",
+      "aired": "2008-02-27"
+    },
+    {
+      "ep": 163,
+      "type": "manga_canon",
+      "title": "Shinigami and Quincy, The Battle with Madness",
+      "aired": "2008-03-05"
+    },
+    {
+      "ep": 164,
+      "type": "manga_canon",
+      "title": "Ishida's Strategy, 20-Second Offense and Defense",
+      "aired": "2008-03-12"
+    },
+    {
+      "ep": 165,
+      "type": "manga_canon",
+      "title": "The Murderous Intent Boils! The Joyful Grimmjow",
+      "aired": "2008-03-19"
+    },
+    {
+      "ep": 166,
+      "type": "manga_canon",
+      "title": "Desperate Effort vs. Desperate Effort! Hollowfied Ichigo",
+      "aired": "2008-04-09"
+    },
+    {
+      "ep": 167,
+      "type": "manga_canon",
+      "title": "The Moment of Conclusion, The End of Grimmjow",
+      "aired": "2008-04-16"
+    },
+    {
+      "ep": 168,
+      "type": "filler",
+      "title": "The New Captain Appears! His Name Is Shūsuke Amagai",
+      "aired": "2008-04-23"
+    },
+    {
+      "ep": 169,
+      "type": "filler",
+      "title": "New Development, the Dangerous Transfer Student Appears!",
+      "aired": "2008-05-07"
+    },
+    {
+      "ep": 170,
+      "type": "filler",
+      "title": "Desperate Struggle Under the Moonlit Night, the Mysterious Assassin and Zanpakutō",
+      "aired": "2008-05-14"
+    },
+    {
+      "ep": 171,
+      "type": "filler",
+      "title": "Kenryū, the Profusion of Blooming Crimson Flowers",
+      "aired": "2008-05-21"
+    },
+    {
+      "ep": 172,
+      "type": "filler",
+      "title": "Kifune Goes to War! The Violent Wind that Rages",
+      "aired": "2008-05-28"
+    },
+    {
+      "ep": 173,
+      "type": "filler",
+      "title": "The Appearance of the Great Evil! The Darkness in the House of Kasumiōji",
+      "aired": "2008-06-04"
+    },
+    {
+      "ep": 174,
+      "type": "filler",
+      "title": "Break the Mirror's Boundary! Ichigo's Captivity",
+      "aired": "2008-06-11"
+    },
+    {
+      "ep": 175,
+      "type": "filler",
+      "title": "The Revenging Assassin, Ichigo is Targeted",
+      "aired": "2008-06-18"
+    },
+    {
+      "ep": 176,
+      "type": "filler",
+      "title": "Mystery! The Sword-Consuming Assassin",
+      "aired": "2008-06-25"
+    },
+    {
+      "ep": 177,
+      "type": "filler",
+      "title": "The Reversal of Rukia! The Rampaging Blade",
+      "aired": "2008-06-25"
+    },
+    {
+      "ep": 178,
+      "type": "filler",
+      "title": "The Nightmare Which is Shown, Ichigo's Inside the Mirror",
+      "aired": "2008-07-02"
+    },
+    {
+      "ep": 179,
+      "type": "filler",
+      "title": "Confrontation!? Amagai vs. Gotei 13",
+      "aired": "2008-07-09"
+    },
+    {
+      "ep": 180,
+      "type": "filler",
+      "title": "The Princess's Decision, the Sorrowful Bride",
+      "aired": "2008-07-16"
+    },
+    {
+      "ep": 181,
+      "type": "filler",
+      "title": "The 2nd Division Sorties! Ichigo is Surrounded",
+      "aired": "2008-07-23"
+    },
+    {
+      "ep": 182,
+      "type": "filler",
+      "title": "Amagai's True Strength, the Released Zanpakuto！",
+      "aired": "2008-07-30"
+    },
+    {
+      "ep": 183,
+      "type": "filler",
+      "title": "The Darkness Which Moves! Kifune's True Colors",
+      "aired": "2008-08-06"
+    },
+    {
+      "ep": 184,
+      "type": "filler",
+      "title": "Kira and Kifune, Offense and Defense of the 3rd Division",
+      "aired": "2008-08-20"
+    },
+    {
+      "ep": 185,
+      "type": "filler",
+      "title": "Ice and Flame! Fierce Fight of Amagai vs. Hitsugaya",
+      "aired": "2008-08-27"
+    },
+    {
+      "ep": 186,
+      "type": "filler",
+      "title": "Sortie Orders! Suppress the House of Kasumiōji",
+      "aired": "2008-09-03"
+    },
+    {
+      "ep": 187,
+      "type": "filler",
+      "title": "Ichigo Rages! The Assassin's Secret",
+      "aired": "2008-09-10"
+    },
+    {
+      "ep": 188,
+      "type": "filler",
+      "title": "Duel! Amagai vs. Ichigo",
+      "aired": "2008-09-17"
+    },
+    {
+      "ep": 189,
+      "type": "filler",
+      "title": "The Fallen Shinigami's Pride",
+      "aired": "2008-10-07"
+    },
+    {
+      "ep": 190,
+      "type": "mixed_canon_filler",
+      "title": "Hueco Mundo Chapter Restart!",
+      "aired": "2008-10-14"
+    },
+    {
+      "ep": 191,
+      "type": "manga_canon",
+      "title": "The Frightening Banquet, Szayel Aporro Theater",
+      "aired": "2008-10-21"
+    },
+    {
+      "ep": 192,
+      "type": "manga_canon",
+      "title": "Nel's Secret, A Busty Beauty Joins the Battle!?",
+      "aired": "2008-10-28"
+    },
+    {
+      "ep": 193,
+      "type": "mixed_canon_filler",
+      "title": "Irresistible, Puppet Show of Terror",
+      "aired": "2008-11-04"
+    },
+    {
+      "ep": 194,
+      "type": "manga_canon",
+      "title": "Neliel's Past",
+      "aired": "2008-11-11"
+    },
+    {
+      "ep": 195,
+      "type": "manga_canon",
+      "title": "The Ultimate Union! Pesche's Seriousness",
+      "aired": "2008-11-18"
+    },
+    {
+      "ep": 196,
+      "type": "manga_canon",
+      "title": "Joining the Battle! The Strongest Soul Reaper Army Appears",
+      "aired": "2008-11-25"
+    },
+    {
+      "ep": 197,
+      "type": "manga_canon",
+      "title": "Byakuya's Bankai, The Quiet Anger",
+      "aired": "2008-12-02"
+    },
+    {
+      "ep": 198,
+      "type": "manga_canon",
+      "title": "The Two Scientists, Mayuri's Trap",
+      "aired": "2008-12-09"
+    },
+    {
+      "ep": 199,
+      "type": "manga_canon",
+      "title": "Holy Birth, The Resurrected Szayel Aporro",
+      "aired": "2008-12-16"
+    },
+    {
+      "ep": 200,
+      "type": "manga_canon",
+      "title": "The Hardest Body!? Cut Down Nnoitra",
+      "aired": "2008-12-23"
+    },
+    {
+      "ep": 201,
+      "type": "manga_canon",
+      "title": "Nnoitra Released! Multiplying Arms",
+      "aired": "2009-01-06"
+    },
+    {
+      "ep": 202,
+      "type": "manga_canon",
+      "title": "Fierce Fighting Conclusion! Who's the Strongest?",
+      "aired": "2009-01-13"
+    },
+    {
+      "ep": 203,
+      "type": "manga_canon",
+      "title": "Karakura Town Gathers! Aizen Versus the Soul Reapers",
+      "aired": "2009-01-20"
+    },
+    {
+      "ep": 204,
+      "type": "filler",
+      "title": "Ichigo's Seppuku Persuasion Strategy ☆",
+      "aired": "2009-01-27"
+    },
+    {
+      "ep": 205,
+      "type": "filler",
+      "title": "Thump! A Kemari Tournament Filled with Hollows",
+      "aired": "2009-02-03"
+    },
+    {
+      "ep": 206,
+      "type": "mixed_canon_filler",
+      "title": "The Past Chapter Begins! The Truth from 110 Years Ago",
+      "aired": "2009-02-10"
+    },
+    {
+      "ep": 207,
+      "type": "mixed_canon_filler",
+      "title": "12th Division's New Captain, Kisuke Urahara",
+      "aired": "2009-02-17"
+    },
+    {
+      "ep": 208,
+      "type": "manga_canon",
+      "title": "Aizen and the Genius Boy",
+      "aired": "2009-02-24"
+    },
+    {
+      "ep": 209,
+      "type": "mixed_canon_filler",
+      "title": "Muguruma 9th Division, Moves Out",
+      "aired": "2009-03-03"
+    },
+    {
+      "ep": 210,
+      "type": "manga_canon",
+      "title": "Hiyori Dies? The Beginning of Tragedy",
+      "aired": "2009-03-10"
+    },
+    {
+      "ep": 211,
+      "type": "manga_canon",
+      "title": "Betrayal! Aizen's Secret Maneuvers",
+      "aired": "2009-03-17"
+    },
+    {
+      "ep": 212,
+      "type": "manga_canon",
+      "title": "Rescue Hirako! Aizen vs. Urahara",
+      "aired": "2009-03-24"
+    },
+    {
+      "ep": 213,
+      "type": "filler",
+      "title": "The Konso Cop Karakuraiser is Born",
+      "aired": "2009-03-31"
+    },
+    {
+      "ep": 214,
+      "type": "filler",
+      "title": "Karakuraiser's Last Day",
+      "aired": "2009-04-07"
+    },
+    {
+      "ep": 215,
+      "type": "manga_canon",
+      "title": "Defend Karakura Town! Entire Appearance of the Shinigami",
+      "aired": "2009-04-14"
+    },
+    {
+      "ep": 216,
+      "type": "manga_canon",
+      "title": "Elite! The Four Shinigami",
+      "aired": "2009-04-21"
+    },
+    {
+      "ep": 217,
+      "type": "manga_canon",
+      "title": "Beautiful Little Devil Charlotte",
+      "aired": "2009-04-28"
+    },
+    {
+      "ep": 218,
+      "type": "manga_canon",
+      "title": "Kira, The Battle Within Despair",
+      "aired": "2009-05-05"
+    },
+    {
+      "ep": 219,
+      "type": "manga_canon",
+      "title": "Hisagi's Shikai! The Name is...",
+      "aired": "2009-05-12"
+    },
+    {
+      "ep": 220,
+      "type": "manga_canon",
+      "title": "Ikkaku Falls! The Shinigami's Crisis",
+      "aired": "2009-05-19"
+    },
+    {
+      "ep": 221,
+      "type": "manga_canon",
+      "title": "The Full Showdown! Soul Reapers vs. Espada",
+      "aired": "2009-05-26"
+    },
+    {
+      "ep": 222,
+      "type": "mixed_canon_filler",
+      "title": "The Most Evil Tag!? Suì-Fēng & Ōmaeda",
+      "aired": "2009-06-02"
+    },
+    {
+      "ep": 223,
+      "type": "mixed_canon_filler",
+      "title": "A Miraculous Body! Ggio Releases",
+      "aired": "2009-06-09"
+    },
+    {
+      "ep": 224,
+      "type": "manga_canon",
+      "title": "3 vs. 1 Battle! Rangiku's Crisis",
+      "aired": "2009-06-16"
+    },
+    {
+      "ep": 225,
+      "type": "manga_canon",
+      "title": "Vice-Captains Annihilated! The Terrifying Demonic Beast",
+      "aired": "2009-06-23"
+    },
+    {
+      "ep": 226,
+      "type": "manga_canon",
+      "title": "Fierce Fighting Concludes? Towards a New Battle!",
+      "aired": "2009-06-30"
+    },
+    {
+      "ep": 227,
+      "type": "manga_canon",
+      "title": "Wonderful Error",
+      "aired": "2009-07-07"
+    },
+    {
+      "ep": 228,
+      "type": "filler",
+      "title": "Summer! Sea! Swimsuit Festival!!",
+      "aired": "2009-07-14"
+    },
+    {
+      "ep": 229,
+      "type": "filler",
+      "title": "Cry of the Soul? The Rug Shinigami is Born!",
+      "aired": "2009-07-21"
+    },
+    {
+      "ep": 230,
+      "type": "filler",
+      "title": "A New Enemy! The Materialization of Zanpakutō",
+      "aired": "2009-07-28"
+    },
+    {
+      "ep": 231,
+      "type": "filler",
+      "title": "Byakuya, Disappearing with the Cherry Blossoms",
+      "aired": "2009-08-04"
+    },
+    {
+      "ep": 232,
+      "type": "filler",
+      "title": "Sode no Shirayuki vs. Rukia! Confused Heart",
+      "aired": "2009-08-11"
+    },
+    {
+      "ep": 233,
+      "type": "filler",
+      "title": "Zangetsu Becomes an Enemy",
+      "aired": "2009-08-18"
+    },
+    {
+      "ep": 234,
+      "type": "filler",
+      "title": "Renji Surprised?! The Two Zabimarus",
+      "aired": "2009-08-25"
+    },
+    {
+      "ep": 235,
+      "type": "filler",
+      "title": "Clash! Hisagi vs. Kazeshini",
+      "aired": "2009-09-01"
+    },
+    {
+      "ep": 236,
+      "type": "filler",
+      "title": "Release! The New Getsuga Tenshō",
+      "aired": "2009-09-08"
+    },
+    {
+      "ep": 237,
+      "type": "filler",
+      "title": "Suì-Fēng, Surrounding the Zanpakutō",
+      "aired": "2009-09-15"
+    },
+    {
+      "ep": 238,
+      "type": "filler",
+      "title": "Friendship? Hatred? Haineko & Tobiume",
+      "aired": "2009-09-22"
+    },
+    {
+      "ep": 239,
+      "type": "filler",
+      "title": "The Awakening Hyōrinmaru! Hitsugaya's Fierce Fight",
+      "aired": "2009-09-29"
+    },
+    {
+      "ep": 240,
+      "type": "filler",
+      "title": "Byakuya's Betrayal",
+      "aired": "2009-10-06"
+    },
+    {
+      "ep": 241,
+      "type": "filler",
+      "title": "For the Sake of Pride! Byakuya vs. Renji",
+      "aired": "2009-10-13"
+    },
+    {
+      "ep": 242,
+      "type": "filler",
+      "title": "Shinigami and Zanpakutō, Total Sortie",
+      "aired": "2009-10-20"
+    },
+    {
+      "ep": 243,
+      "type": "filler",
+      "title": "One-to-One Fight! Ichigo vs. Senbonzakura",
+      "aired": "2009-10-27"
+    },
+    {
+      "ep": 244,
+      "type": "filler",
+      "title": "The Long Awaited... Kenpachi Appears!",
+      "aired": "2009-11-03"
+    },
+    {
+      "ep": 245,
+      "type": "filler",
+      "title": "Pursue Byakuya! The Confused Gotei Divisions",
+      "aired": "2009-11-10"
+    },
+    {
+      "ep": 246,
+      "type": "filler",
+      "title": "Special Mission! Rescue Captain Commander Yamamoto!",
+      "aired": "2009-11-17"
+    },
+    {
+      "ep": 247,
+      "type": "filler",
+      "title": "Deceived Shinigami! The World Collapse Crisis",
+      "aired": "2009-11-24"
+    },
+    {
+      "ep": 248,
+      "type": "filler",
+      "title": "Dragon of Ice and Dragon of Flame! The Strongest Showdown!",
+      "aired": "2009-12-01"
+    },
+    {
+      "ep": 249,
+      "type": "filler",
+      "title": "Senbonzakura's Bankai! Offense and Defense of the Living World",
+      "aired": "2009-12-08"
+    },
+    {
+      "ep": 250,
+      "type": "filler",
+      "title": "That Man, for the Sake of the Kuchiki",
+      "aired": "2009-12-15"
+    },
+    {
+      "ep": 251,
+      "type": "filler",
+      "title": "Dark History! The Worst Shinigami Is Born",
+      "aired": "2009-12-22"
+    },
+    {
+      "ep": 252,
+      "type": "filler",
+      "title": "Byakuya, the Truth Behind His Betrayal",
+      "aired": "2010-01-05"
+    },
+    {
+      "ep": 253,
+      "type": "filler",
+      "title": "Muramasa's True Identity Revealed",
+      "aired": "2010-01-12"
+    },
+    {
+      "ep": 254,
+      "type": "filler",
+      "title": "Byakuya and Renji, the 6th Division Returns",
+      "aired": "2010-01-19"
+    },
+    {
+      "ep": 255,
+      "type": "filler",
+      "title": "Final Chapter - Zanpakutō The Alternate Tale",
+      "aired": "2010-01-26"
+    },
+    {
+      "ep": 256,
+      "type": "filler",
+      "title": "The Angered Byakuya! The Collapse of the Kuchiki House",
+      "aired": "2010-02-02"
+    },
+    {
+      "ep": 257,
+      "type": "filler",
+      "title": "A New Enemy! The True Nature of the Sword Fiends",
+      "aired": "2010-02-09"
+    },
+    {
+      "ep": 258,
+      "type": "filler",
+      "title": "Stray Snake, Tortured Monkey",
+      "aired": "2010-02-16"
+    },
+    {
+      "ep": 259,
+      "type": "filler",
+      "title": "Terror! The Monster That Lurks Underground",
+      "aired": "2010-02-23"
+    },
+    {
+      "ep": 260,
+      "type": "filler",
+      "title": "Conclusion!? Hisagi vs. Kazeshini",
+      "aired": "2010-03-02"
+    },
+    {
+      "ep": 261,
+      "type": "filler",
+      "title": "The Person with the Unknown Ability! Orihime Is Targeted",
+      "aired": "2010-03-09"
+    },
+    {
+      "ep": 262,
+      "type": "filler",
+      "title": "Haineko Cries! The Tragic Sword Fiend",
+      "aired": "2010-03-16"
+    },
+    {
+      "ep": 263,
+      "type": "filler",
+      "title": "Imprisonment?! Senbonzakura & Zabimaru",
+      "aired": "2010-03-23"
+    },
+    {
+      "ep": 264,
+      "type": "filler",
+      "title": "Battle of the Females? Katen Kyōkotsu vs. Nanao!",
+      "aired": "2010-03-30"
+    },
+    {
+      "ep": 265,
+      "type": "filler",
+      "title": "Evolution?! The Menace of the Final Sword Fiend",
+      "aired": "2010-04-06"
+    },
+    {
+      "ep": 266,
+      "type": "filler",
+      "title": "Ichigo vs. Ulquiorra, Resume",
+      "aired": "2010-04-13"
+    },
+    {
+      "ep": 267,
+      "type": "mixed_canon_filler",
+      "title": "Connected Hearts! The Left Fist of Certain Death",
+      "aired": "2010-04-20"
+    },
+    {
+      "ep": 268,
+      "type": "mixed_canon_filler",
+      "title": "Hatred and Jealousy, Orihime's Dilemma",
+      "aired": "2010-04-27"
+    },
+    {
+      "ep": 269,
+      "type": "manga_canon",
+      "title": "Ichigo and Uryū, Bonded Back to Back",
+      "aired": "2010-05-04"
+    },
+    {
+      "ep": 270,
+      "type": "manga_canon",
+      "title": "Beginning of Despair... Ichigo, the Unreachable Blade",
+      "aired": "2010-05-11"
+    },
+    {
+      "ep": 271,
+      "type": "manga_canon",
+      "title": "Ichigo Dies! Orihime, the Cry of Sorrow!",
+      "aired": "2010-05-18"
+    },
+    {
+      "ep": 272,
+      "type": "manga_canon",
+      "title": "Ichigo vs. Ulquiorra, Conclusion!",
+      "aired": "2010-05-25"
+    },
+    {
+      "ep": 273,
+      "type": "manga_canon",
+      "title": "Fury of the Shark! Harribel's Release",
+      "aired": "2010-06-01"
+    },
+    {
+      "ep": 274,
+      "type": "mixed_canon_filler",
+      "title": "Hitsugaya, the Desperate Hyōten Hyakkasō!",
+      "aired": "2010-06-08"
+    },
+    {
+      "ep": 275,
+      "type": "manga_canon",
+      "title": "The Approaching Breath of Death, the King Who Rules Over Death!",
+      "aired": "2010-06-15"
+    },
+    {
+      "ep": 276,
+      "type": "mixed_canon_filler",
+      "title": "One Hit Kill, Suì-Fēng, Bankai!",
+      "aired": "2010-06-22"
+    },
+    {
+      "ep": 277,
+      "type": "manga_canon",
+      "title": "Climax! Kyōraku vs. Starrk!",
+      "aired": "2010-06-29"
+    },
+    {
+      "ep": 278,
+      "type": "manga_canon",
+      "title": "The Nightmare Returns... Revival of the Espada",
+      "aired": "2010-07-06"
+    },
+    {
+      "ep": 279,
+      "type": "manga_canon",
+      "title": "Hirako and Aizen...the Reunion of Fate!",
+      "aired": "2010-07-13"
+    },
+    {
+      "ep": 280,
+      "type": "manga_canon",
+      "title": "Hisagi and Tōsen, the Moment of Parting",
+      "aired": "2010-07-20"
+    },
+    {
+      "ep": 281,
+      "type": "manga_canon",
+      "title": "Crown of Lies, Barragan's Grudge",
+      "aired": "2010-07-27"
+    },
+    {
+      "ep": 282,
+      "type": "manga_canon",
+      "title": "Power of the Soul! Los Lobos, Attack!",
+      "aired": "2010-08-03"
+    },
+    {
+      "ep": 283,
+      "type": "manga_canon",
+      "title": "Starrk, the Lone Battle",
+      "aired": "2010-08-10"
+    },
+    {
+      "ep": 284,
+      "type": "mixed_canon_filler",
+      "title": "Chain of Sacrifice, Harribel's Past",
+      "aired": "2010-08-17"
+    },
+    {
+      "ep": 285,
+      "type": "mixed_canon_filler",
+      "title": "The Hundred-Year Grudge! Hiyori's Revenge",
+      "aired": "2010-08-24"
+    },
+    {
+      "ep": 286,
+      "type": "manga_canon",
+      "title": "Ichigo's Return! Protect Karakura Town",
+      "aired": "2010-08-31"
+    },
+    {
+      "ep": 287,
+      "type": "filler",
+      "title": "Side Story! Ichigo and the Magic Lamp",
+      "aired": "2010-09-07"
+    },
+    {
+      "ep": 288,
+      "type": "mixed_canon_filler",
+      "title": "The Final trump card! Ichigo, Towards the Decisive Battle",
+      "aired": "2010-09-14"
+    },
+    {
+      "ep": 289,
+      "type": "manga_canon",
+      "title": "Byakuya vs. Kenpachi?! The Melee Commences",
+      "aired": "2010-09-21"
+    },
+    {
+      "ep": 290,
+      "type": "mixed_canon_filler",
+      "title": "For the Sake of Justice?! The Man Who Deserted the Shinigami",
+      "aired": "2010-09-28"
+    },
+    {
+      "ep": 291,
+      "type": "mixed_canon_filler",
+      "title": "Desperate Struggle with Aizen! Hirako, Shikai!",
+      "aired": "2010-10-05"
+    },
+    {
+      "ep": 292,
+      "type": "manga_canon",
+      "title": "All Out War! Aizen vs. Shinigami",
+      "aired": "2010-10-12"
+    },
+    {
+      "ep": 293,
+      "type": "manga_canon",
+      "title": "Hitsugaya, Enraged! Blade of Hatred!",
+      "aired": "2010-10-19"
+    },
+    {
+      "ep": 294,
+      "type": "manga_canon",
+      "title": "Impossible to Attack? The Sealed Genryūsai!",
+      "aired": "2010-10-26"
+    },
+    {
+      "ep": 295,
+      "type": "mixed_canon_filler",
+      "title": "It's All a Trap... Engineered Bonds!",
+      "aired": "2010-11-02"
+    },
+    {
+      "ep": 296,
+      "type": "mixed_canon_filler",
+      "title": "The Shocking Truth...The Mysterious Power Within Ichigo!",
+      "aired": "2010-11-09"
+    },
+    {
+      "ep": 297,
+      "type": "manga_canon",
+      "title": "The Extending Blade?! Ichigo vs. Gin!",
+      "aired": "2010-11-16"
+    },
+    {
+      "ep": 298,
+      "type": "filler",
+      "title": "Film! Festival! Shinigami Film Festival!",
+      "aired": "2010-11-23"
+    },
+    {
+      "ep": 299,
+      "type": "filler",
+      "title": "Theatre Opening Commemoration! The Hell Verse: Prologue",
+      "aired": "2010-11-30"
+    },
+    {
+      "ep": 300,
+      "type": "manga_canon",
+      "title": "Urahara Appears! Stop Aizen!",
+      "aired": "2010-12-07"
+    },
+    {
+      "ep": 301,
+      "type": "manga_canon",
+      "title": "Ichigo Loses His Fighting Spirit!? Gin's Expectation!",
+      "aired": "2010-12-14"
+    },
+    {
+      "ep": 302,
+      "type": "manga_canon",
+      "title": "The Final Getsuga Tenshō!? Ichigo's Training!",
+      "aired": "2010-12-21"
+    },
+    {
+      "ep": 303,
+      "type": "filler",
+      "title": "Real World and Shinigami! The New Year Special!",
+      "aired": "2011-01-04"
+    },
+    {
+      "ep": 304,
+      "type": "filler",
+      "title": "Another Side Story! This Time's Enemy Is a Monster!?",
+      "aired": "2011-01-11"
+    },
+    {
+      "ep": 305,
+      "type": "filler",
+      "title": "Delusion Roars! Hisagi, Towards the Hot Springs Inn!",
+      "aired": "2011-01-18"
+    },
+    {
+      "ep": 306,
+      "type": "manga_canon",
+      "title": "For the Sake of Protecting! Ichigo vs. Tensa Zangetsu!",
+      "aired": "2011-01-25"
+    },
+    {
+      "ep": 307,
+      "type": "manga_canon",
+      "title": "Emergency Situation! Aizen, New Evolution!",
+      "aired": "2011-02-01"
+    },
+    {
+      "ep": 308,
+      "type": "manga_canon",
+      "title": "Goodbye...Rangiku",
+      "aired": "2011-02-08"
+    },
+    {
+      "ep": 309,
+      "type": "manga_canon",
+      "title": "Fierce Fighting Conclusion! Release, the Final Getsuga Tenshō!",
+      "aired": "2011-02-15"
+    },
+    {
+      "ep": 310,
+      "type": "mixed_canon_filler",
+      "title": "Ichigo's Resolution! The Price of the Fierce Battle",
+      "aired": "2011-02-22"
+    },
+    {
+      "ep": 311,
+      "type": "filler",
+      "title": "The Soul Detective: Karakuraiser Takes Off Again!",
+      "aired": "2011-03-01"
+    },
+    {
+      "ep": 312,
+      "type": "filler",
+      "title": "Inauguration! The Brand New 2nd Division Captain!",
+      "aired": "2011-03-08"
+    },
+    {
+      "ep": 313,
+      "type": "filler",
+      "title": "The Man Who Risks His Life in the 11th Division!",
+      "aired": "2011-03-15"
+    },
+    {
+      "ep": 314,
+      "type": "filler",
+      "title": "Kon saw it! The Secret of a Beautiful Office Lady",
+      "aired": "2011-03-22"
+    },
+    {
+      "ep": 315,
+      "type": "filler",
+      "title": "Yachiru's friend! The Shinigami of Justice Appears!",
+      "aired": "2011-03-29"
+    },
+    {
+      "ep": 316,
+      "type": "filler",
+      "title": "Toshirō Hitsugaya's Holiday!",
+      "aired": "2011-04-05"
+    },
+    {
+      "ep": 317,
+      "type": "filler",
+      "title": "Unusual Incident in Seireitei?! Gotei 13 Invading Army Arc!",
+      "aired": "2011-04-12"
+    },
+    {
+      "ep": 318,
+      "type": "filler",
+      "title": "Renji vs. Rukia?! Battle With Comrades!",
+      "aired": "2011-04-19"
+    },
+    {
+      "ep": 319,
+      "type": "filler",
+      "title": "Ichigo's Capture Net! Escape From Soul Society!",
+      "aired": "2011-04-26"
+    },
+    {
+      "ep": 320,
+      "type": "filler",
+      "title": "Gotei 13, Gathering in the Real World!",
+      "aired": "2011-05-03"
+    },
+    {
+      "ep": 321,
+      "type": "filler",
+      "title": "Showdown of Mutual Self, Ikkaku vs. Ikkaku!",
+      "aired": "2011-05-10"
+    },
+    {
+      "ep": 322,
+      "type": "filler",
+      "title": "Clash! Rukia vs. Rukia!",
+      "aired": "2011-05-17"
+    },
+    {
+      "ep": 323,
+      "type": "filler",
+      "title": "Protect Ichigo! Nozomi's Determination",
+      "aired": "2011-05-24"
+    },
+    {
+      "ep": 324,
+      "type": "filler",
+      "title": "Recapture Seireitei! The Captains Move!",
+      "aired": "2011-05-31"
+    },
+    {
+      "ep": 325,
+      "type": "filler",
+      "title": "For the Sake of the Believers! Byakuya vs. Hitsugaya!",
+      "aired": "2011-06-07"
+    },
+    {
+      "ep": 326,
+      "type": "filler",
+      "title": "The Two Hinamori, Hitsugaya's Resolution",
+      "aired": "2011-06-14"
+    },
+    {
+      "ep": 327,
+      "type": "filler",
+      "title": "Pride of the Kuchiki Family! Byakuya vs. Byakuya!",
+      "aired": "2011-06-21"
+    },
+    {
+      "ep": 328,
+      "type": "filler",
+      "title": "Defeat Kageroza! Shinigami, All-Out War!",
+      "aired": "2011-06-28"
+    },
+    {
+      "ep": 329,
+      "type": "filler",
+      "title": "The Forbidden Research...Nozomi's Hidden Secret!",
+      "aired": "2011-07-05"
+    },
+    {
+      "ep": 330,
+      "type": "filler",
+      "title": "I Want to Live...! Nozomi's Zanpakutō",
+      "aired": "2011-07-12"
+    },
+    {
+      "ep": 331,
+      "type": "filler",
+      "title": "For the Sake of Fighting! The Awakened Nozomi!",
+      "aired": "2011-07-19"
+    },
+    {
+      "ep": 332,
+      "type": "filler",
+      "title": "The Most Evil Reigai, Appearing in the Real World!",
+      "aired": "2011-07-26"
+    },
+    {
+      "ep": 333,
+      "type": "filler",
+      "title": "Destroy Nozomi!? Genryusai's Decision!",
+      "aired": "2011-08-02"
+    },
+    {
+      "ep": 334,
+      "type": "filler",
+      "title": "The Depleting Reiatsu! Ichigo, Death Struggle of the Soul!",
+      "aired": "2011-08-09"
+    },
+    {
+      "ep": 335,
+      "type": "filler",
+      "title": "Hiding in the Dangai? Another Ichigo?!",
+      "aired": "2011-08-16"
+    },
+    {
+      "ep": 336,
+      "type": "filler",
+      "title": "Pursue Kageroza! Technological Development Department, Infiltration!",
+      "aired": "2011-08-23"
+    },
+    {
+      "ep": 337,
+      "type": "filler",
+      "title": "The Developer of the Modified Souls",
+      "aired": "2011-08-30"
+    },
+    {
+      "ep": 338,
+      "type": "filler",
+      "title": "Kon's Thoughts, Nozomi's Thoughts",
+      "aired": "2011-09-06"
+    },
+    {
+      "ep": 339,
+      "type": "filler",
+      "title": "Protect Ichigo! The Bonds of Friends!",
+      "aired": "2011-09-13"
+    },
+    {
+      "ep": 340,
+      "type": "filler",
+      "title": "Reigai vs. Original, The Fierce Fighting for Gambled Pride!",
+      "aired": "2011-09-20"
+    },
+    {
+      "ep": 341,
+      "type": "filler",
+      "title": "Invading Army Arc, Final Conclusion!",
+      "aired": "2011-09-27"
+    },
+    {
+      "ep": 342,
+      "type": "mixed_canon_filler",
+      "title": "Thank You",
+      "aired": "2011-10-04"
+    },
+    {
+      "ep": 343,
+      "type": "mixed_canon_filler",
+      "title": "3rd Year High School Student! Dressed Up, and a New Chapter Begins!",
+      "aired": "2011-10-11"
+    },
+    {
+      "ep": 344,
+      "type": "manga_canon",
+      "title": "A Dispute in School?! Ichigo and Uryū, Fight Together!",
+      "aired": "2011-10-25"
+    },
+    {
+      "ep": 345,
+      "type": "mixed_canon_filler",
+      "title": "Uryū is Attacked, A Threat Draws Near the Friends!",
+      "aired": "2011-10-31"
+    },
+    {
+      "ep": 346,
+      "type": "manga_canon",
+      "title": "The Man with the Fullbring Ability: Kugo Ginjō",
+      "aired": "2011-11-01"
+    },
+    {
+      "ep": 347,
+      "type": "mixed_canon_filler",
+      "title": "A Crisis Sneaking up on the Kurosaki Family?! Ichigo's Confusion!",
+      "aired": "2011-11-08"
+    },
+    {
+      "ep": 348,
+      "type": "manga_canon",
+      "title": "Power of the Substitute Badge, Ichigo's 'Pride'!",
+      "aired": "2011-11-15"
+    },
+    {
+      "ep": 349,
+      "type": "manga_canon",
+      "title": "Next Target, The Devil's Hand Aims at Orihime!",
+      "aired": "2011-11-22"
+    },
+    {
+      "ep": 350,
+      "type": "manga_canon",
+      "title": "The Man Who Killed the Shinigami Substitute?! Tsukishima Makes His Move",
+      "aired": "2011-11-29"
+    },
+    {
+      "ep": 351,
+      "type": "mixed_canon_filler",
+      "title": "Fullbring, The Detested Power!",
+      "aired": "2011-12-06"
+    },
+    {
+      "ep": 352,
+      "type": "manga_canon",
+      "title": "Tsukishima Attacks! The Training Has Been Thwarted",
+      "aired": "2011-12-13"
+    },
+    {
+      "ep": 353,
+      "type": "manga_canon",
+      "title": "Ichigo, Mastering the Fullbring!",
+      "aired": "2011-12-20"
+    },
+    {
+      "ep": 354,
+      "type": "manga_canon",
+      "title": "Ichigo vs. Ginjō! To the Game's Space",
+      "aired": "2011-12-27"
+    },
+    {
+      "ep": 355,
+      "type": "filler",
+      "title": "Shinigami at War! New Year in Seireitei Special!",
+      "aired": "2012-01-10"
+    },
+    {
+      "ep": 356,
+      "type": "manga_canon",
+      "title": "Friend or Foe?! Ginjō's True Intentions!",
+      "aired": "2012-01-17"
+    },
+    {
+      "ep": 357,
+      "type": "mixed_canon_filler",
+      "title": "Tsukishima's Ability, the Danger is Drawing Near!",
+      "aired": "2012-01-24"
+    },
+    {
+      "ep": 358,
+      "type": "manga_canon",
+      "title": "Clash!? Xcution attacks Ginjō",
+      "aired": "2012-01-31"
+    },
+    {
+      "ep": 359,
+      "type": "manga_canon",
+      "title": "The Sorrowful Battle! Ichigo vs. Sado & Orihime",
+      "aired": "2012-02-07"
+    },
+    {
+      "ep": 360,
+      "type": "manga_canon",
+      "title": "Ichigo vs Uryu?! Who is the Traitor?!",
+      "aired": "2012-02-14"
+    },
+    {
+      "ep": 361,
+      "type": "manga_canon",
+      "title": "A New Appearance! The Gotei 13, Arrives!",
+      "aired": "2012-02-21"
+    },
+    {
+      "ep": 362,
+      "type": "manga_canon",
+      "title": "Revival! Substitute Shinigami: Ichigo Kurosaki!",
+      "aired": "2012-02-28"
+    },
+    {
+      "ep": 363,
+      "type": "manga_canon",
+      "title": "Fierce Fight! Shinigami vs. XCUTION!",
+      "aired": "2012-03-06"
+    },
+    {
+      "ep": 364,
+      "type": "manga_canon",
+      "title": "Desperate Struggle!? Byakuya's Troubled Memories",
+      "aired": "2012-03-13"
+    },
+    {
+      "ep": 365,
+      "type": "manga_canon",
+      "title": "Ichigo vs. Ginjō! Secret of the Substitute Badge",
+      "aired": "2012-03-20"
+    },
+    {
+      "ep": 366,
+      "type": "manga_canon",
+      "title": "Changing History, Unchanging Heart",
+      "aired": "2012-03-27"
+    }
+  ]
+}

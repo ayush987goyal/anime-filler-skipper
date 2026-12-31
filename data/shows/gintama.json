@@ -1,0 +1,2307 @@
+{
+  "slug": "gintama",
+  "title": "Gintama",
+  "sourceUrl": "https://www.animefillerlist.com/shows/gintama",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 369,
+  "fillerCount": 23,
+  "fillerRanges": [
+    [
+      1,
+      2
+    ],
+    [
+      50,
+      50
+    ],
+    [
+      57,
+      57
+    ],
+    [
+      75,
+      75
+    ],
+    [
+      106,
+      106
+    ],
+    [
+      114,
+      114
+    ],
+    [
+      124,
+      125
+    ],
+    [
+      135,
+      135
+    ],
+    [
+      137,
+      137
+    ],
+    [
+      150,
+      150
+    ],
+    [
+      155,
+      155
+    ],
+    [
+      164,
+      164
+    ],
+    [
+      166,
+      166
+    ],
+    [
+      171,
+      171
+    ],
+    [
+      173,
+      174
+    ],
+    [
+      176,
+      176
+    ],
+    [
+      185,
+      185
+    ],
+    [
+      189,
+      189
+    ],
+    [
+      209,
+      209
+    ],
+    [
+      252,
+      252
+    ]
+  ],
+  "animeCanonRanges": [],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "filler",
+      "title": "You Guys!! Do You Even Have a Gintama? (Part 1)",
+      "aired": "2006-04-04"
+    },
+    {
+      "ep": 2,
+      "type": "filler",
+      "title": "You Guys!! Do You Even Have a Gintama? (Part 2)",
+      "aired": "2006-04-04"
+    },
+    {
+      "ep": 3,
+      "type": "manga_canon",
+      "title": "Nobody with Naturally Wavy Hair Can Be That Bad",
+      "aired": "2006-04-11"
+    },
+    {
+      "ep": 4,
+      "type": "manga_canon",
+      "title": "Watch Out! Weekly Shonen Jump Sometimes Comes Out on Saturdays!",
+      "aired": "2006-04-25"
+    },
+    {
+      "ep": 5,
+      "type": "manga_canon",
+      "title": "Make Friends You Can Call by Their Nicknames, Even When You're an Old Fart",
+      "aired": "2006-05-02"
+    },
+    {
+      "ep": 6,
+      "type": "manga_canon",
+      "title": "Keep Your Promise Even If It Kills You",
+      "aired": "2006-05-09"
+    },
+    {
+      "ep": 7,
+      "type": "manga_canon",
+      "title": "Responsible Owners Should Clean Up After Their Pets",
+      "aired": "2006-05-16"
+    },
+    {
+      "ep": 8,
+      "type": "manga_canon",
+      "title": "There Is Butt A Fine Line Between Persistence And Stubbornness",
+      "aired": "2006-05-23"
+    },
+    {
+      "ep": 9,
+      "type": "manga_canon",
+      "title": "Fighting Should Be Done With Fists",
+      "aired": "2006-05-30"
+    },
+    {
+      "ep": 10,
+      "type": "manga_canon",
+      "title": "Eat Something Sour When You're Tired",
+      "aired": "2006-06-06"
+    },
+    {
+      "ep": 11,
+      "type": "manga_canon",
+      "title": "Look, Overly Sticky Sweet Dumplings Are Not Real Dumplings, You Idiot!",
+      "aired": "2006-06-13"
+    },
+    {
+      "ep": 12,
+      "type": "manga_canon",
+      "title": "People Who Make Good First Impressions Usually Suck",
+      "aired": "2006-06-13"
+    },
+    {
+      "ep": 13,
+      "type": "manga_canon",
+      "title": "If You're Going To Cosplay, Go All Out",
+      "aired": "2006-06-20"
+    },
+    {
+      "ep": 14,
+      "type": "manga_canon",
+      "title": "You Only Gotta Wash Under Your Armpits - Just the Armpits",
+      "aired": "2006-07-04"
+    },
+    {
+      "ep": 15,
+      "type": "manga_canon",
+      "title": "Pets Resemble Their Owners",
+      "aired": "2006-07-11"
+    },
+    {
+      "ep": 16,
+      "type": "manga_canon",
+      "title": "If You Stop And Think About It, Your Life's a Lot Longer as an Old Guy Than a Kid! Whoa, Scary!!",
+      "aired": "2006-07-18"
+    },
+    {
+      "ep": 17,
+      "type": "manga_canon",
+      "title": "Sons Only Take After Their Father's Negative Attributes",
+      "aired": "2006-07-25"
+    },
+    {
+      "ep": 18,
+      "type": "manga_canon",
+      "title": "Oh, Yeah! Our Crib Is Number One!",
+      "aired": "2006-08-01"
+    },
+    {
+      "ep": 19,
+      "type": "manga_canon",
+      "title": "Why's the Sea So Salty? Because You City Folk Pee Whenever You Go Swimming!",
+      "aired": "2006-08-08"
+    },
+    {
+      "ep": 20,
+      "type": "manga_canon",
+      "title": "Watch Out for Conveyer Belts!",
+      "aired": "2006-08-15"
+    },
+    {
+      "ep": 21,
+      "type": "manga_canon",
+      "title": "If You're A Man, Try The Swordfish!",
+      "aired": "2006-08-22"
+    },
+    {
+      "ep": 22,
+      "type": "manga_canon",
+      "title": "Marriage Is Prolonging An Illusion For Your Whole Life",
+      "aired": "2006-09-05"
+    },
+    {
+      "ep": 23,
+      "type": "manga_canon",
+      "title": "When You're In A Fix, Keep On Laughing, Laughing...",
+      "aired": "2006-09-12"
+    },
+    {
+      "ep": 24,
+      "type": "manga_canon",
+      "title": "Cute Faces Are Always Hiding Something",
+      "aired": "2006-09-19"
+    },
+    {
+      "ep": 25,
+      "type": "manga_canon",
+      "title": "A Shared Soup Pot Is A Microcosm Of Life",
+      "aired": "2006-10-05"
+    },
+    {
+      "ep": 26,
+      "type": "manga_canon",
+      "title": "Don't Be Shy - Just Raise Your Hand And Say It",
+      "aired": "2006-10-12"
+    },
+    {
+      "ep": 27,
+      "type": "manga_canon",
+      "title": "Some Things Can't Be Cut With A Sword",
+      "aired": "2006-10-19"
+    },
+    {
+      "ep": 28,
+      "type": "manga_canon",
+      "title": "Good Things Never Come In Twos (But Bad Things Do)",
+      "aired": "2006-10-26"
+    },
+    {
+      "ep": 29,
+      "type": "manga_canon",
+      "title": "Don't Panic - There's A Return Policy!",
+      "aired": "2006-11-02"
+    },
+    {
+      "ep": 30,
+      "type": "manga_canon",
+      "title": "Even Teen Idols Act Like You Guys",
+      "aired": "2006-11-09"
+    },
+    {
+      "ep": 31,
+      "type": "manga_canon",
+      "title": "You Always Remember The Things That Matter The Least",
+      "aired": "2006-11-16"
+    },
+    {
+      "ep": 32,
+      "type": "manga_canon",
+      "title": "Life Moves On Like A Conveyor Belt",
+      "aired": "2006-11-23"
+    },
+    {
+      "ep": 33,
+      "type": "manga_canon",
+      "title": "Mistaking Someone's Name Is Rude!",
+      "aired": "2006-11-30"
+    },
+    {
+      "ep": 34,
+      "type": "manga_canon",
+      "title": "Love Doesn't Require A Manual",
+      "aired": "2006-12-07"
+    },
+    {
+      "ep": 35,
+      "type": "manga_canon",
+      "title": "Love Doesn't Require A Manual (Continued)",
+      "aired": "2006-12-14"
+    },
+    {
+      "ep": 36,
+      "type": "manga_canon",
+      "title": "People With Dark Pasts Can't Shut Up",
+      "aired": "2006-12-21"
+    },
+    {
+      "ep": 37,
+      "type": "manga_canon",
+      "title": "People Who Say That Santa Doesn't Really Exist Actually Want To Believe In Him",
+      "aired": "2006-12-28"
+    },
+    {
+      "ep": 38,
+      "type": "manga_canon",
+      "title": "Only Children Play In The Snow",
+      "aired": "2007-01-11"
+    },
+    {
+      "ep": 39,
+      "type": "manga_canon",
+      "title": "Ramen Shops With Long Menus Never Do Well",
+      "aired": "2007-01-18"
+    },
+    {
+      "ep": 40,
+      "type": "manga_canon",
+      "title": "Give A Thought To Planned Pregnancy",
+      "aired": "2007-01-25"
+    },
+    {
+      "ep": 41,
+      "type": "manga_canon",
+      "title": "You Can't Judge A Movie By Its Title",
+      "aired": "2007-02-01"
+    },
+    {
+      "ep": 42,
+      "type": "manga_canon",
+      "title": "You Know What Happens If You Pee On A Worm",
+      "aired": "2007-02-08"
+    },
+    {
+      "ep": 43,
+      "type": "manga_canon",
+      "title": "Make Characters So Anybody Can Tell Who They Are By Just Their Silhouettes",
+      "aired": "2007-02-15"
+    },
+    {
+      "ep": 44,
+      "type": "manga_canon",
+      "title": "Mom's Busy, Too, So Quit Complaining About What's For Dinner",
+      "aired": "2007-02-22"
+    },
+    {
+      "ep": 45,
+      "type": "manga_canon",
+      "title": "Walk Your Dog At An Appropriate Speed",
+      "aired": "2007-03-01"
+    },
+    {
+      "ep": 46,
+      "type": "manga_canon",
+      "title": "Adults Only. We Wouldn't Want Anyone Immature In Here...",
+      "aired": "2007-03-08"
+    },
+    {
+      "ep": 47,
+      "type": "manga_canon",
+      "title": "Do Cherries Come From Cherry Trees?",
+      "aired": "2007-03-15"
+    },
+    {
+      "ep": 48,
+      "type": "manga_canon",
+      "title": "The More You're Alike, The More You Fight",
+      "aired": "2007-03-22"
+    },
+    {
+      "ep": 49,
+      "type": "manga_canon",
+      "title": "A Life Without Gambling Is Like Sushi Without Wasabi",
+      "aired": "2007-03-29"
+    },
+    {
+      "ep": 50,
+      "type": "filler",
+      "title": "Pending Means Pending, It's Not Final",
+      "aired": "2007-04-05"
+    },
+    {
+      "ep": 51,
+      "type": "manga_canon",
+      "title": "Milk Should Be Served At Body Temperature",
+      "aired": "2007-04-12"
+    },
+    {
+      "ep": 52,
+      "type": "manga_canon",
+      "title": "If You Want To See Someone, Make An Appo First",
+      "aired": "2007-04-19"
+    },
+    {
+      "ep": 53,
+      "type": "manga_canon",
+      "title": "Stress Makes You Bald, But It's Stressful To Avoid Stress, So You End Up Stressed Out, So In The End There's Nothing You Can Do",
+      "aired": "2007-04-26"
+    },
+    {
+      "ep": 54,
+      "type": "manga_canon",
+      "title": "Mothers Everywhere Are All The Same",
+      "aired": "2007-05-03"
+    },
+    {
+      "ep": 55,
+      "type": "manga_canon",
+      "title": "Don't Make Munching Noises When You Eat",
+      "aired": "2007-05-10"
+    },
+    {
+      "ep": 56,
+      "type": "manga_canon",
+      "title": "Keep An Eye On The Chief For The Day",
+      "aired": "2007-05-17"
+    },
+    {
+      "ep": 57,
+      "type": "filler",
+      "title": "When Looking For Things You've Lost, Remember What You Were Doing On The Day You Lost It",
+      "aired": "2007-05-24"
+    },
+    {
+      "ep": 58,
+      "type": "manga_canon",
+      "title": "Croquette Sandwiches Are Always The Most Popular Food Sold At The Stalls",
+      "aired": "2007-05-31"
+    },
+    {
+      "ep": 59,
+      "type": "manga_canon",
+      "title": "Be Careful Not To Leave Your Umbrella Somewhere",
+      "aired": "2007-06-07"
+    },
+    {
+      "ep": 60,
+      "type": "manga_canon",
+      "title": "The Sun Will Rise Again",
+      "aired": "2007-06-14"
+    },
+    {
+      "ep": 61,
+      "type": "manga_canon",
+      "title": "On A Moonless Night, Insects Are Drawn To The Light",
+      "aired": "2007-06-21"
+    },
+    {
+      "ep": 62,
+      "type": "manga_canon",
+      "title": "Even Mummy Hunters Sometimes Turn Into Mummys",
+      "aired": "2007-06-28"
+    },
+    {
+      "ep": 63,
+      "type": "manga_canon",
+      "title": "The Preview Section In JUMP Is Always Unreliable",
+      "aired": "2007-07-05"
+    },
+    {
+      "ep": 64,
+      "type": "manga_canon",
+      "title": "Eating Nmaibo Can Make You Full In No Time!",
+      "aired": "2007-07-12"
+    },
+    {
+      "ep": 65,
+      "type": "manga_canon",
+      "title": "Rhinoceros Beetles Teach Boys That Life Is Precious",
+      "aired": "2007-07-19"
+    },
+    {
+      "ep": 66,
+      "type": "manga_canon",
+      "title": "Dango Over Flowers",
+      "aired": "2007-07-26"
+    },
+    {
+      "ep": 67,
+      "type": "manga_canon",
+      "title": "For The Wind Is The Life",
+      "aired": "2007-08-02"
+    },
+    {
+      "ep": 68,
+      "type": "manga_canon",
+      "title": "Like A Haunted House, Life Is Filled With Horrors",
+      "aired": "2007-08-09"
+    },
+    {
+      "ep": 69,
+      "type": "manga_canon",
+      "title": "Please Help By Separating Your Trash",
+      "aired": "2007-08-16"
+    },
+    {
+      "ep": 70,
+      "type": "manga_canon",
+      "title": "Too Many Cuties Can Make You Sick",
+      "aired": "2007-08-23"
+    },
+    {
+      "ep": 71,
+      "type": "manga_canon",
+      "title": "Some Data Cannot Be Erased",
+      "aired": "2007-08-30"
+    },
+    {
+      "ep": 72,
+      "type": "manga_canon",
+      "title": "A Dog's Paws Smell Fragrant",
+      "aired": "2007-09-06"
+    },
+    {
+      "ep": 73,
+      "type": "manga_canon",
+      "title": "Think For A Minute Now, Do Matsutake Mushrooms Really Taste All That Good?",
+      "aired": "2007-09-13"
+    },
+    {
+      "ep": 74,
+      "type": "manga_canon",
+      "title": "The Manga Writer Becomes A Pro, After Doing A Stock Of Manuscripts",
+      "aired": "2007-09-20"
+    },
+    {
+      "ep": 75,
+      "type": "filler",
+      "title": "Don't Complain About Your Job At Home, Do It Somewhere Else",
+      "aired": "2007-09-27"
+    },
+    {
+      "ep": 76,
+      "type": "manga_canon",
+      "title": "In Those Situations, Keep Quiet And Cook Red Rice With Beans",
+      "aired": "2007-10-04"
+    },
+    {
+      "ep": 77,
+      "type": "manga_canon",
+      "title": "Yesterday's Enemy, After All Is Said And Done, Is Still The Enemy",
+      "aired": "2007-10-11"
+    },
+    {
+      "ep": 78,
+      "type": "manga_canon",
+      "title": "People Who Are Picky About Food Are Also Picky About People, Too",
+      "aired": "2007-10-18"
+    },
+    {
+      "ep": 79,
+      "type": "manga_canon",
+      "title": "Four Heads Are Better Than One",
+      "aired": "2007-10-25"
+    },
+    {
+      "ep": 80,
+      "type": "manga_canon",
+      "title": "When Someone Who Wears Glasses Takes Them Off, It Looks Like Something's Missing",
+      "aired": "2007-11-08"
+    },
+    {
+      "ep": 81,
+      "type": "manga_canon",
+      "title": "A Woman's Best Make Up Is Her Smile",
+      "aired": "2007-11-15"
+    },
+    {
+      "ep": 82,
+      "type": "mixed_canon_filler",
+      "title": "You Don't Stand In Line For The Ramen, You Stand In Line For The Self Satisfaction",
+      "aired": "2007-11-22"
+    },
+    {
+      "ep": 83,
+      "type": "manga_canon",
+      "title": "Rank Has Nothing To Do With Luck",
+      "aired": "2007-11-29"
+    },
+    {
+      "ep": 84,
+      "type": "manga_canon",
+      "title": "Hard-Boiled Egg On A Man's Heart",
+      "aired": "2007-12-06"
+    },
+    {
+      "ep": 85,
+      "type": "manga_canon",
+      "title": "Hard-Boiled Eggs Don't Crack",
+      "aired": "2007-12-13"
+    },
+    {
+      "ep": 86,
+      "type": "manga_canon",
+      "title": "It's Often Difficult To Sleep When You're Engrossed With Counting Sheep",
+      "aired": "2007-12-20"
+    },
+    {
+      "ep": 87,
+      "type": "manga_canon",
+      "title": "Perform A German Suplex On A Woman Who Asks If She Or The Job Is More Important",
+      "aired": "2007-12-27"
+    },
+    {
+      "ep": 88,
+      "type": "manga_canon",
+      "title": "The Most Exciting Part Of A Group Date Is Before It Starts",
+      "aired": "2008-01-10"
+    },
+    {
+      "ep": 89,
+      "type": "manga_canon",
+      "title": "What Happens Twice, Happens Thrice",
+      "aired": "2008-01-17"
+    },
+    {
+      "ep": 90,
+      "type": "manga_canon",
+      "title": "The More Delicious The Food, The Nastier It Is When It Goes Bad",
+      "aired": "2008-01-24"
+    },
+    {
+      "ep": 91,
+      "type": "manga_canon",
+      "title": "If You Want To Lose Weight, Then Stop Eating And Start Moving",
+      "aired": "2008-01-31"
+    },
+    {
+      "ep": 92,
+      "type": "manga_canon",
+      "title": "Be A Person Who Can See People's Strong Points And Not Their Weak Points",
+      "aired": "2008-02-07"
+    },
+    {
+      "ep": 93,
+      "type": "manga_canon",
+      "title": "Even A Hero Has Issues",
+      "aired": "2008-02-14"
+    },
+    {
+      "ep": 94,
+      "type": "manga_canon",
+      "title": "When Riding A Train, Make Sure You Grab The Straps With Both Hands",
+      "aired": "2008-02-21"
+    },
+    {
+      "ep": 95,
+      "type": "manga_canon",
+      "title": "Men, Be A Madao",
+      "aired": "2008-02-28"
+    },
+    {
+      "ep": 96,
+      "type": "manga_canon",
+      "title": "If You're A Man, Don't Give Up",
+      "aired": "2008-03-06"
+    },
+    {
+      "ep": 97,
+      "type": "manga_canon",
+      "title": "Exaggerate The Tales Of Your Exploits By A Third, So Everyone Has A Good Time",
+      "aired": "2008-03-13"
+    },
+    {
+      "ep": 98,
+      "type": "manga_canon",
+      "title": "Play Video Games For Only An Hour A Day",
+      "aired": "2008-03-20"
+    },
+    {
+      "ep": 99,
+      "type": "manga_canon",
+      "title": "Life And Video Games Are Full Of Bugs",
+      "aired": "2008-03-27"
+    },
+    {
+      "ep": 100,
+      "type": "manga_canon",
+      "title": "The More Something Is Disliked, The More Lovely It Is",
+      "aired": "2008-04-03"
+    },
+    {
+      "ep": 101,
+      "type": "manga_canon",
+      "title": "Rules Are Made To Be Broken",
+      "aired": "2008-04-10"
+    },
+    {
+      "ep": 102,
+      "type": "manga_canon",
+      "title": "Otaku Are Talkative",
+      "aired": "2008-04-17"
+    },
+    {
+      "ep": 103,
+      "type": "manga_canon",
+      "title": "There's A Thin Line Between Strengths And Weaknesses",
+      "aired": "2008-04-24"
+    },
+    {
+      "ep": 104,
+      "type": "manga_canon",
+      "title": "Important Things Are Hard To See",
+      "aired": "2008-05-01"
+    },
+    {
+      "ep": 105,
+      "type": "manga_canon",
+      "title": "It's All About The Beat And Timing",
+      "aired": "2008-05-08"
+    },
+    {
+      "ep": 106,
+      "type": "filler",
+      "title": "Love Is Often Played Out In Sudden Death",
+      "aired": "2008-05-15"
+    },
+    {
+      "ep": 107,
+      "type": "manga_canon",
+      "title": "Kids Don't Understand How Their Parents Feel",
+      "aired": "2008-05-22"
+    },
+    {
+      "ep": 108,
+      "type": "manga_canon",
+      "title": "Some Things are Better Left Unsaid",
+      "aired": "2008-05-29"
+    },
+    {
+      "ep": 109,
+      "type": "manga_canon",
+      "title": "Life Is A Test",
+      "aired": "2008-06-05"
+    },
+    {
+      "ep": 110,
+      "type": "manga_canon",
+      "title": "People Are All Escapees Of Their Own Inner Prisons",
+      "aired": "2008-06-12"
+    },
+    {
+      "ep": 111,
+      "type": "mixed_canon_filler",
+      "title": "Definitely Do Not Let Your Girlfriend See The Things You Use For Cross-Dressing",
+      "aired": "2008-06-19"
+    },
+    {
+      "ep": 112,
+      "type": "manga_canon",
+      "title": "Lucky Is A Man Who Gets Up And Goes To Work",
+      "aired": "2008-06-26"
+    },
+    {
+      "ep": 113,
+      "type": "manga_canon",
+      "title": "Cleaning The Toilet Cleanses The Soul",
+      "aired": "2008-07-03"
+    },
+    {
+      "ep": 114,
+      "type": "filler",
+      "title": "They Say Soy Sauce On Pudding Tastes Like Sea Urchin, But Soy Sauce On Pudding Only Tastes Like Pudding And Soy Sauce",
+      "aired": "2008-07-10"
+    },
+    {
+      "ep": 115,
+      "type": "manga_canon",
+      "title": "Summer Vacation Is The Most Fun Right Before It Begins",
+      "aired": "2008-07-17"
+    },
+    {
+      "ep": 116,
+      "type": "manga_canon",
+      "title": "The Older, The Wiser",
+      "aired": "2008-07-24"
+    },
+    {
+      "ep": 117,
+      "type": "manga_canon",
+      "title": "Beauty Is Like A Summer Fruit",
+      "aired": "2008-07-31"
+    },
+    {
+      "ep": 118,
+      "type": "manga_canon",
+      "title": "Even If Your Back Is Bent, Go Straight Forward",
+      "aired": "2008-08-07"
+    },
+    {
+      "ep": 119,
+      "type": "manga_canon",
+      "title": "Within Each Box Of Cigarettes, Are One Or Two Cigarettes That Smell Like Horse Dung",
+      "aired": "2008-08-14"
+    },
+    {
+      "ep": 120,
+      "type": "mixed_canon_filler",
+      "title": "Japanese Restaurants Abroad Taste Pretty Much Like School Cafeteria Lunches",
+      "aired": "2008-08-21"
+    },
+    {
+      "ep": 121,
+      "type": "manga_canon",
+      "title": "Novices Only Need A Flathead And A Phillips",
+      "aired": "2008-08-28"
+    },
+    {
+      "ep": 122,
+      "type": "manga_canon",
+      "title": "Imagination Is Nurtured In The 8th Grade",
+      "aired": "2008-09-04"
+    },
+    {
+      "ep": 123,
+      "type": "manga_canon",
+      "title": "Always Keep A Screwdriver In Your Heart",
+      "aired": "2008-09-11"
+    },
+    {
+      "ep": 124,
+      "type": "filler",
+      "title": "When Nagging Goes Too Far It Becomes Intimidating",
+      "aired": "2008-09-18"
+    },
+    {
+      "ep": 125,
+      "type": "filler",
+      "title": "Entering The Final Chapter!",
+      "aired": "2008-09-25"
+    },
+    {
+      "ep": 126,
+      "type": "manga_canon",
+      "title": "Some Things Can Only Be Conveyed Through The Written Word",
+      "aired": "2008-10-02"
+    },
+    {
+      "ep": 127,
+      "type": "manga_canon",
+      "title": "Sometimes You Must Meet To Understand",
+      "aired": "2008-10-09"
+    },
+    {
+      "ep": 128,
+      "type": "manga_canon",
+      "title": "Sometimes You Can't Tell Just By Meeting Someone",
+      "aired": "2008-10-16"
+    },
+    {
+      "ep": 129,
+      "type": "manga_canon",
+      "title": "Beware Of Food You Pick Up Off The Ground",
+      "aired": "2008-10-23"
+    },
+    {
+      "ep": 130,
+      "type": "manga_canon",
+      "title": "Cat Lovers And Dog Lovers Are Mutually Exclusive",
+      "aired": "2008-10-30"
+    },
+    {
+      "ep": 131,
+      "type": "manga_canon",
+      "title": "Fights Often Ensue During Trips",
+      "aired": "2008-11-06"
+    },
+    {
+      "ep": 132,
+      "type": "manga_canon",
+      "title": "Briefs Will Unavoidably Get Skidmarks",
+      "aired": "2008-11-13"
+    },
+    {
+      "ep": 133,
+      "type": "manga_canon",
+      "title": "Gin And His Excellency's Good-For-Nothings",
+      "aired": "2008-11-20"
+    },
+    {
+      "ep": 134,
+      "type": "manga_canon",
+      "title": "Be Very Careful When Using Ghost Stories",
+      "aired": "2008-11-27"
+    },
+    {
+      "ep": 135,
+      "type": "filler",
+      "title": "Before Worrying About The Earth, Think About The Even More Endangered Future Of 'Gintaman'",
+      "aired": "2008-12-04"
+    },
+    {
+      "ep": 136,
+      "type": "manga_canon",
+      "title": "It's Your House, You Build It",
+      "aired": "2008-12-11"
+    },
+    {
+      "ep": 137,
+      "type": "filler",
+      "title": "99% Of Men Aren't Confident In Confessing Their Love",
+      "aired": "2008-12-18"
+    },
+    {
+      "ep": 138,
+      "type": "manga_canon",
+      "title": "Let's Talk About The Old Days Once In A While",
+      "aired": "2008-12-25"
+    },
+    {
+      "ep": 139,
+      "type": "manga_canon",
+      "title": "Don't Put Your Wallet In Your Back Pocket",
+      "aired": "2009-01-08"
+    },
+    {
+      "ep": 140,
+      "type": "manga_canon",
+      "title": "Beware Of Those Who Use An Umbrella On A Sunny Day!",
+      "aired": "2009-01-15"
+    },
+    {
+      "ep": 141,
+      "type": "manga_canon",
+      "title": "Butting Into A Fight Is Dangerous",
+      "aired": "2009-01-22"
+    },
+    {
+      "ep": 142,
+      "type": "manga_canon",
+      "title": "Life Is A Series Of Choices",
+      "aired": "2009-01-29"
+    },
+    {
+      "ep": 143,
+      "type": "manga_canon",
+      "title": "Those Who Stand On Four Legs Are Beasts. Those Who Stand On Two Legs, Guts, And Glory Are Men",
+      "aired": "2009-02-05"
+    },
+    {
+      "ep": 144,
+      "type": "manga_canon",
+      "title": "Don't Trust Bedtime Stories",
+      "aired": "2009-02-12"
+    },
+    {
+      "ep": 145,
+      "type": "manga_canon",
+      "title": "The Color For Each Person's Bond Comes In Various Colors",
+      "aired": "2009-02-19"
+    },
+    {
+      "ep": 146,
+      "type": "manga_canon",
+      "title": "The Taste Of Drinking Under Broad Daylight Is Something Special",
+      "aired": "2009-02-26"
+    },
+    {
+      "ep": 147,
+      "type": "manga_canon",
+      "title": "All Adults Are Instructors For All Children",
+      "aired": "2009-03-05"
+    },
+    {
+      "ep": 148,
+      "type": "manga_canon",
+      "title": "Zip Up Your Fly Nice And Slowly",
+      "aired": "2009-03-12"
+    },
+    {
+      "ep": 149,
+      "type": "manga_canon",
+      "title": "When Breaking A Chuubert In Half, The End With The Knob Should Be Better. It's Also Tasty To Drink From There",
+      "aired": "2009-03-19"
+    },
+    {
+      "ep": 150,
+      "type": "filler",
+      "title": "If You Can't Beat Them, Join Them",
+      "aired": "2009-03-26"
+    },
+    {
+      "ep": 151,
+      "type": "manga_canon",
+      "title": "A Conversation With A Barber, During A Haircut, Is The Most Pointless Thing In The World",
+      "aired": "2009-04-02"
+    },
+    {
+      "ep": 152,
+      "type": "manga_canon",
+      "title": "The Heavens Created Chonmage Above Man Instead Of Another Man",
+      "aired": "2009-04-09"
+    },
+    {
+      "ep": 153,
+      "type": "manga_canon",
+      "title": "Sleep Helps A Child Grow",
+      "aired": "2009-04-16"
+    },
+    {
+      "ep": 154,
+      "type": "manga_canon",
+      "title": "That Person Looks Different From Usual During A Birthday Party",
+      "aired": "2009-04-23"
+    },
+    {
+      "ep": 155,
+      "type": "filler",
+      "title": "The Other Side Of The Other Side Of The Other Side Would Be The Other Side",
+      "aired": "2009-04-30"
+    },
+    {
+      "ep": 156,
+      "type": "manga_canon",
+      "title": "It Takes A Bit Of Courage To Enter A Street Vendor's Stand",
+      "aired": "2009-05-07"
+    },
+    {
+      "ep": 157,
+      "type": "manga_canon",
+      "title": "Any Place With A Bunch Of Men Gathered Around Will Turn Into A Battlefield",
+      "aired": "2009-05-14"
+    },
+    {
+      "ep": 158,
+      "type": "manga_canon",
+      "title": "If A Friend Gets Injured, Take Him To The Hospital, Stat!",
+      "aired": "2009-05-21"
+    },
+    {
+      "ep": 159,
+      "type": "manga_canon",
+      "title": "If One Orange In The Box Is Rotten, The Rest Of Them Will Become Rotten Before You Realize It",
+      "aired": "2009-05-28"
+    },
+    {
+      "ep": 160,
+      "type": "manga_canon",
+      "title": "From A Foreigner's Perspective, You're The Foreigner. From An Alien's Perspective, You're The Alien",
+      "aired": "2009-06-04"
+    },
+    {
+      "ep": 161,
+      "type": "manga_canon",
+      "title": "Laputa's Still Good After Seeing It So Many Times",
+      "aired": "2009-06-11"
+    },
+    {
+      "ep": 162,
+      "type": "manga_canon",
+      "title": "Love Is Unconditional",
+      "aired": "2009-06-18"
+    },
+    {
+      "ep": 163,
+      "type": "manga_canon",
+      "title": "The Black Ships Even Make A Scene When They Sink",
+      "aired": "2009-06-25"
+    },
+    {
+      "ep": 164,
+      "type": "filler",
+      "title": "That Matsutake Soup Stuff Tastes Better Than The Real Deal",
+      "aired": "2009-07-02"
+    },
+    {
+      "ep": 165,
+      "type": "manga_canon",
+      "title": "If It Works Once, It'll Work Over And Over Again",
+      "aired": "2009-07-09"
+    },
+    {
+      "ep": 166,
+      "type": "filler",
+      "title": "Two Is Better Than One. Two People Are Better Than One",
+      "aired": "2009-07-16"
+    },
+    {
+      "ep": 167,
+      "type": "manga_canon",
+      "title": "Smooth Polygons Smooth Men's Hearts Too",
+      "aired": "2009-07-23"
+    },
+    {
+      "ep": 168,
+      "type": "manga_canon",
+      "title": "The Human Body Is Like A Little Universe",
+      "aired": "2009-07-30"
+    },
+    {
+      "ep": 169,
+      "type": "manga_canon",
+      "title": "The Chosen Idiots",
+      "aired": "2009-08-06"
+    },
+    {
+      "ep": 170,
+      "type": "manga_canon",
+      "title": "And Into The Legend...",
+      "aired": "2009-08-13"
+    },
+    {
+      "ep": 171,
+      "type": "filler",
+      "title": "You'll Get Sued If All You Do Is Copy Others",
+      "aired": "2009-08-20"
+    },
+    {
+      "ep": 172,
+      "type": "manga_canon",
+      "title": "It All Depends On How You Use The 'Carrot And Stick' Method",
+      "aired": "2009-08-27"
+    },
+    {
+      "ep": 173,
+      "type": "filler",
+      "title": "It's What's On The Inside That Counts",
+      "aired": "2009-09-03"
+    },
+    {
+      "ep": 174,
+      "type": "filler",
+      "title": "Are There Still People Who Go To The Ocean And Yell Out 'Bakayaro'?",
+      "aired": "2009-09-10"
+    },
+    {
+      "ep": 175,
+      "type": "manga_canon",
+      "title": "People Of All Ages Hate The Dentist!",
+      "aired": "2009-09-17"
+    },
+    {
+      "ep": 176,
+      "type": "filler",
+      "title": "Countdown Begins",
+      "aired": "2009-09-24"
+    },
+    {
+      "ep": 177,
+      "type": "manga_canon",
+      "title": "It's Bad Luck To See A Spider At Night",
+      "aired": "2009-10-01"
+    },
+    {
+      "ep": 178,
+      "type": "manga_canon",
+      "title": "Once You're Entangled In A Spiderweb, It's Hard To Get It Off",
+      "aired": "2009-10-08"
+    },
+    {
+      "ep": 179,
+      "type": "manga_canon",
+      "title": "It's The Irresponsible One Who's Scary When Pissed",
+      "aired": "2009-10-15"
+    },
+    {
+      "ep": 180,
+      "type": "manga_canon",
+      "title": "The More Precious The Burden, The Heavier And More Difficult It Is To Shoulder It",
+      "aired": "2009-10-22"
+    },
+    {
+      "ep": 181,
+      "type": "manga_canon",
+      "title": "Watch Out For A Set Of Women And A Drink",
+      "aired": "2009-10-29"
+    },
+    {
+      "ep": 182,
+      "type": "manga_canon",
+      "title": "Screw Popularity Polls",
+      "aired": "2009-11-05"
+    },
+    {
+      "ep": 183,
+      "type": "manga_canon",
+      "title": "Popularity Polls Can Burn In Hell",
+      "aired": "2009-11-12"
+    },
+    {
+      "ep": 184,
+      "type": "manga_canon",
+      "title": "Popularity Polls Can...",
+      "aired": "2009-11-19"
+    },
+    {
+      "ep": 185,
+      "type": "filler",
+      "title": "Hometowns And Boobs Are Best Thought From Afar",
+      "aired": "2009-11-28"
+    },
+    {
+      "ep": 186,
+      "type": "manga_canon",
+      "title": "Beware Of Foreshadows",
+      "aired": "2009-12-03"
+    },
+    {
+      "ep": 187,
+      "type": "manga_canon",
+      "title": "It's Goodbye Once A Flag Is Set",
+      "aired": "2009-12-10"
+    },
+    {
+      "ep": 188,
+      "type": "manga_canon",
+      "title": "An Observation Journal Should Be Seen Through To The Very End",
+      "aired": "2009-12-17"
+    },
+    {
+      "ep": 189,
+      "type": "filler",
+      "title": "That's How The End Of The Year Goes",
+      "aired": "2009-12-24"
+    },
+    {
+      "ep": 190,
+      "type": "manga_canon",
+      "title": "When Looking For Something, Try Using Its Perspective",
+      "aired": "2010-01-07"
+    },
+    {
+      "ep": 191,
+      "type": "manga_canon",
+      "title": "Freedom Means To Live True To Yourself, Not Without Law!",
+      "aired": "2010-01-14"
+    },
+    {
+      "ep": 192,
+      "type": "manga_canon",
+      "title": "Kabukicho Stray Cat Blues",
+      "aired": "2010-01-21"
+    },
+    {
+      "ep": 193,
+      "type": "manga_canon",
+      "title": "Cooking Is About Guts",
+      "aired": "2010-01-28"
+    },
+    {
+      "ep": 194,
+      "type": "manga_canon",
+      "title": "Whenever I Hear Leviathan, I Think Of Sazae-san. Stupid Me!!",
+      "aired": "2010-02-04"
+    },
+    {
+      "ep": 195,
+      "type": "manga_canon",
+      "title": "Not Losing To The Rain",
+      "aired": "2010-02-11"
+    },
+    {
+      "ep": 196,
+      "type": "manga_canon",
+      "title": "Not Losing To The Wind",
+      "aired": "2010-02-18"
+    },
+    {
+      "ep": 197,
+      "type": "manga_canon",
+      "title": "Not Losing To The Storm",
+      "aired": "2010-02-25"
+    },
+    {
+      "ep": 198,
+      "type": "manga_canon",
+      "title": "Never Losing That Smile",
+      "aired": "2010-03-04"
+    },
+    {
+      "ep": 199,
+      "type": "manga_canon",
+      "title": "That's How I Wish To Be, Beautiful And Strong",
+      "aired": "2010-03-11"
+    },
+    {
+      "ep": 200,
+      "type": "manga_canon",
+      "title": "Santa Claus Red Is Blood Red",
+      "aired": "2010-03-18"
+    },
+    {
+      "ep": 201,
+      "type": "manga_canon",
+      "title": "Everybody's A Santa",
+      "aired": "2010-03-25"
+    },
+    {
+      "ep": 202,
+      "type": "manga_canon",
+      "title": "Everyone Looks a Little Grown Up After Spring Break",
+      "aired": "2011-04-04"
+    },
+    {
+      "ep": 203,
+      "type": "manga_canon",
+      "title": "Everyone Looks Pretty Grown up after Summer Break",
+      "aired": "2011-04-11"
+    },
+    {
+      "ep": 204,
+      "type": "manga_canon",
+      "title": "Use a Calligraphy Pen for New Year's Cards",
+      "aired": "2011-04-18"
+    },
+    {
+      "ep": 205,
+      "type": "manga_canon",
+      "title": "Meals Should Be Balanced",
+      "aired": "2011-04-25"
+    },
+    {
+      "ep": 206,
+      "type": "manga_canon",
+      "title": "It's Too Confusing When Talking about the Poster Girl for a Poster Store, So Call Her a Sandwich Board",
+      "aired": "2011-05-02"
+    },
+    {
+      "ep": 207,
+      "type": "manga_canon",
+      "title": "Glasses Are Part of the Soul",
+      "aired": "2011-05-09"
+    },
+    {
+      "ep": 208,
+      "type": "manga_canon",
+      "title": "Glasses Prevent You from Seeing Certain Things",
+      "aired": "2011-05-16"
+    },
+    {
+      "ep": 209,
+      "type": "filler",
+      "title": "Nothing Lasts Forever, including Parents, Money, Youth, Your Room, Dress Shirts, Me, You, and the Gintama Anime",
+      "aired": "2011-05-23"
+    },
+    {
+      "ep": 210,
+      "type": "manga_canon",
+      "title": "A Lawless Town Tends to Attract a Bunch of Whoohooey Folk",
+      "aired": "2011-05-30"
+    },
+    {
+      "ep": 211,
+      "type": "manga_canon",
+      "title": "Ghosts Aren't the Only Ones Who Run Wild around Graveyards",
+      "aired": "2011-06-06"
+    },
+    {
+      "ep": 212,
+      "type": "manga_canon",
+      "title": "Chains of a Warrior",
+      "aired": "2011-06-13"
+    },
+    {
+      "ep": 213,
+      "type": "manga_canon",
+      "title": "Iron Town",
+      "aired": "2011-06-20"
+    },
+    {
+      "ep": 214,
+      "type": "manga_canon",
+      "title": "'Tis an Honor!",
+      "aired": "2011-06-27"
+    },
+    {
+      "ep": 215,
+      "type": "manga_canon",
+      "title": "Odds or Evens",
+      "aired": "2011-07-04"
+    },
+    {
+      "ep": 216,
+      "type": "manga_canon",
+      "title": "I Can't Remember a Damn Thing about the Factory Tour",
+      "aired": "2011-07-11"
+    },
+    {
+      "ep": 217,
+      "type": "manga_canon",
+      "title": "What Happens Twice Can Happen Thrice",
+      "aired": "2011-07-18"
+    },
+    {
+      "ep": 218,
+      "type": "manga_canon",
+      "title": "The Claws of a Crab Can Snip through a Friendship",
+      "aired": "2011-07-25"
+    },
+    {
+      "ep": 219,
+      "type": "manga_canon",
+      "title": "People Forget to Return Stuff All the Time without Even Realizing It",
+      "aired": "2011-08-01"
+    },
+    {
+      "ep": 220,
+      "type": "manga_canon",
+      "title": "The Bathhouse, Where You're Naked in Body and Soul",
+      "aired": "2011-08-08"
+    },
+    {
+      "ep": 221,
+      "type": "manga_canon",
+      "title": "Jugem",
+      "aired": "2011-08-15"
+    },
+    {
+      "ep": 222,
+      "type": "manga_canon",
+      "title": "The Name Reveals the Person",
+      "aired": "2011-08-22"
+    },
+    {
+      "ep": 223,
+      "type": "manga_canon",
+      "title": "The Man's Household Situation Is Hard, His Heart Is Soft",
+      "aired": "2011-08-29"
+    },
+    {
+      "ep": 224,
+      "type": "manga_canon",
+      "title": "Blue and Red Ecstasy",
+      "aired": "2011-09-05"
+    },
+    {
+      "ep": 225,
+      "type": "manga_canon",
+      "title": "So in the second season of Prison Break, they've already broken out of prison, but the name works once you realize that society is a prison",
+      "aired": "2011-09-12"
+    },
+    {
+      "ep": 226,
+      "type": "manga_canon",
+      "title": "Everybody Loves Pajamas",
+      "aired": "2011-09-19"
+    },
+    {
+      "ep": 227,
+      "type": "manga_canon",
+      "title": "Speaking of Crossovers, Don't Forget about Alien vs. Predator",
+      "aired": "2011-09-26"
+    },
+    {
+      "ep": 228,
+      "type": "manga_canon",
+      "title": "Love Is Neither plus Nor Minus",
+      "aired": "2011-10-03"
+    },
+    {
+      "ep": 229,
+      "type": "manga_canon",
+      "title": "Making It through Love",
+      "aired": "2011-10-10"
+    },
+    {
+      "ep": 230,
+      "type": "manga_canon",
+      "title": "It Would Take Too Much Effort to Make This Title Sound like a Text Message Subject",
+      "aired": "2011-10-17"
+    },
+    {
+      "ep": 231,
+      "type": "manga_canon",
+      "title": "When You Go to a Funeral for the First Time, You're Surprised by How Happy the People Are",
+      "aired": "2011-10-24"
+    },
+    {
+      "ep": 232,
+      "type": "manga_canon",
+      "title": "The People You Tend to Forget Tend to Show up after You Forget Them",
+      "aired": "2011-10-31"
+    },
+    {
+      "ep": 233,
+      "type": "manga_canon",
+      "title": "Space Ururun Homestay",
+      "aired": "2011-11-07"
+    },
+    {
+      "ep": 234,
+      "type": "manga_canon",
+      "title": "Piggy Banks and Trash Cans",
+      "aired": "2011-11-14"
+    },
+    {
+      "ep": 235,
+      "type": "manga_canon",
+      "title": "Empty Planet",
+      "aired": "2011-11-21"
+    },
+    {
+      "ep": 236,
+      "type": "manga_canon",
+      "title": "Don't Say Goodbye Lionel",
+      "aired": "2011-11-28"
+    },
+    {
+      "ep": 237,
+      "type": "manga_canon",
+      "title": "Please Take Me Skiing",
+      "aired": "2011-12-05"
+    },
+    {
+      "ep": 238,
+      "type": "manga_canon",
+      "title": "A Vacation in Disorientation",
+      "aired": "2011-12-12"
+    },
+    {
+      "ep": 239,
+      "type": "manga_canon",
+      "title": "There Are a Few Things You're Not Supposed to Forget",
+      "aired": "2011-12-19"
+    },
+    {
+      "ep": 240,
+      "type": "manga_canon",
+      "title": "People Can Only Live by Forgetting the Bad",
+      "aired": "2011-12-26"
+    },
+    {
+      "ep": 241,
+      "type": "manga_canon",
+      "title": "We Are All Hosts, in Capital Letters",
+      "aired": "2012-01-09"
+    },
+    {
+      "ep": 242,
+      "type": "manga_canon",
+      "title": "Girls like Vegeta, Guys like Piccolo",
+      "aired": "2012-01-16"
+    },
+    {
+      "ep": 243,
+      "type": "manga_canon",
+      "title": "Draw Your Life on the Canvas We Call Manga",
+      "aired": "2012-01-23"
+    },
+    {
+      "ep": 244,
+      "type": "manga_canon",
+      "title": "Check It Out!!",
+      "aired": "2012-01-30"
+    },
+    {
+      "ep": 245,
+      "type": "manga_canon",
+      "title": "Thorny and Rosy",
+      "aired": "2012-02-06"
+    },
+    {
+      "ep": 246,
+      "type": "manga_canon",
+      "title": "Festival of Thornies",
+      "aired": "2012-02-13"
+    },
+    {
+      "ep": 247,
+      "type": "manga_canon",
+      "title": "Letter from Thorny",
+      "aired": "2012-02-20"
+    },
+    {
+      "ep": 248,
+      "type": "manga_canon",
+      "title": "Madaodog Madaonaire",
+      "aired": "2012-02-27"
+    },
+    {
+      "ep": 249,
+      "type": "manga_canon",
+      "title": "Presents Are Meant to Be Given Early",
+      "aired": "2012-03-05"
+    },
+    {
+      "ep": 250,
+      "type": "manga_canon",
+      "title": "New Year's Envelopes Are Perfect for Dirty Jokes",
+      "aired": "2012-03-12"
+    },
+    {
+      "ep": 251,
+      "type": "manga_canon",
+      "title": "When Sleeping under a Kotatsu, Make Sure You Don't Burn Your Balls",
+      "aired": "2012-03-19"
+    },
+    {
+      "ep": 252,
+      "type": "filler",
+      "title": "We're Sorry",
+      "aired": "2012-03-26"
+    },
+    {
+      "ep": 253,
+      "type": "manga_canon",
+      "title": "Nobody with Natural Straight Hair Can Be That Bad/Nobody with Straight Blond Hair Can Be That Good",
+      "aired": "2012-10-04"
+    },
+    {
+      "ep": 254,
+      "type": "manga_canon",
+      "title": "Kintoki and Gintoki",
+      "aired": "2012-10-11"
+    },
+    {
+      "ep": 255,
+      "type": "manga_canon",
+      "title": "Kin-san's Kintama",
+      "aired": "2012-10-18"
+    },
+    {
+      "ep": 256,
+      "type": "manga_canon",
+      "title": "The Meaning of a Main Character",
+      "aired": "2012-10-25"
+    },
+    {
+      "ep": 257,
+      "type": "manga_canon",
+      "title": "Courtesan Turns the Tables",
+      "aired": "2013-01-10"
+    },
+    {
+      "ep": 258,
+      "type": "manga_canon",
+      "title": "Inside the Palace!!",
+      "aired": "2013-01-17"
+    },
+    {
+      "ep": 259,
+      "type": "manga_canon",
+      "title": "Five Pinkies",
+      "aired": "2013-01-24"
+    },
+    {
+      "ep": 260,
+      "type": "manga_canon",
+      "title": "Pinky Swear",
+      "aired": "2013-01-31"
+    },
+    {
+      "ep": 261,
+      "type": "manga_canon",
+      "title": "Unsetting Moon",
+      "aired": "2013-02-07"
+    },
+    {
+      "ep": 262,
+      "type": "manga_canon",
+      "title": "Sound Of Beam Can Pierce Heart Of Everyone",
+      "aired": "2013-03-07"
+    },
+    {
+      "ep": 263,
+      "type": "manga_canon",
+      "title": "Two Brothers",
+      "aired": "2013-03-14"
+    },
+    {
+      "ep": 264,
+      "type": "manga_canon",
+      "title": "Liquor and Gasoline, Smiles and Tears",
+      "aired": "2013-03-21"
+    },
+    {
+      "ep": 265,
+      "type": "manga_canon",
+      "title": "Dog Food Doesn't Have As Much Flavor As You'd Think",
+      "aired": "2013-03-28"
+    },
+    {
+      "ep": 266,
+      "type": "manga_canon",
+      "title": "You Can Never Pause at the Perfect Time",
+      "aired": "2015-04-08"
+    },
+    {
+      "ep": 267,
+      "type": "manga_canon",
+      "title": "Even a Matsui Stick Can't Handle Some Kinds of Dirt",
+      "aired": "2015-04-15"
+    },
+    {
+      "ep": 268,
+      "type": "manga_canon",
+      "title": "An Inspector's Love Begins with an Inspection",
+      "aired": "2015-04-22"
+    },
+    {
+      "ep": 269,
+      "type": "manga_canon",
+      "title": "Forget Dates, Remember People and You Can Hide Your Porn Mags But You Can't Hide Your ***",
+      "aired": "2015-04-29"
+    },
+    {
+      "ep": 270,
+      "type": "manga_canon",
+      "title": "A Mirror Provides a Frozen Reflection of Both Your Beautiful and Ugly Sides / Nobody Likes the Photo on Their License",
+      "aired": "2015-05-06"
+    },
+    {
+      "ep": 271,
+      "type": "manga_canon",
+      "title": "Arriving Late to a Reunion Makes it Hard to Enter",
+      "aired": "2015-05-13"
+    },
+    {
+      "ep": 272,
+      "type": "manga_canon",
+      "title": "A Reunion Also Brings to the Surface Things You Don't Want to Remember",
+      "aired": "2015-05-20"
+    },
+    {
+      "ep": 273,
+      "type": "manga_canon",
+      "title": "When Compared to Time in the Heavens, Fifty Years of Human Life Resembles Naught but Dreams and Lottery Tickets",
+      "aired": "2015-05-27"
+    },
+    {
+      "ep": 274,
+      "type": "manga_canon",
+      "title": "Guys With Big Nostrils Also Have Big Imaginations / You Never Accept a New Sentai Series at the Start, But By the Final Episode, You Don't Want It to End",
+      "aired": "2015-06-03"
+    },
+    {
+      "ep": 275,
+      "type": "manga_canon",
+      "title": "9 + 1 = Yagyu Jyubei",
+      "aired": "2015-06-10"
+    },
+    {
+      "ep": 276,
+      "type": "manga_canon",
+      "title": "Calories Come Back to Bite You Just When You've Forgotten About Them",
+      "aired": "2015-06-17"
+    },
+    {
+      "ep": 277,
+      "type": "manga_canon",
+      "title": "10-1=",
+      "aired": "2015-06-24"
+    },
+    {
+      "ep": 278,
+      "type": "manga_canon",
+      "title": "All Mothers Pack Too Much Food Into a Lunch Box and Ruin the Shape",
+      "aired": "2015-07-01"
+    },
+    {
+      "ep": 279,
+      "type": "manga_canon",
+      "title": "The Reaper by Day and the Reaper by Night",
+      "aired": "2015-07-08"
+    },
+    {
+      "ep": 280,
+      "type": "manga_canon",
+      "title": "Human or Demon",
+      "aired": "2015-07-15"
+    },
+    {
+      "ep": 281,
+      "type": "manga_canon",
+      "title": "Farewell, Reaper",
+      "aired": "2015-07-22"
+    },
+    {
+      "ep": 282,
+      "type": "manga_canon",
+      "title": "A Phoenix Rises from the Ashes Over and Over",
+      "aired": "2015-07-29"
+    },
+    {
+      "ep": 283,
+      "type": "manga_canon",
+      "title": "Amen",
+      "aired": "2015-08-05"
+    },
+    {
+      "ep": 284,
+      "type": "manga_canon",
+      "title": "Being a Leader is Tough",
+      "aired": "2015-08-12"
+    },
+    {
+      "ep": 285,
+      "type": "manga_canon",
+      "title": "Love is a Roach Motel",
+      "aired": "2015-08-19"
+    },
+    {
+      "ep": 286,
+      "type": "manga_canon",
+      "title": "A Sizzle Summer",
+      "aired": "2015-08-26"
+    },
+    {
+      "ep": 287,
+      "type": "manga_canon",
+      "title": "He's the Sweet Tooth, and I'm the Mayo Guy",
+      "aired": "2015-09-02"
+    },
+    {
+      "ep": 288,
+      "type": "manga_canon",
+      "title": "I'm a Failure as a Leader and He's Also a Failure as a Leader",
+      "aired": "2015-09-09"
+    },
+    {
+      "ep": 289,
+      "type": "manga_canon",
+      "title": "I'm Yorozuya and He's Shinsengumi",
+      "aired": "2015-09-16"
+    },
+    {
+      "ep": 290,
+      "type": "manga_canon",
+      "title": "Always Leave Enough Room for 50 Million in Your Bag",
+      "aired": "2015-09-23"
+    },
+    {
+      "ep": 291,
+      "type": "manga_canon",
+      "title": "Always Leave Enough Room for Pebbles in Your Bag",
+      "aired": "2015-09-30"
+    },
+    {
+      "ep": 292,
+      "type": "manga_canon",
+      "title": "Style Goes Out of Fashion the Moment It's Put Into Words / There Are Two Types of People In This World: Those Who Yell Out Their Attack Names, and Those Who Don't",
+      "aired": "2015-10-07"
+    },
+    {
+      "ep": 293,
+      "type": "manga_canon",
+      "title": "The Two Apes",
+      "aired": "2015-10-14"
+    },
+    {
+      "ep": 294,
+      "type": "manga_canon",
+      "title": "Afros of Life and Death",
+      "aired": "2015-10-21"
+    },
+    {
+      "ep": 295,
+      "type": "manga_canon",
+      "title": "Afuro and Wolfro",
+      "aired": "2015-10-28"
+    },
+    {
+      "ep": 296,
+      "type": "manga_canon",
+      "title": "Take the Initial Premise Lightly, and It'll Cost You",
+      "aired": "2015-11-04"
+    },
+    {
+      "ep": 297,
+      "type": "manga_canon",
+      "title": "Keep Your Farewells Short",
+      "aired": "2015-11-11"
+    },
+    {
+      "ep": 298,
+      "type": "manga_canon",
+      "title": "One Editor is Enough / The G-Pen Is Capricious, and the Maru Pen Is Stubborn",
+      "aired": "2015-11-18"
+    },
+    {
+      "ep": 299,
+      "type": "manga_canon",
+      "title": "Strike When the Sword and Overlord are Hot / Oil Rain",
+      "aired": "2015-11-25"
+    },
+    {
+      "ep": 300,
+      "type": "manga_canon",
+      "title": "Shogun Assassination Arc Part One: Shoguns of Light and Shadow",
+      "aired": "2015-12-02"
+    },
+    {
+      "ep": 301,
+      "type": "manga_canon",
+      "title": "Shogun Assassination Arc Part Two: Ninja Village",
+      "aired": "2015-12-09"
+    },
+    {
+      "ep": 302,
+      "type": "manga_canon",
+      "title": "Shogun Assassination Arc Part Three: Ninja Soul",
+      "aired": "2015-12-16"
+    },
+    {
+      "ep": 303,
+      "type": "manga_canon",
+      "title": "Shogun Assassination Arc Part Four: And Then There Were Five",
+      "aired": "2015-12-23"
+    },
+    {
+      "ep": 304,
+      "type": "manga_canon",
+      "title": "Shogun Assassination Arc Part Five: Those Who Protect Against All Odds",
+      "aired": "2016-01-06"
+    },
+    {
+      "ep": 305,
+      "type": "manga_canon",
+      "title": "Shogun Assassination Arc Part Six: Sworn Enemy",
+      "aired": "2016-01-13"
+    },
+    {
+      "ep": 306,
+      "type": "manga_canon",
+      "title": "Shogun Assassination Arc Part Seven: The Crows Caw After the Battle Ends",
+      "aired": "2016-01-20"
+    },
+    {
+      "ep": 307,
+      "type": "manga_canon",
+      "title": "Shogun Assassination Arc Part Eight: Farewell, Buddy",
+      "aired": "2016-01-27"
+    },
+    {
+      "ep": 308,
+      "type": "manga_canon",
+      "title": "Farewell Shinsengumi Arc Part One: The Day the Demon Cried",
+      "aired": "2016-02-03"
+    },
+    {
+      "ep": 309,
+      "type": "manga_canon",
+      "title": "Farewell Shinsengumi Arc Part Two: Heroes Always Arrive Fashionably Late",
+      "aired": "2016-02-10"
+    },
+    {
+      "ep": 310,
+      "type": "manga_canon",
+      "title": "Farewell Shinsengumi Arc Part Three: Lost and Found",
+      "aired": "2016-02-17"
+    },
+    {
+      "ep": 311,
+      "type": "manga_canon",
+      "title": "Farewell Shinsengumi Arc Part Four: Prison Break",
+      "aired": "2016-02-24"
+    },
+    {
+      "ep": 312,
+      "type": "manga_canon",
+      "title": "Farewell Shinsengumi Arc Part Five: Stray Dogs",
+      "aired": "2016-03-02"
+    },
+    {
+      "ep": 313,
+      "type": "manga_canon",
+      "title": "Farewell Shinsengumi Arc Part Six: Undelivered Mail",
+      "aired": "2016-03-09"
+    },
+    {
+      "ep": 314,
+      "type": "manga_canon",
+      "title": "Farewell Shinsengumi Arc Part Seven: Karma",
+      "aired": "2016-03-16"
+    },
+    {
+      "ep": 315,
+      "type": "manga_canon",
+      "title": "Farewell Shinsengumi Arc Part Eight: Nobume",
+      "aired": "2016-03-23"
+    },
+    {
+      "ep": 316,
+      "type": "manga_canon",
+      "title": "Farewell Shinsengumi Arc Part Nine: Farewell Shinsengumi",
+      "aired": "2016-03-30"
+    },
+    {
+      "ep": 317,
+      "type": "manga_canon",
+      "title": "The Monster and the Monster's Child",
+      "aired": "2017-01-09"
+    },
+    {
+      "ep": 318,
+      "type": "manga_canon",
+      "title": "Leave Letter",
+      "aired": "2017-01-16"
+    },
+    {
+      "ep": 319,
+      "type": "manga_canon",
+      "title": "The Song of Samurai",
+      "aired": "2017-01-23"
+    },
+    {
+      "ep": 320,
+      "type": "manga_canon",
+      "title": "Zura",
+      "aired": "2017-01-30"
+    },
+    {
+      "ep": 321,
+      "type": "manga_canon",
+      "title": "The Two Fools",
+      "aired": "2017-02-06"
+    },
+    {
+      "ep": 322,
+      "type": "manga_canon",
+      "title": "Ten Years",
+      "aired": "2017-02-13"
+    },
+    {
+      "ep": 323,
+      "type": "manga_canon",
+      "title": "Paths",
+      "aired": "2017-02-20"
+    },
+    {
+      "ep": 324,
+      "type": "manga_canon",
+      "title": "Master of Kouan",
+      "aired": "2017-02-27"
+    },
+    {
+      "ep": 325,
+      "type": "manga_canon",
+      "title": "The Lost Rabbit",
+      "aired": "2017-03-06"
+    },
+    {
+      "ep": 326,
+      "type": "manga_canon",
+      "title": "Siblings",
+      "aired": "2017-03-13"
+    },
+    {
+      "ep": 327,
+      "type": "manga_canon",
+      "title": "First Student",
+      "aired": "2017-03-20"
+    },
+    {
+      "ep": 328,
+      "type": "manga_canon",
+      "title": "Hope",
+      "aired": "2017-03-27"
+    },
+    {
+      "ep": 329,
+      "type": "manga_canon",
+      "title": "The Stairs to Adulthood May Not Always Lead Up",
+      "aired": "2017-10-02"
+    },
+    {
+      "ep": 330,
+      "type": "manga_canon",
+      "title": "My Bald Dad, My Light-Haired Dad, and My Dad's Glasses",
+      "aired": "2017-10-09"
+    },
+    {
+      "ep": 331,
+      "type": "manga_canon",
+      "title": "A Bowl of Ramen",
+      "aired": "2017-10-16"
+    },
+    {
+      "ep": 332,
+      "type": "manga_canon",
+      "title": "A Family",
+      "aired": "2017-10-23"
+    },
+    {
+      "ep": 333,
+      "type": "manga_canon",
+      "title": "Life, Death and Shades / All the Answers Can Be Found in the Field",
+      "aired": "2017-10-30"
+    },
+    {
+      "ep": 334,
+      "type": "manga_canon",
+      "title": "3000 Leagues in Search of a Scabbard",
+      "aired": "2017-11-06"
+    },
+    {
+      "ep": 335,
+      "type": "manga_canon",
+      "title": "The Super Sadist and the Super Sadist",
+      "aired": "2017-11-13"
+    },
+    {
+      "ep": 336,
+      "type": "manga_canon",
+      "title": "The Sharpest Sword and the Dullest Sword",
+      "aired": "2017-11-20"
+    },
+    {
+      "ep": 337,
+      "type": "manga_canon",
+      "title": "Wash Your Hands Before a Handshake",
+      "aired": "2017-11-27"
+    },
+    {
+      "ep": 338,
+      "type": "manga_canon",
+      "title": "Diamonds are Unscratchable",
+      "aired": "2017-12-04"
+    },
+    {
+      "ep": 339,
+      "type": "manga_canon",
+      "title": "An Idol's Badge of Honor",
+      "aired": "2017-12-11"
+    },
+    {
+      "ep": 340,
+      "type": "manga_canon",
+      "title": "The Line Between Godlike Games and Crappy Games is Paper-Thin / Glasses are a Part of the Soul",
+      "aired": "2017-12-18"
+    },
+    {
+      "ep": 341,
+      "type": "manga_canon",
+      "title": "Guardian Spirit are Also a Part of the Soul",
+      "aired": "2017-12-25"
+    },
+    {
+      "ep": 342,
+      "type": "manga_canon",
+      "title": "Try As You Might to Make a Natural Perm Go Away, It Will Alwasy Return",
+      "aired": "2018-01-08"
+    },
+    {
+      "ep": 343,
+      "type": "manga_canon",
+      "title": "Flavoring is Best in Small Quantities",
+      "aired": "2018-01-15"
+    },
+    {
+      "ep": 344,
+      "type": "manga_canon",
+      "title": "A Delinquent's Kid Has Long Neck Hair",
+      "aired": "2018-01-22"
+    },
+    {
+      "ep": 345,
+      "type": "manga_canon",
+      "title": "The Line Between Tenacious and Annoying Is Paper-Thin",
+      "aired": "2018-01-29"
+    },
+    {
+      "ep": 346,
+      "type": "manga_canon",
+      "title": "Geezers Carve the Things They Shouldn't Forget into Their Wrinkles",
+      "aired": "2018-02-05"
+    },
+    {
+      "ep": 347,
+      "type": "manga_canon",
+      "title": "Machine that Pick Up Useless Habits are Called People",
+      "aired": "2018-02-12"
+    },
+    {
+      "ep": 348,
+      "type": "manga_canon",
+      "title": "Men Must Live Not Long Nor Thick, but Hard",
+      "aired": "2018-02-19"
+    },
+    {
+      "ep": 349,
+      "type": "manga_canon",
+      "title": "Ogres Are Weak Against Tiny Heroes Like the Inch-High Samurai",
+      "aired": "2018-02-26"
+    },
+    {
+      "ep": 350,
+      "type": "manga_canon",
+      "title": "Bragging About Your Own Heroic Deeds Will Make People Hate You, so Make Others Do It For You",
+      "aired": "2018-03-05"
+    },
+    {
+      "ep": 351,
+      "type": "manga_canon",
+      "title": "Jump and Power Creep Go Hand-in-Hand",
+      "aired": "2018-03-12"
+    },
+    {
+      "ep": 352,
+      "type": "manga_canon",
+      "title": "Peace and Destruction are Two Sides of the Same Coin",
+      "aired": "2018-03-19"
+    },
+    {
+      "ep": 353,
+      "type": "manga_canon",
+      "title": "Bushido is Found One Second Before Death",
+      "aired": "2018-03-26"
+    },
+    {
+      "ep": 354,
+      "type": "manga_canon",
+      "title": "The Evildoers Who Do Good",
+      "aired": "2018-07-09"
+    },
+    {
+      "ep": 355,
+      "type": "manga_canon",
+      "title": "Rabbits Leap Higher on Moonlit Nights",
+      "aired": "2018-07-16"
+    },
+    {
+      "ep": 356,
+      "type": "manga_canon",
+      "title": "Making a Dull World Interesting",
+      "aired": "2018-07-23"
+    },
+    {
+      "ep": 357,
+      "type": "manga_canon",
+      "title": "Do Something Uncharacteristic, and Something Uncharacteristic Will Happen",
+      "aired": "2018-07-30"
+    },
+    {
+      "ep": 358,
+      "type": "manga_canon",
+      "title": "Countless Kings",
+      "aired": "2018-08-06"
+    },
+    {
+      "ep": 359,
+      "type": "manga_canon",
+      "title": "The Unemployed Cannot Be Stained By Anything",
+      "aired": "2018-08-13"
+    },
+    {
+      "ep": 360,
+      "type": "manga_canon",
+      "title": "Always Hold On to Your Trump Cards",
+      "aired": "2018-08-20"
+    },
+    {
+      "ep": 361,
+      "type": "manga_canon",
+      "title": "The Creatures Known as Humanity",
+      "aired": "2018-08-27"
+    },
+    {
+      "ep": 362,
+      "type": "manga_canon",
+      "title": "Sign",
+      "aired": "2018-09-03"
+    },
+    {
+      "ep": 363,
+      "type": "manga_canon",
+      "title": "Specter",
+      "aired": "2018-09-10"
+    },
+    {
+      "ep": 364,
+      "type": "manga_canon",
+      "title": "Two in Girl Years Is Equal to Ten in Man Years",
+      "aired": "2018-09-17"
+    },
+    {
+      "ep": 365,
+      "type": "manga_canon",
+      "title": "Salvation",
+      "aired": "2018-09-24"
+    },
+    {
+      "ep": 366,
+      "type": "manga_canon",
+      "title": "Dun Dun",
+      "aired": "2018-10-01"
+    },
+    {
+      "ep": 367,
+      "type": "mixed_canon_filler",
+      "title": "There Are Lines Even Villains Can't Cross",
+      "aired": "2018-10-08"
+    },
+    {
+      "ep": 368,
+      "type": "manga_canon",
+      "title": "Don't Spread the Wrapping Cloth Without Thinking Ahead",
+      "aired": "2021-01-15"
+    },
+    {
+      "ep": 369,
+      "type": "manga_canon",
+      "title": "Don't Make Up Your Mind Right Before The Important Decision",
+      "aired": "2021-01-20"
+    }
+  ]
+}

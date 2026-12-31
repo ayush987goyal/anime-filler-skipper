@@ -1,0 +1,407 @@
+{
+  "slug": "dragon-ball-gt",
+  "title": "Dragon Ball GT",
+  "sourceUrl": "https://www.animefillerlist.com/shows/dragon-ball-gt",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 65,
+  "fillerCount": 65,
+  "fillerRanges": [
+    [
+      1,
+      65
+    ]
+  ],
+  "animeCanonRanges": [],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "filler",
+      "title": "A Devastating Wish",
+      "aired": "1996-02-07"
+    },
+    {
+      "ep": 2,
+      "type": "filler",
+      "title": "Pan Blasts Off",
+      "aired": "1996-02-14"
+    },
+    {
+      "ep": 3,
+      "type": "filler",
+      "title": "Terror on Imecka",
+      "aired": "1996-02-21"
+    },
+    {
+      "ep": 4,
+      "type": "filler",
+      "title": "The Most Wanted List",
+      "aired": "1996-02-28"
+    },
+    {
+      "ep": 5,
+      "type": "filler",
+      "title": "Goku vs. Ledgic",
+      "aired": "1996-03-06"
+    },
+    {
+      "ep": 6,
+      "type": "filler",
+      "title": "Like Pulling Teeth",
+      "aired": "1996-03-13"
+    },
+    {
+      "ep": 7,
+      "type": "filler",
+      "title": "Trunks, the Bride",
+      "aired": "1996-03-20"
+    },
+    {
+      "ep": 8,
+      "type": "filler",
+      "title": "Whisker Power",
+      "aired": "1996-04-17"
+    },
+    {
+      "ep": 9,
+      "type": "filler",
+      "title": "Lord Luud",
+      "aired": "1996-04-24"
+    },
+    {
+      "ep": 10,
+      "type": "filler",
+      "title": "Dance and Attack",
+      "aired": "1996-05-01"
+    },
+    {
+      "ep": 11,
+      "type": "filler",
+      "title": "Lord Luud's Curse",
+      "aired": "1996-05-08"
+    },
+    {
+      "ep": 12,
+      "type": "filler",
+      "title": "The Last Oracle of Luud",
+      "aired": "1996-05-15"
+    },
+    {
+      "ep": 13,
+      "type": "filler",
+      "title": "The Man Behind the Curtain",
+      "aired": "1996-05-22"
+    },
+    {
+      "ep": 14,
+      "type": "filler",
+      "title": "The Battle Within",
+      "aired": "1996-06-05"
+    },
+    {
+      "ep": 15,
+      "type": "filler",
+      "title": "Beginning of the End",
+      "aired": "1996-06-12"
+    },
+    {
+      "ep": 16,
+      "type": "filler",
+      "title": "Giru's Checkered Past",
+      "aired": "1996-06-19"
+    },
+    {
+      "ep": 17,
+      "type": "filler",
+      "title": "Pan's Gambit",
+      "aired": "1996-06-26"
+    },
+    {
+      "ep": 18,
+      "type": "filler",
+      "title": "Unexpected Power",
+      "aired": "1996-07-10"
+    },
+    {
+      "ep": 19,
+      "type": "filler",
+      "title": "A General Uprising",
+      "aired": "1996-07-17"
+    },
+    {
+      "ep": 20,
+      "type": "filler",
+      "title": "The Source of Rilldo's Power",
+      "aired": "1996-07-24"
+    },
+    {
+      "ep": 21,
+      "type": "filler",
+      "title": "A Secret Revealed",
+      "aired": "1996-08-14"
+    },
+    {
+      "ep": 22,
+      "type": "filler",
+      "title": "The Baby Secret",
+      "aired": "1996-08-21"
+    },
+    {
+      "ep": 23,
+      "type": "filler",
+      "title": "Hidden Danger",
+      "aired": "1996-08-26"
+    },
+    {
+      "ep": 24,
+      "type": "filler",
+      "title": "Discovering the Truth",
+      "aired": "1996-09-04"
+    },
+    {
+      "ep": 25,
+      "type": "filler",
+      "title": "Baby's Arrival",
+      "aired": "1996-10-16"
+    },
+    {
+      "ep": 26,
+      "type": "filler",
+      "title": "Saiyan Hunting",
+      "aired": "1996-10-30"
+    },
+    {
+      "ep": 27,
+      "type": "filler",
+      "title": "The Attack on Vegeta",
+      "aired": "1996-11-06"
+    },
+    {
+      "ep": 28,
+      "type": "filler",
+      "title": "A Worldwide Problem",
+      "aired": "1996-11-13"
+    },
+    {
+      "ep": 29,
+      "type": "filler",
+      "title": "The Fall of The Saiyans",
+      "aired": "1996-11-27"
+    },
+    {
+      "ep": 30,
+      "type": "filler",
+      "title": "The Game After Life",
+      "aired": "1996-12-04"
+    },
+    {
+      "ep": 31,
+      "type": "filler",
+      "title": "Collapse From Within",
+      "aired": "1996-12-11"
+    },
+    {
+      "ep": 32,
+      "type": "filler",
+      "title": "The Return of Uub",
+      "aired": "1997-01-08"
+    },
+    {
+      "ep": 33,
+      "type": "filler",
+      "title": "The Tail's Tale",
+      "aired": "1997-01-15"
+    },
+    {
+      "ep": 34,
+      "type": "filler",
+      "title": "Back in the Game",
+      "aired": "1997-01-22"
+    },
+    {
+      "ep": 35,
+      "type": "filler",
+      "title": "Goku's Ascension",
+      "aired": "1997-01-29"
+    },
+    {
+      "ep": 36,
+      "type": "filler",
+      "title": "The Tuffle Gorilla Attacks!",
+      "aired": "1997-02-05"
+    },
+    {
+      "ep": 37,
+      "type": "filler",
+      "title": "Old Kai's Last Stand",
+      "aired": "1997-02-12"
+    },
+    {
+      "ep": 38,
+      "type": "filler",
+      "title": "Family Bonds",
+      "aired": "1997-02-19"
+    },
+    {
+      "ep": 39,
+      "type": "filler",
+      "title": "Baby Put to Rest",
+      "aired": "1997-02-26"
+    },
+    {
+      "ep": 40,
+      "type": "filler",
+      "title": "Piccolo's Decision",
+      "aired": "1997-03-05"
+    },
+    {
+      "ep": 41,
+      "type": "filler",
+      "title": "Curtain Call",
+      "aired": "1997-03-12"
+    },
+    {
+      "ep": 42,
+      "type": "filler",
+      "title": "A Dangerous Union",
+      "aired": "1997-04-16"
+    },
+    {
+      "ep": 43,
+      "type": "filler",
+      "title": "The Resurrection of Cell and Frieza",
+      "aired": "1997-04-23"
+    },
+    {
+      "ep": 44,
+      "type": "filler",
+      "title": "17 Times 2",
+      "aired": "1997-04-30"
+    },
+    {
+      "ep": 45,
+      "type": "filler",
+      "title": "Piccolo's Best Bet",
+      "aired": "1997-05-14"
+    },
+    {
+      "ep": 46,
+      "type": "filler",
+      "title": "Raising the Stakes",
+      "aired": "1997-05-28"
+    },
+    {
+      "ep": 47,
+      "type": "filler",
+      "title": "The Greatest Surprise",
+      "aired": "1997-06-04"
+    },
+    {
+      "ep": 48,
+      "type": "filler",
+      "title": "The Shadow Dragons",
+      "aired": "1997-06-11"
+    },
+    {
+      "ep": 49,
+      "type": "filler",
+      "title": "The Two-Star Dragon",
+      "aired": "1997-06-18"
+    },
+    {
+      "ep": 50,
+      "type": "filler",
+      "title": "The Five-Star Dragon",
+      "aired": "1997-06-25"
+    },
+    {
+      "ep": 51,
+      "type": "filler",
+      "title": "The Six-Star Dragon",
+      "aired": "1997-07-09"
+    },
+    {
+      "ep": 52,
+      "type": "filler",
+      "title": "The Seven-Star Dragon",
+      "aired": "1997-07-09"
+    },
+    {
+      "ep": 53,
+      "type": "filler",
+      "title": "Saying Goodbye",
+      "aired": "1997-07-16"
+    },
+    {
+      "ep": 54,
+      "type": "filler",
+      "title": "The Four-Star Dragon",
+      "aired": "1997-07-20"
+    },
+    {
+      "ep": 55,
+      "type": "filler",
+      "title": "The Heart of the Prince",
+      "aired": "1997-07-30"
+    },
+    {
+      "ep": 56,
+      "type": "filler",
+      "title": "The Three-Star Dragon",
+      "aired": "1997-08-06"
+    },
+    {
+      "ep": 57,
+      "type": "filler",
+      "title": "The One-Star Dragon",
+      "aired": "1997-08-13"
+    },
+    {
+      "ep": 58,
+      "type": "filler",
+      "title": "Shadow Dragons Unite",
+      "aired": "1997-09-24"
+    },
+    {
+      "ep": 59,
+      "type": "filler",
+      "title": "Super Saiyan 4 Vegeta",
+      "aired": "1997-10-01"
+    },
+    {
+      "ep": 60,
+      "type": "filler",
+      "title": "Super Saiyan 4 Fusion",
+      "aired": "1997-10-08"
+    },
+    {
+      "ep": 61,
+      "type": "filler",
+      "title": "The Limits of Power",
+      "aired": "1997-10-15"
+    },
+    {
+      "ep": 62,
+      "type": "filler",
+      "title": "Rescue Goku",
+      "aired": "1997-10-22"
+    },
+    {
+      "ep": 63,
+      "type": "filler",
+      "title": "Universal Allies",
+      "aired": "1997-11-12"
+    },
+    {
+      "ep": 64,
+      "type": "filler",
+      "title": "Until We Meet Again?",
+      "aired": "1997-11-19"
+    },
+    {
+      "ep": 65,
+      "type": "filler",
+      "title": "A Hero's Legacy",
+      "aired": "1997-11-26"
+    }
+  ]
+}

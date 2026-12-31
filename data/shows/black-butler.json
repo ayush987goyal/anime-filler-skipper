@@ -1,0 +1,297 @@
+{
+  "slug": "black-butler",
+  "title": "Black Butler",
+  "sourceUrl": "https://www.animefillerlist.com/shows/black-butler",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 46,
+  "fillerCount": 27,
+  "fillerRanges": [
+    [
+      7,
+      12
+    ],
+    [
+      16,
+      36
+    ]
+  ],
+  "animeCanonRanges": [],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "mixed_canon_filler",
+      "title": "His Butler, Able",
+      "aired": "2008-10-03"
+    },
+    {
+      "ep": 2,
+      "type": "manga_canon",
+      "title": "His Butler, Strongest",
+      "aired": "2008-10-10"
+    },
+    {
+      "ep": 3,
+      "type": "manga_canon",
+      "title": "His Butler, Omnipotent",
+      "aired": "2008-10-17"
+    },
+    {
+      "ep": 4,
+      "type": "manga_canon",
+      "title": "His Butler, Capricious",
+      "aired": "2008-10-24"
+    },
+    {
+      "ep": 5,
+      "type": "manga_canon",
+      "title": "His Butler, Chance Encounter",
+      "aired": "2008-10-31"
+    },
+    {
+      "ep": 6,
+      "type": "manga_canon",
+      "title": "His Butler, at the Funeral",
+      "aired": "2008-11-07"
+    },
+    {
+      "ep": 7,
+      "type": "filler",
+      "title": "His Butler, Merrymaking",
+      "aired": "2008-11-14"
+    },
+    {
+      "ep": 8,
+      "type": "filler",
+      "title": "His Butler, Training",
+      "aired": "2008-11-21"
+    },
+    {
+      "ep": 9,
+      "type": "filler",
+      "title": "His Butler, Phantom Image",
+      "aired": "2008-11-28"
+    },
+    {
+      "ep": 10,
+      "type": "filler",
+      "title": "His Butler, on Ice",
+      "aired": "2008-12-05"
+    },
+    {
+      "ep": 11,
+      "type": "filler",
+      "title": "His Butler, However You Please",
+      "aired": "2008-12-12"
+    },
+    {
+      "ep": 12,
+      "type": "filler",
+      "title": "His Butler, Forlorn",
+      "aired": "2008-12-19"
+    },
+    {
+      "ep": 13,
+      "type": "manga_canon",
+      "title": "His Butler, Freeloader",
+      "aired": "2008-12-26"
+    },
+    {
+      "ep": 14,
+      "type": "manga_canon",
+      "title": "His Butler, Supremely Talented",
+      "aired": "2009-01-16"
+    },
+    {
+      "ep": 15,
+      "type": "manga_canon",
+      "title": "His Butler, Competing",
+      "aired": "2009-01-23"
+    },
+    {
+      "ep": 16,
+      "type": "filler",
+      "title": "His Butler, in an Isolated Castle",
+      "aired": "2009-01-30"
+    },
+    {
+      "ep": 17,
+      "type": "filler",
+      "title": "His Butler, Offering",
+      "aired": "2009-02-06"
+    },
+    {
+      "ep": 18,
+      "type": "filler",
+      "title": "His Butler, Transmitted",
+      "aired": "2009-02-13"
+    },
+    {
+      "ep": 19,
+      "type": "filler",
+      "title": "His Butler, Imprisoned",
+      "aired": "2009-02-20"
+    },
+    {
+      "ep": 20,
+      "type": "filler",
+      "title": "His Butler, Escaping",
+      "aired": "2009-02-27"
+    },
+    {
+      "ep": 21,
+      "type": "filler",
+      "title": "His Butler, Engaging Servants",
+      "aired": "2009-03-06"
+    },
+    {
+      "ep": 22,
+      "type": "filler",
+      "title": "His Butler, Dissolution",
+      "aired": "2009-03-13"
+    },
+    {
+      "ep": 23,
+      "type": "filler",
+      "title": "His Butler, Up in Flames",
+      "aired": "2009-03-20"
+    },
+    {
+      "ep": 24,
+      "type": "filler",
+      "title": "His Butler, Fluent",
+      "aired": "2009-03-27"
+    },
+    {
+      "ep": 25,
+      "type": "filler",
+      "title": "Clawed Butler",
+      "aired": "2010-07-02"
+    },
+    {
+      "ep": 26,
+      "type": "filler",
+      "title": "Solo Butler",
+      "aired": "2010-07-09"
+    },
+    {
+      "ep": 27,
+      "type": "filler",
+      "title": "Wench Butler",
+      "aired": "2010-07-16"
+    },
+    {
+      "ep": 28,
+      "type": "filler",
+      "title": "Terrorist Butler",
+      "aired": "2010-07-23"
+    },
+    {
+      "ep": 29,
+      "type": "filler",
+      "title": "Beacon Butler",
+      "aired": "2010-07-30"
+    },
+    {
+      "ep": 30,
+      "type": "filler",
+      "title": "Bedewed Butler",
+      "aired": "2010-08-06"
+    },
+    {
+      "ep": 31,
+      "type": "filler",
+      "title": "Deathly Butler",
+      "aired": "2017-08-13"
+    },
+    {
+      "ep": 32,
+      "type": "filler",
+      "title": "Divulging Butler",
+      "aired": "2010-08-20"
+    },
+    {
+      "ep": 33,
+      "type": "filler",
+      "title": "Hollow Butler",
+      "aired": "2010-08-27"
+    },
+    {
+      "ep": 34,
+      "type": "filler",
+      "title": "Zero Butler",
+      "aired": "2010-09-03"
+    },
+    {
+      "ep": 35,
+      "type": "filler",
+      "title": "Crossroads Butler",
+      "aired": "2010-09-10"
+    },
+    {
+      "ep": 36,
+      "type": "filler",
+      "title": "Black Butler",
+      "aired": "2010-09-17"
+    },
+    {
+      "ep": 37,
+      "type": "mixed_canon_filler",
+      "title": "His Butler, Presenting",
+      "aired": "2014-07-11"
+    },
+    {
+      "ep": 38,
+      "type": "manga_canon",
+      "title": "His Butler, Taking the Stage",
+      "aired": "2014-07-18"
+    },
+    {
+      "ep": 39,
+      "type": "manga_canon",
+      "title": "His Butler, Hired",
+      "aired": "2014-07-25"
+    },
+    {
+      "ep": 40,
+      "type": "manga_canon",
+      "title": "His Butler, Colleague",
+      "aired": "2014-08-01"
+    },
+    {
+      "ep": 41,
+      "type": "manga_canon",
+      "title": "His Butler, Taking Flight",
+      "aired": "2014-08-08"
+    },
+    {
+      "ep": 42,
+      "type": "manga_canon",
+      "title": "His Butler, Liaison",
+      "aired": "2014-08-15"
+    },
+    {
+      "ep": 43,
+      "type": "manga_canon",
+      "title": "His Butler, Careful Tending",
+      "aired": "2014-08-22"
+    },
+    {
+      "ep": 44,
+      "type": "manga_canon",
+      "title": "His Butler, Sneering",
+      "aired": "2014-08-29"
+    },
+    {
+      "ep": 45,
+      "type": "manga_canon",
+      "title": "His Butler, Serene",
+      "aired": "2014-09-05"
+    },
+    {
+      "ep": 46,
+      "type": "manga_canon",
+      "title": "His Butler, Fulfilling His Duty",
+      "aired": "2014-09-12"
+    }
+  ]
+}

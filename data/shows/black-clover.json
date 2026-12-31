@@ -1,0 +1,1130 @@
+{
+  "slug": "black-clover",
+  "title": "Black Clover",
+  "sourceUrl": "https://www.animefillerlist.com/shows/black-clover",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 176,
+  "fillerCount": 18,
+  "fillerRanges": [
+    [
+      29,
+      29
+    ],
+    [
+      66,
+      66
+    ],
+    [
+      68,
+      68
+    ],
+    [
+      82,
+      82
+    ],
+    [
+      123,
+      125
+    ],
+    [
+      131,
+      131
+    ],
+    [
+      134,
+      135
+    ],
+    [
+      142,
+      149
+    ]
+  ],
+  "animeCanonRanges": [
+    [
+      3,
+      3
+    ],
+    [
+      13,
+      13
+    ],
+    [
+      55,
+      56
+    ],
+    [
+      130,
+      130
+    ],
+    [
+      132,
+      133
+    ],
+    [
+      136,
+      141
+    ],
+    [
+      150,
+      157
+    ]
+  ],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "manga_canon",
+      "title": "Asta and Yuno",
+      "aired": "2017-10-03"
+    },
+    {
+      "ep": 2,
+      "type": "mixed_canon_filler",
+      "title": "A Young Man's Vow",
+      "aired": "2017-10-10"
+    },
+    {
+      "ep": 3,
+      "type": "anime_canon",
+      "title": "To the Royal Capital!",
+      "aired": "2017-10-17"
+    },
+    {
+      "ep": 4,
+      "type": "manga_canon",
+      "title": "The Magic Knights Entrance Exam",
+      "aired": "2017-10-24"
+    },
+    {
+      "ep": 5,
+      "type": "manga_canon",
+      "title": "The Road to the Wizard King",
+      "aired": "2017-10-31"
+    },
+    {
+      "ep": 6,
+      "type": "manga_canon",
+      "title": "The Black Bulls",
+      "aired": "2017-11-07"
+    },
+    {
+      "ep": 7,
+      "type": "manga_canon",
+      "title": "Another New Member",
+      "aired": "2017-11-14"
+    },
+    {
+      "ep": 8,
+      "type": "mixed_canon_filler",
+      "title": "Go! Go! My First Mission",
+      "aired": "2017-11-21"
+    },
+    {
+      "ep": 9,
+      "type": "mixed_canon_filler",
+      "title": "Beasts",
+      "aired": "2017-11-28"
+    },
+    {
+      "ep": 10,
+      "type": "manga_canon",
+      "title": "Guardians",
+      "aired": "2017-12-05"
+    },
+    {
+      "ep": 11,
+      "type": "manga_canon",
+      "title": "What Happened One Day in the Castle Town",
+      "aired": "2017-12-12"
+    },
+    {
+      "ep": 12,
+      "type": "mixed_canon_filler",
+      "title": "The Wizard King Saw",
+      "aired": "2017-12-19"
+    },
+    {
+      "ep": 13,
+      "type": "anime_canon",
+      "title": "The Wizard King Saw, Continued",
+      "aired": "2017-12-26"
+    },
+    {
+      "ep": 14,
+      "type": "manga_canon",
+      "title": "Dungeon",
+      "aired": "2018-01-09"
+    },
+    {
+      "ep": 15,
+      "type": "manga_canon",
+      "title": "The Diamond Mage",
+      "aired": "2018-01-16"
+    },
+    {
+      "ep": 16,
+      "type": "manga_canon",
+      "title": "Friends",
+      "aired": "2018-01-23"
+    },
+    {
+      "ep": 17,
+      "type": "manga_canon",
+      "title": "Destroyer",
+      "aired": "2018-01-30"
+    },
+    {
+      "ep": 18,
+      "type": "manga_canon",
+      "title": "Memories of You",
+      "aired": "2018-02-06"
+    },
+    {
+      "ep": 19,
+      "type": "manga_canon",
+      "title": "Destruction and Salvation",
+      "aired": "2018-02-13"
+    },
+    {
+      "ep": 20,
+      "type": "manga_canon",
+      "title": "Assembly at the Royal Capital",
+      "aired": "2018-02-20"
+    },
+    {
+      "ep": 21,
+      "type": "manga_canon",
+      "title": "Capital Riot",
+      "aired": "2018-02-27"
+    },
+    {
+      "ep": 22,
+      "type": "manga_canon",
+      "title": "Wild Magic Dance",
+      "aired": "2018-03-06"
+    },
+    {
+      "ep": 23,
+      "type": "manga_canon",
+      "title": "The King of the Crimson Lions",
+      "aired": "2018-03-13"
+    },
+    {
+      "ep": 24,
+      "type": "manga_canon",
+      "title": "Blackout",
+      "aired": "2018-03-20"
+    },
+    {
+      "ep": 25,
+      "type": "manga_canon",
+      "title": "Adversity",
+      "aired": "2018-03-27"
+    },
+    {
+      "ep": 26,
+      "type": "manga_canon",
+      "title": "Wounded Beasts",
+      "aired": "2018-04-03"
+    },
+    {
+      "ep": 27,
+      "type": "manga_canon",
+      "title": "Light",
+      "aired": "2018-04-10"
+    },
+    {
+      "ep": 28,
+      "type": "manga_canon",
+      "title": "The One I've Set My Heart On",
+      "aired": "2018-04-17"
+    },
+    {
+      "ep": 29,
+      "type": "filler",
+      "title": "Path",
+      "aired": "2018-04-24"
+    },
+    {
+      "ep": 30,
+      "type": "mixed_canon_filler",
+      "title": "The Mirror Mage",
+      "aired": "2018-05-01"
+    },
+    {
+      "ep": 31,
+      "type": "manga_canon",
+      "title": "Pursuit over the Snow",
+      "aired": "2018-05-08"
+    },
+    {
+      "ep": 32,
+      "type": "manga_canon",
+      "title": "Three-Leaf Sprouts",
+      "aired": "2018-05-15"
+    },
+    {
+      "ep": 33,
+      "type": "manga_canon",
+      "title": "To Help Somebody, Someday",
+      "aired": "2018-05-22"
+    },
+    {
+      "ep": 34,
+      "type": "manga_canon",
+      "title": "Light Magic vs. Dark Magic",
+      "aired": "2018-05-29"
+    },
+    {
+      "ep": 35,
+      "type": "manga_canon",
+      "title": "The Light of Judgement",
+      "aired": "2018-06-05"
+    },
+    {
+      "ep": 36,
+      "type": "manga_canon",
+      "title": "Three Eyes",
+      "aired": "2018-06-12"
+    },
+    {
+      "ep": 37,
+      "type": "manga_canon",
+      "title": "The One with No Magic",
+      "aired": "2018-06-19"
+    },
+    {
+      "ep": 38,
+      "type": "manga_canon",
+      "title": "The Magic Knight Captains Conference",
+      "aired": "2018-06-26"
+    },
+    {
+      "ep": 39,
+      "type": "manga_canon",
+      "title": "Three-Leaf Salute",
+      "aired": "2018-07-03"
+    },
+    {
+      "ep": 40,
+      "type": "manga_canon",
+      "title": "A Black Beach Story",
+      "aired": "2018-07-10"
+    },
+    {
+      "ep": 41,
+      "type": "manga_canon",
+      "title": "The Water Girl Grows Up",
+      "aired": "2018-07-17"
+    },
+    {
+      "ep": 42,
+      "type": "manga_canon",
+      "title": "The Underwater Temple",
+      "aired": "2018-07-24"
+    },
+    {
+      "ep": 43,
+      "type": "manga_canon",
+      "title": "Temple Battle Royale",
+      "aired": "2018-07-31"
+    },
+    {
+      "ep": 44,
+      "type": "manga_canon",
+      "title": "The Pointlessly Direct Fireball and the Wild Lightning",
+      "aired": "2018-08-07"
+    },
+    {
+      "ep": 45,
+      "type": "manga_canon",
+      "title": "The Guy Who Doesn't Know When to Quit",
+      "aired": "2018-08-14"
+    },
+    {
+      "ep": 46,
+      "type": "manga_canon",
+      "title": "Awakening",
+      "aired": "2018-08-21"
+    },
+    {
+      "ep": 47,
+      "type": "manga_canon",
+      "title": "The Only Weapon",
+      "aired": "2018-08-28"
+    },
+    {
+      "ep": 48,
+      "type": "manga_canon",
+      "title": "Despair vs. Hope",
+      "aired": "2018-09-04"
+    },
+    {
+      "ep": 49,
+      "type": "manga_canon",
+      "title": "Beyond Limits",
+      "aired": "2018-09-11"
+    },
+    {
+      "ep": 50,
+      "type": "manga_canon",
+      "title": "End of the Battle, End of Despair",
+      "aired": "2018-09-18"
+    },
+    {
+      "ep": 51,
+      "type": "manga_canon",
+      "title": "Proof of Rightness",
+      "aired": "2018-09-25"
+    },
+    {
+      "ep": 52,
+      "type": "manga_canon",
+      "title": "Whoever's Strongest Wins",
+      "aired": "2018-10-02"
+    },
+    {
+      "ep": 53,
+      "type": "manga_canon",
+      "title": "Behind the Mask",
+      "aired": "2018-10-09"
+    },
+    {
+      "ep": 54,
+      "type": "manga_canon",
+      "title": "Never Again",
+      "aired": "2018-10-16"
+    },
+    {
+      "ep": 55,
+      "type": "anime_canon",
+      "title": "The Man Named Fanzell",
+      "aired": "2018-10-23"
+    },
+    {
+      "ep": 56,
+      "type": "anime_canon",
+      "title": "The Man Named Fanzell Continued",
+      "aired": "2018-10-30"
+    },
+    {
+      "ep": 57,
+      "type": "manga_canon",
+      "title": "Infiltration",
+      "aired": "2018-11-06"
+    },
+    {
+      "ep": 58,
+      "type": "manga_canon",
+      "title": "The Battlefield Decision",
+      "aired": "2018-11-13"
+    },
+    {
+      "ep": 59,
+      "type": "manga_canon",
+      "title": "Flames of Hatred",
+      "aired": "2018-11-20"
+    },
+    {
+      "ep": 60,
+      "type": "manga_canon",
+      "title": "Defectors' Atonement",
+      "aired": "2018-11-27"
+    },
+    {
+      "ep": 61,
+      "type": "manga_canon",
+      "title": "The Promised World",
+      "aired": "2018-12-04"
+    },
+    {
+      "ep": 62,
+      "type": "manga_canon",
+      "title": "Bettering One Another",
+      "aired": "2018-12-11"
+    },
+    {
+      "ep": 63,
+      "type": "manga_canon",
+      "title": "Not in the Slightest",
+      "aired": "2018-12-18"
+    },
+    {
+      "ep": 64,
+      "type": "manga_canon",
+      "title": "The Red Thread of Fate",
+      "aired": "2018-12-25"
+    },
+    {
+      "ep": 65,
+      "type": "manga_canon",
+      "title": "I'm Home",
+      "aired": "2019-01-08"
+    },
+    {
+      "ep": 66,
+      "type": "filler",
+      "title": "The Secret of the Eye of the Midnight Sun",
+      "aired": "2019-01-15"
+    },
+    {
+      "ep": 67,
+      "type": "manga_canon",
+      "title": "A Fun Festival Double Date",
+      "aired": "2019-01-22"
+    },
+    {
+      "ep": 68,
+      "type": "filler",
+      "title": "Battle to the Death?! Yami vs. Jack",
+      "aired": "2019-01-29"
+    },
+    {
+      "ep": 69,
+      "type": "mixed_canon_filler",
+      "title": "The Briar Maiden's Melancholy",
+      "aired": "2019-02-05"
+    },
+    {
+      "ep": 70,
+      "type": "manga_canon",
+      "title": "Two New Stars",
+      "aired": "2019-02-12"
+    },
+    {
+      "ep": 71,
+      "type": "manga_canon",
+      "title": "The Uncrowned, Undefeated Lioness",
+      "aired": "2019-02-19"
+    },
+    {
+      "ep": 72,
+      "type": "manga_canon",
+      "title": "Saint Elmo's Fire",
+      "aired": "2019-02-26"
+    },
+    {
+      "ep": 73,
+      "type": "manga_canon",
+      "title": "The Royal Knights Selection Test",
+      "aired": "2019-03-05"
+    },
+    {
+      "ep": 74,
+      "type": "manga_canon",
+      "title": "Flower of Resolution",
+      "aired": "2019-03-12"
+    },
+    {
+      "ep": 75,
+      "type": "manga_canon",
+      "title": "Fierce Battle",
+      "aired": "2019-03-19"
+    },
+    {
+      "ep": 76,
+      "type": "manga_canon",
+      "title": "Mage X",
+      "aired": "2019-03-26"
+    },
+    {
+      "ep": 77,
+      "type": "manga_canon",
+      "title": "Bad Blood",
+      "aired": "2019-04-02"
+    },
+    {
+      "ep": 78,
+      "type": "manga_canon",
+      "title": "Peasant Trap",
+      "aired": "2019-04-09"
+    },
+    {
+      "ep": 79,
+      "type": "manga_canon",
+      "title": "Mister Delinquent vs. Muscle Brains",
+      "aired": "2019-04-16"
+    },
+    {
+      "ep": 80,
+      "type": "manga_canon",
+      "title": "Special Little Brother vs. Failed Big Brother",
+      "aired": "2019-04-23"
+    },
+    {
+      "ep": 81,
+      "type": "manga_canon",
+      "title": "The Life of a Certain Man",
+      "aired": "2019-04-30"
+    },
+    {
+      "ep": 82,
+      "type": "filler",
+      "title": "Clover Clips: The Nightmarish Charmy Special!",
+      "aired": "2019-05-07"
+    },
+    {
+      "ep": 83,
+      "type": "manga_canon",
+      "title": "Burn It into You",
+      "aired": "2019-05-14"
+    },
+    {
+      "ep": 84,
+      "type": "manga_canon",
+      "title": "The Victors",
+      "aired": "2019-05-21"
+    },
+    {
+      "ep": 85,
+      "type": "manga_canon",
+      "title": "Together in the Bath",
+      "aired": "2019-05-28"
+    },
+    {
+      "ep": 86,
+      "type": "manga_canon",
+      "title": "Yami and Vangeance",
+      "aired": "2019-06-04"
+    },
+    {
+      "ep": 87,
+      "type": "manga_canon",
+      "title": "Formation of the Royal Knights",
+      "aired": "2019-06-11"
+    },
+    {
+      "ep": 88,
+      "type": "manga_canon",
+      "title": "Storming the Eye of the Midnight Sun's Hideout!!!",
+      "aired": "2019-06-18"
+    },
+    {
+      "ep": 89,
+      "type": "manga_canon",
+      "title": "The Black Bull Hideout",
+      "aired": "2019-06-25"
+    },
+    {
+      "ep": 90,
+      "type": "manga_canon",
+      "title": "Crazy Magic Battle",
+      "aired": "2019-07-02"
+    },
+    {
+      "ep": 91,
+      "type": "manga_canon",
+      "title": "Mereoleona vs. Rhya the Disloyal",
+      "aired": "2019-07-09"
+    },
+    {
+      "ep": 92,
+      "type": "manga_canon",
+      "title": "The Wizard King vs. the Leader of the Eye of the Midnight Sun",
+      "aired": "2019-07-16"
+    },
+    {
+      "ep": 93,
+      "type": "manga_canon",
+      "title": "Julius Novachrono",
+      "aired": "2019-07-23"
+    },
+    {
+      "ep": 94,
+      "type": "manga_canon",
+      "title": "New Future",
+      "aired": "2019-07-30"
+    },
+    {
+      "ep": 95,
+      "type": "manga_canon",
+      "title": "Reincarnation",
+      "aired": "2019-08-06"
+    },
+    {
+      "ep": 96,
+      "type": "manga_canon",
+      "title": "The Black Bulls Captain vs. the Crimson Wild Rose",
+      "aired": "2019-08-13"
+    },
+    {
+      "ep": 97,
+      "type": "manga_canon",
+      "title": "Overwhelming Disadvantage",
+      "aired": "2019-08-20"
+    },
+    {
+      "ep": 98,
+      "type": "manga_canon",
+      "title": "The Sleeping Lion",
+      "aired": "2019-08-27"
+    },
+    {
+      "ep": 99,
+      "type": "manga_canon",
+      "title": "The Desperate Path Toward Survival",
+      "aired": "2019-09-03"
+    },
+    {
+      "ep": 100,
+      "type": "manga_canon",
+      "title": "We Won't Lose to You",
+      "aired": "2019-09-10"
+    },
+    {
+      "ep": 101,
+      "type": "manga_canon",
+      "title": "The Lives of the Village in the Sticks",
+      "aired": "2019-09-17"
+    },
+    {
+      "ep": 102,
+      "type": "mixed_canon_filler",
+      "title": "Two Miracles",
+      "aired": "2019-09-24"
+    },
+    {
+      "ep": 103,
+      "type": "manga_canon",
+      "title": "Release from Misfortune",
+      "aired": "2019-10-01"
+    },
+    {
+      "ep": 104,
+      "type": "manga_canon",
+      "title": "Lightning of Rage vs. Friends",
+      "aired": "2019-10-08"
+    },
+    {
+      "ep": 105,
+      "type": "manga_canon",
+      "title": "Smiles, Tears",
+      "aired": "2019-10-15"
+    },
+    {
+      "ep": 106,
+      "type": "manga_canon",
+      "title": "Path of Revenge, Path of Atonement",
+      "aired": "2019-10-22"
+    },
+    {
+      "ep": 107,
+      "type": "manga_canon",
+      "title": "The Battle for Clover Castle",
+      "aired": "2019-10-29"
+    },
+    {
+      "ep": 108,
+      "type": "manga_canon",
+      "title": "Battlefield Dancer",
+      "aired": "2019-11-05"
+    },
+    {
+      "ep": 109,
+      "type": "manga_canon",
+      "title": "Spatial Mage Brothers",
+      "aired": "2019-11-12"
+    },
+    {
+      "ep": 110,
+      "type": "manga_canon",
+      "title": "The Raging Bull Joins the Showdown!!",
+      "aired": "2019-11-19"
+    },
+    {
+      "ep": 111,
+      "type": "manga_canon",
+      "title": "The Eyes in the Mirror",
+      "aired": "2019-11-26"
+    },
+    {
+      "ep": 112,
+      "type": "manga_canon",
+      "title": "Humans Who Can Be Trusted",
+      "aired": "2019-12-03"
+    },
+    {
+      "ep": 113,
+      "type": "manga_canon",
+      "title": "Storming the Shadow Palace",
+      "aired": "2019-12-10"
+    },
+    {
+      "ep": 114,
+      "type": "manga_canon",
+      "title": "The Final Invaders",
+      "aired": "2019-12-17"
+    },
+    {
+      "ep": 115,
+      "type": "manga_canon",
+      "title": "Mastermind",
+      "aired": "2019-12-24"
+    },
+    {
+      "ep": 116,
+      "type": "manga_canon",
+      "title": "The Ultimate Natural Enemy",
+      "aired": "2020-01-07"
+    },
+    {
+      "ep": 117,
+      "type": "manga_canon",
+      "title": "Breaking the Seal",
+      "aired": "2020-01-14"
+    },
+    {
+      "ep": 118,
+      "type": "manga_canon",
+      "title": "A Reunion Across Time and Space",
+      "aired": "2020-01-21"
+    },
+    {
+      "ep": 119,
+      "type": "manga_canon",
+      "title": "The Final Attack",
+      "aired": "2020-01-28"
+    },
+    {
+      "ep": 120,
+      "type": "manga_canon",
+      "title": "Dawn",
+      "aired": "2020-02-04"
+    },
+    {
+      "ep": 121,
+      "type": "manga_canon",
+      "title": "Three Problems",
+      "aired": "2020-02-11"
+    },
+    {
+      "ep": 122,
+      "type": "manga_canon",
+      "title": "As Pitch Black as It Gets",
+      "aired": "2020-02-18"
+    },
+    {
+      "ep": 123,
+      "type": "filler",
+      "title": "Nero Reminisces... Part One",
+      "aired": "2020-02-25"
+    },
+    {
+      "ep": 124,
+      "type": "filler",
+      "title": "Nero Reminisces... Part Two",
+      "aired": "2020-03-03"
+    },
+    {
+      "ep": 125,
+      "type": "filler",
+      "title": "Return",
+      "aired": "2020-03-10"
+    },
+    {
+      "ep": 126,
+      "type": "manga_canon",
+      "title": "The Blue Rose's Confession",
+      "aired": "2020-03-17"
+    },
+    {
+      "ep": 127,
+      "type": "manga_canon",
+      "title": "Clues",
+      "aired": "2020-03-24"
+    },
+    {
+      "ep": 128,
+      "type": "manga_canon",
+      "title": "To the Heart Kingdom!",
+      "aired": "2020-03-31"
+    },
+    {
+      "ep": 129,
+      "type": "manga_canon",
+      "title": "The Devil Megicula",
+      "aired": "2020-04-07"
+    },
+    {
+      "ep": 130,
+      "type": "anime_canon",
+      "title": "The New Magic Knight Squad Captains' Meeting",
+      "aired": "2020-04-14"
+    },
+    {
+      "ep": 131,
+      "type": "filler",
+      "title": "A New Resolve",
+      "aired": "2020-04-21"
+    },
+    {
+      "ep": 132,
+      "type": "anime_canon",
+      "title": "The Lion Awakens",
+      "aired": "2020-04-28"
+    },
+    {
+      "ep": 133,
+      "type": "anime_canon",
+      "title": "The Lion Awakens, Continued",
+      "aired": "2020-07-07"
+    },
+    {
+      "ep": 134,
+      "type": "filler",
+      "title": "Those Who Have Been Gathered",
+      "aired": "2020-07-14"
+    },
+    {
+      "ep": 135,
+      "type": "filler",
+      "title": "The One Who Has My Heart, My Mind, and Soul",
+      "aired": "2020-07-21"
+    },
+    {
+      "ep": 136,
+      "type": "anime_canon",
+      "title": "A Black Deep-Sea Story",
+      "aired": "2020-07-28"
+    },
+    {
+      "ep": 137,
+      "type": "anime_canon",
+      "title": "Charmy's Century of Hunger, Gordon's Millennium of Loneliness",
+      "aired": "2020-08-04"
+    },
+    {
+      "ep": 138,
+      "type": "anime_canon",
+      "title": "In Zara's Footsteps",
+      "aired": "2020-08-11"
+    },
+    {
+      "ep": 139,
+      "type": "anime_canon",
+      "title": "A Witch's Homecoming",
+      "aired": "2020-08-18"
+    },
+    {
+      "ep": 140,
+      "type": "anime_canon",
+      "title": "A Favor for Julius",
+      "aired": "2020-08-25"
+    },
+    {
+      "ep": 141,
+      "type": "anime_canon",
+      "title": "The Golden Family",
+      "aired": "2020-09-01"
+    },
+    {
+      "ep": 142,
+      "type": "filler",
+      "title": "Those Remaining",
+      "aired": "2020-09-08"
+    },
+    {
+      "ep": 143,
+      "type": "filler",
+      "title": "The Tilted Scale",
+      "aired": "2020-09-15"
+    },
+    {
+      "ep": 144,
+      "type": "filler",
+      "title": "Those Who Wish to Destroy Devils",
+      "aired": "2020-09-22"
+    },
+    {
+      "ep": 145,
+      "type": "filler",
+      "title": "Rescue",
+      "aired": "2020-09-29"
+    },
+    {
+      "ep": 146,
+      "type": "filler",
+      "title": "Those Who Worship Devils",
+      "aired": "2020-10-06"
+    },
+    {
+      "ep": 147,
+      "type": "filler",
+      "title": "Death",
+      "aired": "2020-10-13"
+    },
+    {
+      "ep": 148,
+      "type": "filler",
+      "title": "Become the Light That Illuminates the Darkness",
+      "aired": "2020-10-20"
+    },
+    {
+      "ep": 149,
+      "type": "filler",
+      "title": "Two Things to Look for",
+      "aired": "2020-10-27"
+    },
+    {
+      "ep": 150,
+      "type": "anime_canon",
+      "title": "The Challenge of the Maidens",
+      "aired": "2020-11-03"
+    },
+    {
+      "ep": 151,
+      "type": "anime_canon",
+      "title": "Clash! Battle of the Magic Knight Captains!",
+      "aired": "2020-11-10"
+    },
+    {
+      "ep": 152,
+      "type": "anime_canon",
+      "title": "To Tomorrow!",
+      "aired": "2020-11-17"
+    },
+    {
+      "ep": 153,
+      "type": "anime_canon",
+      "title": "The Chosen Ones",
+      "aired": "2020-11-24"
+    },
+    {
+      "ep": 154,
+      "type": "anime_canon",
+      "title": "Vice-Captain Langris Vaude",
+      "aired": "2020-12-01"
+    },
+    {
+      "ep": 155,
+      "type": "anime_canon",
+      "title": "The 5 Spirit Guardians",
+      "aired": "2020-12-08"
+    },
+    {
+      "ep": 156,
+      "type": "anime_canon",
+      "title": "Awakening Power",
+      "aired": "2020-12-15"
+    },
+    {
+      "ep": 157,
+      "type": "anime_canon",
+      "title": "The Five-Leaf Clover",
+      "aired": "2020-12-22"
+    },
+    {
+      "ep": 158,
+      "type": "manga_canon",
+      "title": "The Beginning of Hope and Despair",
+      "aired": "2021-01-05"
+    },
+    {
+      "ep": 159,
+      "type": "manga_canon",
+      "title": "Quiet Lakes and Forest Shadows",
+      "aired": "2021-01-12"
+    },
+    {
+      "ep": 160,
+      "type": "manga_canon",
+      "title": "The Messenger from the Spade Kingdom",
+      "aired": "2021-01-19"
+    },
+    {
+      "ep": 161,
+      "type": "manga_canon",
+      "title": "Zeno's Power",
+      "aired": "2021-01-26"
+    },
+    {
+      "ep": 162,
+      "type": "manga_canon",
+      "title": "The Great War Breaks Out",
+      "aired": "2021-02-02"
+    },
+    {
+      "ep": 163,
+      "type": "manga_canon",
+      "title": "Dante vs. The Captain of the Black Bulls",
+      "aired": "2021-02-09"
+    },
+    {
+      "ep": 164,
+      "type": "manga_canon",
+      "title": "Battlefield: Heart Kingdom",
+      "aired": "2021-02-16"
+    },
+    {
+      "ep": 165,
+      "type": "manga_canon",
+      "title": "Water Crusade",
+      "aired": "2021-02-23"
+    },
+    {
+      "ep": 166,
+      "type": "manga_canon",
+      "title": "Captain Yami Sukehiro",
+      "aired": "2021-03-02"
+    },
+    {
+      "ep": 167,
+      "type": "manga_canon",
+      "title": "Black Oath",
+      "aired": "2021-03-09"
+    },
+    {
+      "ep": 168,
+      "type": "manga_canon",
+      "title": "Stirrings of the Strongest",
+      "aired": "2021-03-16"
+    },
+    {
+      "ep": 169,
+      "type": "manga_canon",
+      "title": "The Devil-Binding Ritual",
+      "aired": "2021-03-23"
+    },
+    {
+      "ep": 170,
+      "type": "manga_canon",
+      "title": "Faraway Future",
+      "aired": "2021-03-30"
+    },
+    {
+      "ep": 171,
+      "type": "manga_canon",
+      "title": "The Battle Begins",
+      "aired": "2026-10-03"
+    },
+    {
+      "ep": 172,
+      "type": "manga_canon",
+      "title": "The Door to Hell",
+      "aired": "2026-10-10"
+    },
+    {
+      "ep": 173,
+      "type": "manga_canon",
+      "title": "Black Guardian",
+      "aired": "2026-10-17"
+    },
+    {
+      "ep": 174,
+      "type": "manga_canon",
+      "title": "Day of Atonement",
+      "aired": "2026-10-24"
+    },
+    {
+      "ep": 175,
+      "type": "manga_canon",
+      "title": "The Highest vs. The Lowest",
+      "aired": "2026-10-31"
+    },
+    {
+      "ep": 176,
+      "type": "manga_canon",
+      "title": "The Sacred Valkyrie",
+      "aired": "2026-11-07"
+    }
+  ]
+}

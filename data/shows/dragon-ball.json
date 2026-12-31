@@ -1,0 +1,951 @@
+{
+  "slug": "dragon-ball",
+  "title": "Dragon Ball",
+  "sourceUrl": "https://www.animefillerlist.com/shows/dragon-ball",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 153,
+  "fillerCount": 21,
+  "fillerRanges": [
+    [
+      30,
+      33
+    ],
+    [
+      45,
+      45
+    ],
+    [
+      79,
+      83
+    ],
+    [
+      127,
+      132
+    ],
+    [
+      149,
+      153
+    ]
+  ],
+  "animeCanonRanges": [],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "manga_canon",
+      "title": "The Secret of the Dragon Balls",
+      "aired": "1986-02-26"
+    },
+    {
+      "ep": 2,
+      "type": "manga_canon",
+      "title": "The Emperor's Quest",
+      "aired": "1986-03-05"
+    },
+    {
+      "ep": 3,
+      "type": "manga_canon",
+      "title": "The Nimbus Cloud of Roshi",
+      "aired": "1986-03-12"
+    },
+    {
+      "ep": 4,
+      "type": "manga_canon",
+      "title": "Oolong the Terrible",
+      "aired": "1986-03-19"
+    },
+    {
+      "ep": 5,
+      "type": "manga_canon",
+      "title": "Yamcha the Desert Bandit",
+      "aired": "1986-03-26"
+    },
+    {
+      "ep": 6,
+      "type": "manga_canon",
+      "title": "Keep an Eye on the Dragon Balls",
+      "aired": "1986-04-02"
+    },
+    {
+      "ep": 7,
+      "type": "manga_canon",
+      "title": "The Ox King on Fire Mountain",
+      "aired": "1986-04-09"
+    },
+    {
+      "ep": 8,
+      "type": "manga_canon",
+      "title": "The Kamehameha Wave",
+      "aired": "1986-04-16"
+    },
+    {
+      "ep": 9,
+      "type": "manga_canon",
+      "title": "Boss Rabbit’s Magic Touch",
+      "aired": "1986-04-23"
+    },
+    {
+      "ep": 10,
+      "type": "manga_canon",
+      "title": "The Dragon Balls are Stolen!",
+      "aired": "1986-04-30"
+    },
+    {
+      "ep": 11,
+      "type": "manga_canon",
+      "title": "The Penalty is Pinball",
+      "aired": "1986-05-07"
+    },
+    {
+      "ep": 12,
+      "type": "manga_canon",
+      "title": "A Wish to the Eternal Dragon",
+      "aired": "1986-05-14"
+    },
+    {
+      "ep": 13,
+      "type": "manga_canon",
+      "title": "The Legend of Goku",
+      "aired": "1986-05-21"
+    },
+    {
+      "ep": 14,
+      "type": "manga_canon",
+      "title": "Goku's Rival",
+      "aired": "1986-05-28"
+    },
+    {
+      "ep": 15,
+      "type": "manga_canon",
+      "title": "Look Out for Launch",
+      "aired": "1986-06-04"
+    },
+    {
+      "ep": 16,
+      "type": "manga_canon",
+      "title": "Find That Stone!",
+      "aired": "1986-06-11"
+    },
+    {
+      "ep": 17,
+      "type": "manga_canon",
+      "title": "Milk Delivery",
+      "aired": "1986-06-18"
+    },
+    {
+      "ep": 18,
+      "type": "manga_canon",
+      "title": "The Turtle Hermit Way",
+      "aired": "1986-06-25"
+    },
+    {
+      "ep": 19,
+      "type": "manga_canon",
+      "title": "The Tournament Begins",
+      "aired": "1986-07-02"
+    },
+    {
+      "ep": 20,
+      "type": "manga_canon",
+      "title": "Elimination Round",
+      "aired": "1986-07-09"
+    },
+    {
+      "ep": 21,
+      "type": "manga_canon",
+      "title": "Smells Like Trouble",
+      "aired": "1986-07-16"
+    },
+    {
+      "ep": 22,
+      "type": "manga_canon",
+      "title": "Quarterfinals Begin",
+      "aired": "1986-07-23"
+    },
+    {
+      "ep": 23,
+      "type": "manga_canon",
+      "title": "Monster Beast Giran",
+      "aired": "1986-07-30"
+    },
+    {
+      "ep": 24,
+      "type": "manga_canon",
+      "title": "Krillin's Frantic Attack!",
+      "aired": "1986-08-06"
+    },
+    {
+      "ep": 25,
+      "type": "manga_canon",
+      "title": "Danger From Above",
+      "aired": "1986-08-13"
+    },
+    {
+      "ep": 26,
+      "type": "manga_canon",
+      "title": "The Grand Finals",
+      "aired": "1986-08-20"
+    },
+    {
+      "ep": 27,
+      "type": "manga_canon",
+      "title": "Number One Under the Moon?",
+      "aired": "1986-08-27"
+    },
+    {
+      "ep": 28,
+      "type": "manga_canon",
+      "title": "The Final Blow",
+      "aired": "1986-09-03"
+    },
+    {
+      "ep": 29,
+      "type": "mixed_canon_filler",
+      "title": "The Roaming Lake",
+      "aired": "1986-09-10"
+    },
+    {
+      "ep": 30,
+      "type": "filler",
+      "title": "Pilaf and the Mystery Force",
+      "aired": "1986-09-17"
+    },
+    {
+      "ep": 31,
+      "type": "filler",
+      "title": "Wedding Plans?",
+      "aired": "1986-09-24"
+    },
+    {
+      "ep": 32,
+      "type": "filler",
+      "title": "The Flying Fortress - Vanished!",
+      "aired": "1986-10-01"
+    },
+    {
+      "ep": 33,
+      "type": "filler",
+      "title": "The Legend of a Dragon",
+      "aired": "1986-10-08"
+    },
+    {
+      "ep": 34,
+      "type": "manga_canon",
+      "title": "Cruel General Red",
+      "aired": "1986-10-15"
+    },
+    {
+      "ep": 35,
+      "type": "manga_canon",
+      "title": "Cold Reception",
+      "aired": "1986-10-22"
+    },
+    {
+      "ep": 36,
+      "type": "manga_canon",
+      "title": "Major Metallitron",
+      "aired": "1986-10-29"
+    },
+    {
+      "ep": 37,
+      "type": "manga_canon",
+      "title": "Ninja Murasaki is Coming!",
+      "aired": "1986-11-05"
+    },
+    {
+      "ep": 38,
+      "type": "manga_canon",
+      "title": "Five Murasakis",
+      "aired": "1986-11-12"
+    },
+    {
+      "ep": 39,
+      "type": "manga_canon",
+      "title": "Mysterious Android No. 8",
+      "aired": "1986-11-19"
+    },
+    {
+      "ep": 40,
+      "type": "manga_canon",
+      "title": "Horrifying Buyon",
+      "aired": "1986-11-26"
+    },
+    {
+      "ep": 41,
+      "type": "manga_canon",
+      "title": "The Fall of Muscle Tower",
+      "aired": "1986-12-03"
+    },
+    {
+      "ep": 42,
+      "type": "mixed_canon_filler",
+      "title": "The Secret of Dr. Flappe",
+      "aired": "1986-12-10"
+    },
+    {
+      "ep": 43,
+      "type": "manga_canon",
+      "title": "A Trip to the City",
+      "aired": "1986-12-17"
+    },
+    {
+      "ep": 44,
+      "type": "mixed_canon_filler",
+      "title": "Master Thief, Hasky",
+      "aired": "1986-12-24"
+    },
+    {
+      "ep": 45,
+      "type": "filler",
+      "title": "Danger in the Air",
+      "aired": "1987-01-07"
+    },
+    {
+      "ep": 46,
+      "type": "manga_canon",
+      "title": "Bulma's Bad Day",
+      "aired": "1987-01-14"
+    },
+    {
+      "ep": 47,
+      "type": "manga_canon",
+      "title": "Kame House - Found!",
+      "aired": "1987-01-21"
+    },
+    {
+      "ep": 48,
+      "type": "manga_canon",
+      "title": "Deep Blue Sea",
+      "aired": "1987-01-28"
+    },
+    {
+      "ep": 49,
+      "type": "manga_canon",
+      "title": "Roshi Surprise",
+      "aired": "1987-02-04"
+    },
+    {
+      "ep": 50,
+      "type": "manga_canon",
+      "title": "The Trap is Sprung!",
+      "aired": "1987-02-11"
+    },
+    {
+      "ep": 51,
+      "type": "manga_canon",
+      "title": "Beware of Robot",
+      "aired": "1987-02-18"
+    },
+    {
+      "ep": 52,
+      "type": "manga_canon",
+      "title": "The Pirate Treasure",
+      "aired": "1987-02-25"
+    },
+    {
+      "ep": 53,
+      "type": "manga_canon",
+      "title": "Blue, Black and Blue",
+      "aired": "1987-03-04"
+    },
+    {
+      "ep": 54,
+      "type": "manga_canon",
+      "title": "Escape From Pirate Cave",
+      "aired": "1987-03-11"
+    },
+    {
+      "ep": 55,
+      "type": "manga_canon",
+      "title": "Penguin Village",
+      "aired": "1987-03-18"
+    },
+    {
+      "ep": 56,
+      "type": "manga_canon",
+      "title": "Strange Visitor",
+      "aired": "1987-03-25"
+    },
+    {
+      "ep": 57,
+      "type": "manga_canon",
+      "title": "Arale vs. Blue",
+      "aired": "1987-04-08"
+    },
+    {
+      "ep": 58,
+      "type": "manga_canon",
+      "title": "The Land of Korin",
+      "aired": "1987-04-15"
+    },
+    {
+      "ep": 59,
+      "type": "manga_canon",
+      "title": "The Notorious Mercenary",
+      "aired": "1987-04-22"
+    },
+    {
+      "ep": 60,
+      "type": "manga_canon",
+      "title": "Tao Attacks!",
+      "aired": "1987-04-29"
+    },
+    {
+      "ep": 61,
+      "type": "manga_canon",
+      "title": "Korin Tower",
+      "aired": "1987-05-06"
+    },
+    {
+      "ep": 62,
+      "type": "manga_canon",
+      "title": "Sacred Water",
+      "aired": "1987-05-13"
+    },
+    {
+      "ep": 63,
+      "type": "manga_canon",
+      "title": "The Return of Goku",
+      "aired": "1987-05-20"
+    },
+    {
+      "ep": 64,
+      "type": "manga_canon",
+      "title": "The Last of Mercenary Tao",
+      "aired": "1987-05-27"
+    },
+    {
+      "ep": 65,
+      "type": "manga_canon",
+      "title": "Confront the Red Ribbon Army",
+      "aired": "1987-06-10"
+    },
+    {
+      "ep": 66,
+      "type": "manga_canon",
+      "title": "A Real Bind",
+      "aired": "1987-06-17"
+    },
+    {
+      "ep": 67,
+      "type": "manga_canon",
+      "title": "The End of Commander Red",
+      "aired": "1987-06-24"
+    },
+    {
+      "ep": 68,
+      "type": "manga_canon",
+      "title": "The Last Dragon Ball",
+      "aired": "1987-07-01"
+    },
+    {
+      "ep": 69,
+      "type": "manga_canon",
+      "title": "Who is Fortuneteller Baba?",
+      "aired": "1987-07-08"
+    },
+    {
+      "ep": 70,
+      "type": "manga_canon",
+      "title": "We Are the Five Warriors",
+      "aired": "1987-07-15"
+    },
+    {
+      "ep": 71,
+      "type": "manga_canon",
+      "title": "Deadly Battle",
+      "aired": "1987-07-22"
+    },
+    {
+      "ep": 72,
+      "type": "manga_canon",
+      "title": "Goku's Turn",
+      "aired": "1987-07-29"
+    },
+    {
+      "ep": 73,
+      "type": "manga_canon",
+      "title": "The Devilmite Beam",
+      "aired": "1987-08-05"
+    },
+    {
+      "ep": 74,
+      "type": "manga_canon",
+      "title": "The Mysterious Fifth Man",
+      "aired": "1987-08-12"
+    },
+    {
+      "ep": 75,
+      "type": "manga_canon",
+      "title": "The Strong Ones",
+      "aired": "1987-08-19"
+    },
+    {
+      "ep": 76,
+      "type": "manga_canon",
+      "title": "True Colors of the Masked Man",
+      "aired": "1987-08-26"
+    },
+    {
+      "ep": 77,
+      "type": "manga_canon",
+      "title": "Pilaf's Tactics",
+      "aired": "1987-09-02"
+    },
+    {
+      "ep": 78,
+      "type": "manga_canon",
+      "title": "The Eternal Dragon Rises",
+      "aired": "1987-09-09"
+    },
+    {
+      "ep": 79,
+      "type": "filler",
+      "title": "Terror and Plague",
+      "aired": "1987-09-16"
+    },
+    {
+      "ep": 80,
+      "type": "filler",
+      "title": "Goku vs. Sky Dragon",
+      "aired": "1987-09-23"
+    },
+    {
+      "ep": 81,
+      "type": "filler",
+      "title": "Goku Goes to Demon Land",
+      "aired": "1987-09-30"
+    },
+    {
+      "ep": 82,
+      "type": "filler",
+      "title": "The Rampage of InoShikaCho",
+      "aired": "1987-10-07"
+    },
+    {
+      "ep": 83,
+      "type": "filler",
+      "title": "Which Way To Papaya Island?",
+      "aired": "1987-10-14"
+    },
+    {
+      "ep": 84,
+      "type": "manga_canon",
+      "title": "Rivals and Arrivals",
+      "aired": "1987-10-21"
+    },
+    {
+      "ep": 85,
+      "type": "manga_canon",
+      "title": "Preliminary Peril",
+      "aired": "1987-10-28"
+    },
+    {
+      "ep": 86,
+      "type": "manga_canon",
+      "title": "Then There Were Eight",
+      "aired": "1987-11-04"
+    },
+    {
+      "ep": 87,
+      "type": "manga_canon",
+      "title": "Yamcha vs. Tien",
+      "aired": "1987-11-11"
+    },
+    {
+      "ep": 88,
+      "type": "manga_canon",
+      "title": "Yamcha's Big Break",
+      "aired": "1987-11-18"
+    },
+    {
+      "ep": 89,
+      "type": "manga_canon",
+      "title": "Full-Moon Vengeance",
+      "aired": "1987-11-25"
+    },
+    {
+      "ep": 90,
+      "type": "manga_canon",
+      "title": "The Dodon Wave",
+      "aired": "1987-12-02"
+    },
+    {
+      "ep": 91,
+      "type": "manga_canon",
+      "title": "Counting Controversy!!",
+      "aired": "1987-12-09"
+    },
+    {
+      "ep": 92,
+      "type": "manga_canon",
+      "title": "Goku Enters the Ring",
+      "aired": "1987-12-16"
+    },
+    {
+      "ep": 93,
+      "type": "manga_canon",
+      "title": "Tien Shinhan vs. Jackie Chun",
+      "aired": "1987-12-23"
+    },
+    {
+      "ep": 94,
+      "type": "manga_canon",
+      "title": "Stepping Down",
+      "aired": "1987-12-30"
+    },
+    {
+      "ep": 95,
+      "type": "manga_canon",
+      "title": "Goku vs. Krillin",
+      "aired": "1988-01-06"
+    },
+    {
+      "ep": 96,
+      "type": "manga_canon",
+      "title": "Tail's Tale",
+      "aired": "1988-01-13"
+    },
+    {
+      "ep": 97,
+      "type": "manga_canon",
+      "title": "Final Match: Goku vs. Tien",
+      "aired": "1988-01-20"
+    },
+    {
+      "ep": 98,
+      "type": "manga_canon",
+      "title": "Victory's Edge",
+      "aired": "1988-01-27"
+    },
+    {
+      "ep": 99,
+      "type": "manga_canon",
+      "title": "Tien's Insurrection",
+      "aired": "1988-02-03"
+    },
+    {
+      "ep": 100,
+      "type": "manga_canon",
+      "title": "The Spirit Cannon",
+      "aired": "1988-02-10"
+    },
+    {
+      "ep": 101,
+      "type": "manga_canon",
+      "title": "The Fallen",
+      "aired": "1988-02-17"
+    },
+    {
+      "ep": 102,
+      "type": "manga_canon",
+      "title": "Enter King Piccolo",
+      "aired": "1988-02-24"
+    },
+    {
+      "ep": 103,
+      "type": "manga_canon",
+      "title": "Tambourine Attacks!",
+      "aired": "1988-03-02"
+    },
+    {
+      "ep": 104,
+      "type": "manga_canon",
+      "title": "Mark of the Demon",
+      "aired": "1988-03-09"
+    },
+    {
+      "ep": 105,
+      "type": "manga_canon",
+      "title": "Here Comes Yajirobe",
+      "aired": "1988-03-16"
+    },
+    {
+      "ep": 106,
+      "type": "manga_canon",
+      "title": "Terrible Tambourine",
+      "aired": "1988-03-23"
+    },
+    {
+      "ep": 107,
+      "type": "manga_canon",
+      "title": "Tien's Atonement",
+      "aired": "1988-04-06"
+    },
+    {
+      "ep": 108,
+      "type": "manga_canon",
+      "title": "Goku's Revenge",
+      "aired": "1988-04-13"
+    },
+    {
+      "ep": 109,
+      "type": "manga_canon",
+      "title": "Goku vs. King Piccolo",
+      "aired": "1988-04-20"
+    },
+    {
+      "ep": 110,
+      "type": "manga_canon",
+      "title": "Piccolo Closes In",
+      "aired": "1988-05-04"
+    },
+    {
+      "ep": 111,
+      "type": "manga_canon",
+      "title": "Roshi's Gambit",
+      "aired": "1988-05-11"
+    },
+    {
+      "ep": 112,
+      "type": "manga_canon",
+      "title": "King Piccolo's Wish",
+      "aired": "1988-05-18"
+    },
+    {
+      "ep": 113,
+      "type": "manga_canon",
+      "title": "Siege on Chow Castle",
+      "aired": "1988-05-25"
+    },
+    {
+      "ep": 114,
+      "type": "manga_canon",
+      "title": "Conquest and Power",
+      "aired": "1988-06-01"
+    },
+    {
+      "ep": 115,
+      "type": "manga_canon",
+      "title": "Awaken Darkness",
+      "aired": "1988-06-08"
+    },
+    {
+      "ep": 116,
+      "type": "manga_canon",
+      "title": "A Taste of Destiny",
+      "aired": "1988-06-22"
+    },
+    {
+      "ep": 117,
+      "type": "manga_canon",
+      "title": "The Ultimate Sacrifice",
+      "aired": "1988-06-29"
+    },
+    {
+      "ep": 118,
+      "type": "manga_canon",
+      "title": "Prelude to Vengeance",
+      "aired": "1988-07-06"
+    },
+    {
+      "ep": 119,
+      "type": "manga_canon",
+      "title": "Battle Cry",
+      "aired": "1988-07-20"
+    },
+    {
+      "ep": 120,
+      "type": "manga_canon",
+      "title": "Goku Strikes Back",
+      "aired": "1988-07-27"
+    },
+    {
+      "ep": 121,
+      "type": "manga_canon",
+      "title": "The Biggest Crisis",
+      "aired": "1988-08-03"
+    },
+    {
+      "ep": 122,
+      "type": "manga_canon",
+      "title": "Final Showdown",
+      "aired": "1988-08-10"
+    },
+    {
+      "ep": 123,
+      "type": "manga_canon",
+      "title": "Lost and Found",
+      "aired": "1988-08-17"
+    },
+    {
+      "ep": 124,
+      "type": "manga_canon",
+      "title": "Temple Above the Clouds",
+      "aired": "1988-08-24"
+    },
+    {
+      "ep": 125,
+      "type": "manga_canon",
+      "title": "Earth's Guardian Emerges",
+      "aired": "1988-08-31"
+    },
+    {
+      "ep": 126,
+      "type": "manga_canon",
+      "title": "Eternal Dragon Resurrected",
+      "aired": "1988-09-14"
+    },
+    {
+      "ep": 127,
+      "type": "filler",
+      "title": "Quicker than Lightning",
+      "aired": "1988-09-21"
+    },
+    {
+      "ep": 128,
+      "type": "filler",
+      "title": "Secret of the Woods",
+      "aired": "1988-09-28"
+    },
+    {
+      "ep": 129,
+      "type": "filler",
+      "title": "The Time Room",
+      "aired": "1988-10-12"
+    },
+    {
+      "ep": 130,
+      "type": "filler",
+      "title": "Goku's Doll",
+      "aired": "1988-10-19"
+    },
+    {
+      "ep": 131,
+      "type": "filler",
+      "title": "Walking Their Own Ways",
+      "aired": "1988-10-26"
+    },
+    {
+      "ep": 132,
+      "type": "filler",
+      "title": "Hotter than Lava",
+      "aired": "1988-11-02"
+    },
+    {
+      "ep": 133,
+      "type": "manga_canon",
+      "title": "Changes",
+      "aired": "1988-11-09"
+    },
+    {
+      "ep": 134,
+      "type": "manga_canon",
+      "title": "Preliminary Peril",
+      "aired": "1988-11-16"
+    },
+    {
+      "ep": 135,
+      "type": "manga_canon",
+      "title": "Battle of the Eight",
+      "aired": "1988-11-23"
+    },
+    {
+      "ep": 136,
+      "type": "manga_canon",
+      "title": "Tien Shinhan vs. Mercenary Tao",
+      "aired": "1988-11-30"
+    },
+    {
+      "ep": 137,
+      "type": "manga_canon",
+      "title": "Anonymous Proposal",
+      "aired": "1988-12-07"
+    },
+    {
+      "ep": 138,
+      "type": "manga_canon",
+      "title": "The Mysterious Hero",
+      "aired": "1988-12-14"
+    },
+    {
+      "ep": 139,
+      "type": "manga_canon",
+      "title": "Rematch",
+      "aired": "1988-12-21"
+    },
+    {
+      "ep": 140,
+      "type": "manga_canon",
+      "title": "Goku Gains Speed",
+      "aired": "1989-01-11"
+    },
+    {
+      "ep": 141,
+      "type": "manga_canon",
+      "title": "The Four Faces of Tien",
+      "aired": "1989-01-18"
+    },
+    {
+      "ep": 142,
+      "type": "manga_canon",
+      "title": "Kami vs. Piccolo",
+      "aired": "1989-01-25"
+    },
+    {
+      "ep": 143,
+      "type": "manga_canon",
+      "title": "Battle for the Future",
+      "aired": "1989-02-01"
+    },
+    {
+      "ep": 144,
+      "type": "manga_canon",
+      "title": "Super Kamehameha",
+      "aired": "1989-02-08"
+    },
+    {
+      "ep": 145,
+      "type": "manga_canon",
+      "title": "Junior No More",
+      "aired": "1989-02-15"
+    },
+    {
+      "ep": 146,
+      "type": "manga_canon",
+      "title": "Goku's Trap",
+      "aired": "1989-02-22"
+    },
+    {
+      "ep": 147,
+      "type": "manga_canon",
+      "title": "Goku Hangs On",
+      "aired": "1989-03-01"
+    },
+    {
+      "ep": 148,
+      "type": "manga_canon",
+      "title": "The Victor",
+      "aired": "1989-03-08"
+    },
+    {
+      "ep": 149,
+      "type": "filler",
+      "title": "Dress in Flames",
+      "aired": "1989-03-15"
+    },
+    {
+      "ep": 150,
+      "type": "filler",
+      "title": "The Fire-Eater",
+      "aired": "1989-03-22"
+    },
+    {
+      "ep": 151,
+      "type": "filler",
+      "title": "Outrageous Octagon",
+      "aired": "1989-04-05"
+    },
+    {
+      "ep": 152,
+      "type": "filler",
+      "title": "Mystery of the Dark World",
+      "aired": "1989-04-12"
+    },
+    {
+      "ep": 153,
+      "type": "filler",
+      "title": "The End, The Beginning",
+      "aired": "1989-04-19"
+    }
+  ]
+}

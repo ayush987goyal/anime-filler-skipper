@@ -1,0 +1,909 @@
+{
+  "slug": "hunter-x-hunter",
+  "title": "Hunter × Hunter (2011)",
+  "sourceUrl": "https://www.animefillerlist.com/shows/hunter-x-hunter",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 148,
+  "fillerCount": 2,
+  "fillerRanges": [
+    [
+      13,
+      13
+    ],
+    [
+      26,
+      26
+    ]
+  ],
+  "animeCanonRanges": [],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "manga_canon",
+      "title": "Departure × And × Friends",
+      "aired": "2011-10-02"
+    },
+    {
+      "ep": 2,
+      "type": "manga_canon",
+      "title": "Test × Of × Tests",
+      "aired": "2011-10-09"
+    },
+    {
+      "ep": 3,
+      "type": "manga_canon",
+      "title": "Rivals × For × Survival",
+      "aired": "2011-10-16"
+    },
+    {
+      "ep": 4,
+      "type": "manga_canon",
+      "title": "Hope × And × Ambition",
+      "aired": "2011-10-23"
+    },
+    {
+      "ep": 5,
+      "type": "manga_canon",
+      "title": "Hisoka × Is So × Sneaky",
+      "aired": "2011-10-30"
+    },
+    {
+      "ep": 6,
+      "type": "manga_canon",
+      "title": "An × Unexpected × Task",
+      "aired": "2011-11-06"
+    },
+    {
+      "ep": 7,
+      "type": "manga_canon",
+      "title": "Showdown × On The × Airship",
+      "aired": "2011-11-13"
+    },
+    {
+      "ep": 8,
+      "type": "manga_canon",
+      "title": "Decision × By × Majority?",
+      "aired": "2011-11-20"
+    },
+    {
+      "ep": 9,
+      "type": "manga_canon",
+      "title": "Beware × Of × Prisoners",
+      "aired": "2011-11-27"
+    },
+    {
+      "ep": 10,
+      "type": "manga_canon",
+      "title": "Trick × To The × Trick",
+      "aired": "2011-12-04"
+    },
+    {
+      "ep": 11,
+      "type": "manga_canon",
+      "title": "Trouble × With The × Gamble",
+      "aired": "2011-12-11"
+    },
+    {
+      "ep": 12,
+      "type": "mixed_canon_filler",
+      "title": "Last × Test Of × Resolve!",
+      "aired": "2011-12-18"
+    },
+    {
+      "ep": 13,
+      "type": "filler",
+      "title": "Letter × From × Gon",
+      "aired": "2011-12-25"
+    },
+    {
+      "ep": 14,
+      "type": "manga_canon",
+      "title": "Hit × The × Target",
+      "aired": "2012-01-08"
+    },
+    {
+      "ep": 15,
+      "type": "manga_canon",
+      "title": "Explosion × Of × Deception",
+      "aired": "2012-01-15"
+    },
+    {
+      "ep": 16,
+      "type": "manga_canon",
+      "title": "Defeat × And × Disgrace",
+      "aired": "2012-01-22"
+    },
+    {
+      "ep": 17,
+      "type": "manga_canon",
+      "title": "Trap × In The × Hole",
+      "aired": "2012-01-29"
+    },
+    {
+      "ep": 18,
+      "type": "manga_canon",
+      "title": "Big × Time × Interview",
+      "aired": "2012-02-05"
+    },
+    {
+      "ep": 19,
+      "type": "manga_canon",
+      "title": "Can't Win × And × Can't Lose",
+      "aired": "2012-02-12"
+    },
+    {
+      "ep": 20,
+      "type": "manga_canon",
+      "title": "Baffling × Turn Of × Events",
+      "aired": "2012-02-19"
+    },
+    {
+      "ep": 21,
+      "type": "manga_canon",
+      "title": "Some × Brother × Trouble",
+      "aired": "2012-03-04"
+    },
+    {
+      "ep": 22,
+      "type": "manga_canon",
+      "title": "A × Dangerous × Watchdog",
+      "aired": "2012-03-11"
+    },
+    {
+      "ep": 23,
+      "type": "manga_canon",
+      "title": "The × Guard's × Duty",
+      "aired": "2012-03-18"
+    },
+    {
+      "ep": 24,
+      "type": "manga_canon",
+      "title": "The × Zoldyck × Family",
+      "aired": "2012-03-25"
+    },
+    {
+      "ep": 25,
+      "type": "manga_canon",
+      "title": "Can't See × If × You're Blind",
+      "aired": "2012-04-01"
+    },
+    {
+      "ep": 26,
+      "type": "filler",
+      "title": "Then × And × After",
+      "aired": "2012-04-08"
+    },
+    {
+      "ep": 27,
+      "type": "manga_canon",
+      "title": "Arrival × At × The Arena",
+      "aired": "2012-04-15"
+    },
+    {
+      "ep": 28,
+      "type": "manga_canon",
+      "title": "Nen × And × Nen",
+      "aired": "2012-04-22"
+    },
+    {
+      "ep": 29,
+      "type": "manga_canon",
+      "title": "Awakening × And × Potential",
+      "aired": "2012-04-29"
+    },
+    {
+      "ep": 30,
+      "type": "manga_canon",
+      "title": "Fierce × And × Ferocious",
+      "aired": "2012-05-06"
+    },
+    {
+      "ep": 31,
+      "type": "manga_canon",
+      "title": "Destiny × And × Tenacity",
+      "aired": "2012-05-13"
+    },
+    {
+      "ep": 32,
+      "type": "manga_canon",
+      "title": "A × Surprising × Win",
+      "aired": "2012-05-20"
+    },
+    {
+      "ep": 33,
+      "type": "manga_canon",
+      "title": "An × Empty × Threat",
+      "aired": "2012-05-27"
+    },
+    {
+      "ep": 34,
+      "type": "manga_canon",
+      "title": "Power × To × Avenge",
+      "aired": "2012-06-03"
+    },
+    {
+      "ep": 35,
+      "type": "manga_canon",
+      "title": "The × True × Pass",
+      "aired": "2012-06-17"
+    },
+    {
+      "ep": 36,
+      "type": "manga_canon",
+      "title": "A Big Debt × And × A Small Kick",
+      "aired": "2012-06-24"
+    },
+    {
+      "ep": 37,
+      "type": "manga_canon",
+      "title": "Ging × And × Gon",
+      "aired": "2012-07-01"
+    },
+    {
+      "ep": 38,
+      "type": "manga_canon",
+      "title": "Reply × From × Dad",
+      "aired": "2012-07-08"
+    },
+    {
+      "ep": 39,
+      "type": "manga_canon",
+      "title": "Wish × And × Promise",
+      "aired": "2012-07-15"
+    },
+    {
+      "ep": 40,
+      "type": "manga_canon",
+      "title": "Nen × Users × Unite?",
+      "aired": "2012-07-22"
+    },
+    {
+      "ep": 41,
+      "type": "manga_canon",
+      "title": "Gathering × Of × Heroes",
+      "aired": "2012-07-29"
+    },
+    {
+      "ep": 42,
+      "type": "manga_canon",
+      "title": "Defend × And × Attack",
+      "aired": "2012-08-05"
+    },
+    {
+      "ep": 43,
+      "type": "manga_canon",
+      "title": "A × Shocking × Tragedy",
+      "aired": "2012-08-12"
+    },
+    {
+      "ep": 44,
+      "type": "manga_canon",
+      "title": "Buildup × To A × Fierce Battle",
+      "aired": "2012-08-19"
+    },
+    {
+      "ep": 45,
+      "type": "manga_canon",
+      "title": "Restraint × And × Vow",
+      "aired": "2012-09-02"
+    },
+    {
+      "ep": 46,
+      "type": "manga_canon",
+      "title": "Chasing × And × Waiting",
+      "aired": "2012-09-09"
+    },
+    {
+      "ep": 47,
+      "type": "manga_canon",
+      "title": "Condition × And × Condition",
+      "aired": "2012-09-16"
+    },
+    {
+      "ep": 48,
+      "type": "manga_canon",
+      "title": "Very × Sharp × Eye",
+      "aired": "2012-09-23"
+    },
+    {
+      "ep": 49,
+      "type": "manga_canon",
+      "title": "Pursuit × And × Analysis",
+      "aired": "2012-09-30"
+    },
+    {
+      "ep": 50,
+      "type": "manga_canon",
+      "title": "Ally × And × Sword",
+      "aired": "2012-10-07"
+    },
+    {
+      "ep": 51,
+      "type": "manga_canon",
+      "title": "A × Brutal × Battlefield",
+      "aired": "2012-10-14"
+    },
+    {
+      "ep": 52,
+      "type": "manga_canon",
+      "title": "Assault × And × Impact",
+      "aired": "2012-10-21"
+    },
+    {
+      "ep": 53,
+      "type": "manga_canon",
+      "title": "Fake × And × Psyche",
+      "aired": "2012-10-28"
+    },
+    {
+      "ep": 54,
+      "type": "manga_canon",
+      "title": "Fortunes × Aren't × Right?",
+      "aired": "2012-11-04"
+    },
+    {
+      "ep": 55,
+      "type": "manga_canon",
+      "title": "Allies × And × Lies",
+      "aired": "2012-11-11"
+    },
+    {
+      "ep": 56,
+      "type": "manga_canon",
+      "title": "Beloved × And × Beleaguered",
+      "aired": "2012-11-18"
+    },
+    {
+      "ep": 57,
+      "type": "manga_canon",
+      "title": "Initiative × And × Law",
+      "aired": "2012-12-02"
+    },
+    {
+      "ep": 58,
+      "type": "manga_canon",
+      "title": "Signal × To × Retreat",
+      "aired": "2012-12-09"
+    },
+    {
+      "ep": 59,
+      "type": "manga_canon",
+      "title": "Bid × And × Haste",
+      "aired": "2012-12-16"
+    },
+    {
+      "ep": 60,
+      "type": "manga_canon",
+      "title": "End × And × Beginning",
+      "aired": "2012-12-23"
+    },
+    {
+      "ep": 61,
+      "type": "manga_canon",
+      "title": "Invitation × And × Friend",
+      "aired": "2013-01-06"
+    },
+    {
+      "ep": 62,
+      "type": "manga_canon",
+      "title": "Reality? × And × Raw",
+      "aired": "2013-01-13"
+    },
+    {
+      "ep": 63,
+      "type": "manga_canon",
+      "title": "A × Hard × Master?",
+      "aired": "2013-01-20"
+    },
+    {
+      "ep": 64,
+      "type": "manga_canon",
+      "title": "Strengthen × And × Threaten",
+      "aired": "2013-01-27"
+    },
+    {
+      "ep": 65,
+      "type": "manga_canon",
+      "title": "Evil Fist × And × Rock-Paper-Scissors",
+      "aired": "2013-02-03"
+    },
+    {
+      "ep": 66,
+      "type": "manga_canon",
+      "title": "Strategy × And × Scheme",
+      "aired": "2013-02-10"
+    },
+    {
+      "ep": 67,
+      "type": "manga_canon",
+      "title": "15 × 15",
+      "aired": "2013-02-17"
+    },
+    {
+      "ep": 68,
+      "type": "manga_canon",
+      "title": "Pirates × And × Guesses",
+      "aired": "2013-02-24"
+    },
+    {
+      "ep": 69,
+      "type": "manga_canon",
+      "title": "A × Heated × Showdown",
+      "aired": "2013-03-03"
+    },
+    {
+      "ep": 70,
+      "type": "manga_canon",
+      "title": "Guts × And × Courage",
+      "aired": "2013-03-10"
+    },
+    {
+      "ep": 71,
+      "type": "manga_canon",
+      "title": "Bargain × And × Deal",
+      "aired": "2013-03-17"
+    },
+    {
+      "ep": 72,
+      "type": "manga_canon",
+      "title": "Chase × And × Chance",
+      "aired": "2013-03-24"
+    },
+    {
+      "ep": 73,
+      "type": "manga_canon",
+      "title": "Insanity × And × Sanity",
+      "aired": "2013-03-31"
+    },
+    {
+      "ep": 74,
+      "type": "manga_canon",
+      "title": "Victor × And × Loser",
+      "aired": "2013-04-07"
+    },
+    {
+      "ep": 75,
+      "type": "manga_canon",
+      "title": "Ging's Friends × And × True Friends",
+      "aired": "2013-04-14"
+    },
+    {
+      "ep": 76,
+      "type": "manga_canon",
+      "title": "Reunion × And × Understanding",
+      "aired": "2013-04-21"
+    },
+    {
+      "ep": 77,
+      "type": "manga_canon",
+      "title": "Unease × And × Sighting",
+      "aired": "2013-04-28"
+    },
+    {
+      "ep": 78,
+      "type": "manga_canon",
+      "title": "Very × Rapid × Reproduction",
+      "aired": "2013-05-05"
+    },
+    {
+      "ep": 79,
+      "type": "manga_canon",
+      "title": "No × Good × NGL",
+      "aired": "2013-05-12"
+    },
+    {
+      "ep": 80,
+      "type": "manga_canon",
+      "title": "Evil × And × Terrible",
+      "aired": "2013-05-19"
+    },
+    {
+      "ep": 81,
+      "type": "manga_canon",
+      "title": "The × Fight × Begins",
+      "aired": "2013-05-26"
+    },
+    {
+      "ep": 82,
+      "type": "manga_canon",
+      "title": "Kite × And × Slots",
+      "aired": "2013-06-02"
+    },
+    {
+      "ep": 83,
+      "type": "manga_canon",
+      "title": "Inspiration × To × Evolve",
+      "aired": "2013-06-09"
+    },
+    {
+      "ep": 84,
+      "type": "manga_canon",
+      "title": "A × Fated × Awakening",
+      "aired": "2013-06-16"
+    },
+    {
+      "ep": 85,
+      "type": "manga_canon",
+      "title": "Light × And × Shadow",
+      "aired": "2013-06-23"
+    },
+    {
+      "ep": 86,
+      "type": "manga_canon",
+      "title": "Promise × And × Reunion",
+      "aired": "2013-06-30"
+    },
+    {
+      "ep": 87,
+      "type": "manga_canon",
+      "title": "Duel × And × Escape",
+      "aired": "2013-07-07"
+    },
+    {
+      "ep": 88,
+      "type": "manga_canon",
+      "title": "Rock-Paper-Scissors × And × Weakness",
+      "aired": "2013-07-14"
+    },
+    {
+      "ep": 89,
+      "type": "manga_canon",
+      "title": "Compassion × And × Strength",
+      "aired": "2013-07-21"
+    },
+    {
+      "ep": 90,
+      "type": "manga_canon",
+      "title": "Slow × And × Cursed",
+      "aired": "2013-07-28"
+    },
+    {
+      "ep": 91,
+      "type": "manga_canon",
+      "title": "The Strong × And × The Weak",
+      "aired": "2013-08-04"
+    },
+    {
+      "ep": 92,
+      "type": "manga_canon",
+      "title": "One Wish × And × Two Promises",
+      "aired": "2013-08-11"
+    },
+    {
+      "ep": 93,
+      "type": "manga_canon",
+      "title": "Date × With × Palm",
+      "aired": "2013-08-18"
+    },
+    {
+      "ep": 94,
+      "type": "manga_canon",
+      "title": "Friend × And × Journey",
+      "aired": "2013-09-01"
+    },
+    {
+      "ep": 95,
+      "type": "manga_canon",
+      "title": "Grudge × And × Dread",
+      "aired": "2013-09-08"
+    },
+    {
+      "ep": 96,
+      "type": "manga_canon",
+      "title": "A × Lawless × Home",
+      "aired": "2013-09-15"
+    },
+    {
+      "ep": 97,
+      "type": "manga_canon",
+      "title": "Carnage × And × Devastation",
+      "aired": "2013-09-22"
+    },
+    {
+      "ep": 98,
+      "type": "manga_canon",
+      "title": "Infiltration × And × Selection",
+      "aired": "2013-09-29"
+    },
+    {
+      "ep": 99,
+      "type": "manga_canon",
+      "title": "Combination × And × Evolution",
+      "aired": "2013-10-09"
+    },
+    {
+      "ep": 100,
+      "type": "manga_canon",
+      "title": "Tracking × And × Pursuit",
+      "aired": "2013-10-16"
+    },
+    {
+      "ep": 101,
+      "type": "manga_canon",
+      "title": "Ikalgo × And × Lightning",
+      "aired": "2013-10-23"
+    },
+    {
+      "ep": 102,
+      "type": "manga_canon",
+      "title": "Power × And × Games",
+      "aired": "2013-10-30"
+    },
+    {
+      "ep": 103,
+      "type": "manga_canon",
+      "title": "Check × And × Mate",
+      "aired": "2013-11-06"
+    },
+    {
+      "ep": 104,
+      "type": "manga_canon",
+      "title": "Doubt × And × Hesitation",
+      "aired": "2013-11-13"
+    },
+    {
+      "ep": 105,
+      "type": "manga_canon",
+      "title": "Resolve × And × Awakening",
+      "aired": "2013-11-20"
+    },
+    {
+      "ep": 106,
+      "type": "manga_canon",
+      "title": "Knov × And × Morel",
+      "aired": "2013-11-27"
+    },
+    {
+      "ep": 107,
+      "type": "manga_canon",
+      "title": "Return × And × Retire",
+      "aired": "2013-12-04"
+    },
+    {
+      "ep": 108,
+      "type": "manga_canon",
+      "title": "Gungi × Of × Komugi",
+      "aired": "2013-12-11"
+    },
+    {
+      "ep": 109,
+      "type": "manga_canon",
+      "title": "Taking Stock × And × Taking Action",
+      "aired": "2013-12-18"
+    },
+    {
+      "ep": 110,
+      "type": "manga_canon",
+      "title": "Confusion × And × Expectation",
+      "aired": "2013-12-25"
+    },
+    {
+      "ep": 111,
+      "type": "manga_canon",
+      "title": "Charge × And × Invade",
+      "aired": "2014-01-08"
+    },
+    {
+      "ep": 112,
+      "type": "manga_canon",
+      "title": "Monster × And × Monster",
+      "aired": "2014-01-15"
+    },
+    {
+      "ep": 113,
+      "type": "manga_canon",
+      "title": "An × Indebted × Insect",
+      "aired": "2014-01-22"
+    },
+    {
+      "ep": 114,
+      "type": "manga_canon",
+      "title": "Divide × And × Conquer",
+      "aired": "2014-01-29"
+    },
+    {
+      "ep": 115,
+      "type": "manga_canon",
+      "title": "Duty × And × Question",
+      "aired": "2014-02-05"
+    },
+    {
+      "ep": 116,
+      "type": "manga_canon",
+      "title": "Revenge × And × Recovery",
+      "aired": "2014-02-12"
+    },
+    {
+      "ep": 117,
+      "type": "manga_canon",
+      "title": "Insult × And × Payback",
+      "aired": "2014-02-19"
+    },
+    {
+      "ep": 118,
+      "type": "manga_canon",
+      "title": "A × False × Rage",
+      "aired": "2014-02-26"
+    },
+    {
+      "ep": 119,
+      "type": "manga_canon",
+      "title": "Strong × Or × Weak",
+      "aired": "2014-03-05"
+    },
+    {
+      "ep": 120,
+      "type": "manga_canon",
+      "title": "Fake × And × Real",
+      "aired": "2014-03-12"
+    },
+    {
+      "ep": 121,
+      "type": "manga_canon",
+      "title": "Defeat × And × Dignity",
+      "aired": "2014-03-19"
+    },
+    {
+      "ep": 122,
+      "type": "manga_canon",
+      "title": "Pose × And × Name",
+      "aired": "2014-03-26"
+    },
+    {
+      "ep": 123,
+      "type": "manga_canon",
+      "title": "Centipede × And × Memory",
+      "aired": "2014-04-02"
+    },
+    {
+      "ep": 124,
+      "type": "manga_canon",
+      "title": "Breakdown × And × Awakening",
+      "aired": "2014-04-09"
+    },
+    {
+      "ep": 125,
+      "type": "manga_canon",
+      "title": "Great Power × And × Ultimate Power",
+      "aired": "2014-04-16"
+    },
+    {
+      "ep": 126,
+      "type": "manga_canon",
+      "title": "Zero × And × Rose",
+      "aired": "2014-04-23"
+    },
+    {
+      "ep": 127,
+      "type": "manga_canon",
+      "title": "Hostility × And × Determination",
+      "aired": "2014-04-30"
+    },
+    {
+      "ep": 128,
+      "type": "manga_canon",
+      "title": "Unparalleled Joy × And × Unconditional Love",
+      "aired": "2014-05-07"
+    },
+    {
+      "ep": 129,
+      "type": "manga_canon",
+      "title": "Formidable Enemy × And × Clear Objective",
+      "aired": "2014-05-14"
+    },
+    {
+      "ep": 130,
+      "type": "manga_canon",
+      "title": "Magic × To × Destroy",
+      "aired": "2014-05-21"
+    },
+    {
+      "ep": 131,
+      "type": "manga_canon",
+      "title": "Anger × And × Light",
+      "aired": "2014-05-28"
+    },
+    {
+      "ep": 132,
+      "type": "manga_canon",
+      "title": "Flash × And × Start",
+      "aired": "2014-06-04"
+    },
+    {
+      "ep": 133,
+      "type": "manga_canon",
+      "title": "Deadline × To × Live",
+      "aired": "2014-06-11"
+    },
+    {
+      "ep": 134,
+      "type": "manga_canon",
+      "title": "The Word × Is × You",
+      "aired": "2014-06-18"
+    },
+    {
+      "ep": 135,
+      "type": "manga_canon",
+      "title": "This Day × And × This Moment",
+      "aired": "2014-06-25"
+    },
+    {
+      "ep": 136,
+      "type": "manga_canon",
+      "title": "Homecoming × And × Real Name",
+      "aired": "2014-07-02"
+    },
+    {
+      "ep": 137,
+      "type": "manga_canon",
+      "title": "Debate × Among × Zodiacs",
+      "aired": "2014-07-09"
+    },
+    {
+      "ep": 138,
+      "type": "manga_canon",
+      "title": "Request × And × Wish",
+      "aired": "2014-07-16"
+    },
+    {
+      "ep": 139,
+      "type": "manga_canon",
+      "title": "Alluka × And × Something",
+      "aired": "2014-07-23"
+    },
+    {
+      "ep": 140,
+      "type": "manga_canon",
+      "title": "Join Battle × And × Open Battle",
+      "aired": "2014-07-30"
+    },
+    {
+      "ep": 141,
+      "type": "manga_canon",
+      "title": "Magician × And × Butler",
+      "aired": "2014-08-06"
+    },
+    {
+      "ep": 142,
+      "type": "manga_canon",
+      "title": "Needle × And × Debt",
+      "aired": "2014-08-13"
+    },
+    {
+      "ep": 143,
+      "type": "manga_canon",
+      "title": "Sin × And × Claw",
+      "aired": "2014-08-20"
+    },
+    {
+      "ep": 144,
+      "type": "manga_canon",
+      "title": "Approval × And × Coalition",
+      "aired": "2014-08-27"
+    },
+    {
+      "ep": 145,
+      "type": "manga_canon",
+      "title": "Defeat × And × Reunion",
+      "aired": "2014-09-03"
+    },
+    {
+      "ep": 146,
+      "type": "manga_canon",
+      "title": "Chairman × And × Release",
+      "aired": "2014-09-10"
+    },
+    {
+      "ep": 147,
+      "type": "manga_canon",
+      "title": "Salvation × And × Future",
+      "aired": "2014-09-17"
+    },
+    {
+      "ep": 148,
+      "type": "manga_canon",
+      "title": "Past × And × Future",
+      "aired": "2014-09-24"
+    }
+  ]
+}

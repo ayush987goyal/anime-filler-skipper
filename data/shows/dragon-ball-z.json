@@ -1,0 +1,1811 @@
+{
+  "slug": "dragon-ball-z",
+  "title": "Dragon Ball Z",
+  "sourceUrl": "https://www.animefillerlist.com/shows/dragon-ball-z",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 291,
+  "fillerCount": 38,
+  "fillerRanges": [
+    [
+      9,
+      10
+    ],
+    [
+      12,
+      16
+    ],
+    [
+      39,
+      43
+    ],
+    [
+      100,
+      100
+    ],
+    [
+      102,
+      102
+    ],
+    [
+      108,
+      117
+    ],
+    [
+      124,
+      125
+    ],
+    [
+      170,
+      171
+    ],
+    [
+      174,
+      174
+    ],
+    [
+      195,
+      199
+    ],
+    [
+      202,
+      203
+    ],
+    [
+      274,
+      274
+    ],
+    [
+      288,
+      288
+    ]
+  ],
+  "animeCanonRanges": [],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "manga_canon",
+      "title": "The New Threat",
+      "aired": "1989-04-26"
+    },
+    {
+      "ep": 2,
+      "type": "manga_canon",
+      "title": "Reunions",
+      "aired": "1989-05-09"
+    },
+    {
+      "ep": 3,
+      "type": "manga_canon",
+      "title": "Unlikely Alliance",
+      "aired": "1989-05-10"
+    },
+    {
+      "ep": 4,
+      "type": "manga_canon",
+      "title": "Piccolo’s Plan",
+      "aired": "1989-05-17"
+    },
+    {
+      "ep": 5,
+      "type": "manga_canon",
+      "title": "Gohan's Rage",
+      "aired": "1989-05-24"
+    },
+    {
+      "ep": 6,
+      "type": "manga_canon",
+      "title": "No Time Like the Present",
+      "aired": "1989-06-07"
+    },
+    {
+      "ep": 7,
+      "type": "manga_canon",
+      "title": "Day 1",
+      "aired": "1989-06-14"
+    },
+    {
+      "ep": 8,
+      "type": "manga_canon",
+      "title": "Gohan Goes Bananas!",
+      "aired": "1989-06-21"
+    },
+    {
+      "ep": 9,
+      "type": "filler",
+      "title": "The Strangest Robot",
+      "aired": "1989-06-28"
+    },
+    {
+      "ep": 10,
+      "type": "filler",
+      "title": "A New Friend",
+      "aired": "1989-07-05"
+    },
+    {
+      "ep": 11,
+      "type": "mixed_canon_filler",
+      "title": "Terror on Arlia",
+      "aired": "1989-07-12"
+    },
+    {
+      "ep": 12,
+      "type": "filler",
+      "title": "Global Training",
+      "aired": "1989-07-19"
+    },
+    {
+      "ep": 13,
+      "type": "filler",
+      "title": "Goz and Mez",
+      "aired": "1989-07-26"
+    },
+    {
+      "ep": 14,
+      "type": "filler",
+      "title": "Princess Snake",
+      "aired": "1989-08-02"
+    },
+    {
+      "ep": 15,
+      "type": "filler",
+      "title": "Dueling Piccolos",
+      "aired": "1989-08-09"
+    },
+    {
+      "ep": 16,
+      "type": "filler",
+      "title": "Plight of the Children",
+      "aired": "1989-08-16"
+    },
+    {
+      "ep": 17,
+      "type": "mixed_canon_filler",
+      "title": "Pendulum Room Peril",
+      "aired": "1989-08-30"
+    },
+    {
+      "ep": 18,
+      "type": "mixed_canon_filler",
+      "title": "The End of Snake Way",
+      "aired": "1989-09-06"
+    },
+    {
+      "ep": 19,
+      "type": "manga_canon",
+      "title": "Defying Gravity",
+      "aired": "1989-09-13"
+    },
+    {
+      "ep": 20,
+      "type": "mixed_canon_filler",
+      "title": "Goku’s Ancestors",
+      "aired": "1989-09-20"
+    },
+    {
+      "ep": 21,
+      "type": "manga_canon",
+      "title": "Counting Down",
+      "aired": "1989-09-27"
+    },
+    {
+      "ep": 22,
+      "type": "manga_canon",
+      "title": "The Darkest Day",
+      "aired": "1989-10-11"
+    },
+    {
+      "ep": 23,
+      "type": "manga_canon",
+      "title": "Saibamen Attack!",
+      "aired": "1989-10-18"
+    },
+    {
+      "ep": 24,
+      "type": "manga_canon",
+      "title": "The Power of Nappa",
+      "aired": "1989-10-25"
+    },
+    {
+      "ep": 25,
+      "type": "manga_canon",
+      "title": "Sacrifice",
+      "aired": "1989-10-31"
+    },
+    {
+      "ep": 26,
+      "type": "manga_canon",
+      "title": "Nappa's Rampage",
+      "aired": "1989-11-08"
+    },
+    {
+      "ep": 27,
+      "type": "manga_canon",
+      "title": "Nimbus Speed",
+      "aired": "1989-11-22"
+    },
+    {
+      "ep": 28,
+      "type": "manga_canon",
+      "title": "Goku's Arrival",
+      "aired": "1989-11-29"
+    },
+    {
+      "ep": 29,
+      "type": "manga_canon",
+      "title": "Lesson Number One",
+      "aired": "1989-12-06"
+    },
+    {
+      "ep": 30,
+      "type": "manga_canon",
+      "title": "Goku vs. Vegeta",
+      "aired": "1989-12-13"
+    },
+    {
+      "ep": 31,
+      "type": "manga_canon",
+      "title": "Saiyan Sized Secret",
+      "aired": "1989-12-20"
+    },
+    {
+      "ep": 32,
+      "type": "manga_canon",
+      "title": "Spirit Bomb Away!",
+      "aired": "1990-01-17"
+    },
+    {
+      "ep": 33,
+      "type": "manga_canon",
+      "title": "Hero in the Shadows",
+      "aired": "1990-01-24"
+    },
+    {
+      "ep": 34,
+      "type": "manga_canon",
+      "title": "Krillin's Offensive",
+      "aired": "1990-01-31"
+    },
+    {
+      "ep": 35,
+      "type": "manga_canon",
+      "title": "Mercy",
+      "aired": "1990-02-07"
+    },
+    {
+      "ep": 36,
+      "type": "manga_canon",
+      "title": "Picking Up the Pieces",
+      "aired": "1990-02-14"
+    },
+    {
+      "ep": 37,
+      "type": "manga_canon",
+      "title": "Plans for Departure",
+      "aired": "1990-02-21"
+    },
+    {
+      "ep": 38,
+      "type": "manga_canon",
+      "title": "Nursing Wounds",
+      "aired": "1990-02-28"
+    },
+    {
+      "ep": 39,
+      "type": "filler",
+      "title": "Friends or Foes?",
+      "aired": "1990-03-07"
+    },
+    {
+      "ep": 40,
+      "type": "filler",
+      "title": "Held Captive",
+      "aired": "1990-03-14"
+    },
+    {
+      "ep": 41,
+      "type": "filler",
+      "title": "Friends or Foes?",
+      "aired": "1990-03-21"
+    },
+    {
+      "ep": 42,
+      "type": "filler",
+      "title": "The Search Continues",
+      "aired": "1990-04-04"
+    },
+    {
+      "ep": 43,
+      "type": "filler",
+      "title": "A Friendly Surprise",
+      "aired": "1990-04-11"
+    },
+    {
+      "ep": 44,
+      "type": "mixed_canon_filler",
+      "title": "Brood of Evil",
+      "aired": "1990-04-18"
+    },
+    {
+      "ep": 45,
+      "type": "manga_canon",
+      "title": "Frieza Strikes!",
+      "aired": "1990-04-25"
+    },
+    {
+      "ep": 46,
+      "type": "manga_canon",
+      "title": "Defying Orders",
+      "aired": "1990-05-02"
+    },
+    {
+      "ep": 47,
+      "type": "manga_canon",
+      "title": "Namek's Defense",
+      "aired": "1990-05-09"
+    },
+    {
+      "ep": 48,
+      "type": "manga_canon",
+      "title": "The Hunted",
+      "aired": "1990-05-16"
+    },
+    {
+      "ep": 49,
+      "type": "manga_canon",
+      "title": "The Prince Fights Back",
+      "aired": "1990-05-23"
+    },
+    {
+      "ep": 50,
+      "type": "manga_canon",
+      "title": "Unexpected Problem",
+      "aired": "1990-05-30"
+    },
+    {
+      "ep": 51,
+      "type": "manga_canon",
+      "title": "Vegeta has a Ball",
+      "aired": "1990-06-06"
+    },
+    {
+      "ep": 52,
+      "type": "manga_canon",
+      "title": "The Past and Future",
+      "aired": "1990-06-20"
+    },
+    {
+      "ep": 53,
+      "type": "manga_canon",
+      "title": "Zarbon's Surprise",
+      "aired": "1990-06-27"
+    },
+    {
+      "ep": 54,
+      "type": "manga_canon",
+      "title": "Guru's Gift",
+      "aired": "1990-07-04"
+    },
+    {
+      "ep": 55,
+      "type": "manga_canon",
+      "title": "Piccolo vs. Everyone",
+      "aired": "1990-07-18"
+    },
+    {
+      "ep": 56,
+      "type": "manga_canon",
+      "title": "Zarbon's Mission",
+      "aired": "1990-08-01"
+    },
+    {
+      "ep": 57,
+      "type": "manga_canon",
+      "title": "Gohan, the Hunted",
+      "aired": "1990-08-08"
+    },
+    {
+      "ep": 58,
+      "type": "manga_canon",
+      "title": "Unknown Enemies",
+      "aired": "1990-08-22"
+    },
+    {
+      "ep": 59,
+      "type": "manga_canon",
+      "title": "Destination: Guru",
+      "aired": "1990-08-29"
+    },
+    {
+      "ep": 60,
+      "type": "manga_canon",
+      "title": "Bulma's Big Day",
+      "aired": "1990-09-05"
+    },
+    {
+      "ep": 61,
+      "type": "manga_canon",
+      "title": "Hidden Power",
+      "aired": "1990-09-12"
+    },
+    {
+      "ep": 62,
+      "type": "manga_canon",
+      "title": "New Ally, New Problem",
+      "aired": "1990-09-19"
+    },
+    {
+      "ep": 63,
+      "type": "manga_canon",
+      "title": "Guldo's Mind Binds",
+      "aired": "1990-09-26"
+    },
+    {
+      "ep": 64,
+      "type": "manga_canon",
+      "title": "Recoome Unleashed",
+      "aired": "1990-10-24"
+    },
+    {
+      "ep": 65,
+      "type": "manga_canon",
+      "title": "Let the Battle Begin",
+      "aired": "1990-10-31"
+    },
+    {
+      "ep": 66,
+      "type": "manga_canon",
+      "title": "Goku's New Power",
+      "aired": "1990-11-07"
+    },
+    {
+      "ep": 67,
+      "type": "manga_canon",
+      "title": "A Legend Revealed",
+      "aired": "1990-11-14"
+    },
+    {
+      "ep": 68,
+      "type": "manga_canon",
+      "title": "Ginyu Assault",
+      "aired": "1990-11-21"
+    },
+    {
+      "ep": 69,
+      "type": "manga_canon",
+      "title": "Incredible Force!",
+      "aired": "1990-11-28"
+    },
+    {
+      "ep": 70,
+      "type": "manga_canon",
+      "title": "Frieza Approaches",
+      "aired": "1990-12-05"
+    },
+    {
+      "ep": 71,
+      "type": "manga_canon",
+      "title": "Goku is Ginyu and Ginyu is Goku",
+      "aired": "1990-12-12"
+    },
+    {
+      "ep": 72,
+      "type": "manga_canon",
+      "title": "Calling the Eternal Dragon",
+      "aired": "1990-12-19"
+    },
+    {
+      "ep": 73,
+      "type": "manga_canon",
+      "title": "Gohan-Defeat Your Dad!",
+      "aired": "1991-01-16"
+    },
+    {
+      "ep": 74,
+      "type": "manga_canon",
+      "title": "Captain Ginyu... The Frog",
+      "aired": "1991-01-23"
+    },
+    {
+      "ep": 75,
+      "type": "manga_canon",
+      "title": "Password is Porunga",
+      "aired": "1991-01-30"
+    },
+    {
+      "ep": 76,
+      "type": "manga_canon",
+      "title": "Piccolo's Return",
+      "aired": "1991-02-06"
+    },
+    {
+      "ep": 77,
+      "type": "manga_canon",
+      "title": "The Fusion",
+      "aired": "1991-02-13"
+    },
+    {
+      "ep": 78,
+      "type": "manga_canon",
+      "title": "Fighting Power: One Million??",
+      "aired": "1991-02-20"
+    },
+    {
+      "ep": 79,
+      "type": "manga_canon",
+      "title": "Gohan Attacks",
+      "aired": "1991-02-27"
+    },
+    {
+      "ep": 80,
+      "type": "manga_canon",
+      "title": "Piccolo the Super-Namek",
+      "aired": "1991-03-06"
+    },
+    {
+      "ep": 81,
+      "type": "manga_canon",
+      "title": "Deja vu",
+      "aired": "1991-03-13"
+    },
+    {
+      "ep": 82,
+      "type": "manga_canon",
+      "title": "Frieza's Second Transformation",
+      "aired": "1991-03-20"
+    },
+    {
+      "ep": 83,
+      "type": "manga_canon",
+      "title": "Another Transformation?",
+      "aired": "1991-03-27"
+    },
+    {
+      "ep": 84,
+      "type": "manga_canon",
+      "title": "Dende's Demise",
+      "aired": "1991-04-03"
+    },
+    {
+      "ep": 85,
+      "type": "manga_canon",
+      "title": "The Renewed Goku",
+      "aired": "1991-04-10"
+    },
+    {
+      "ep": 86,
+      "type": "manga_canon",
+      "title": "The End of Vegeta",
+      "aired": "1991-04-17"
+    },
+    {
+      "ep": 87,
+      "type": "manga_canon",
+      "title": "The Ultimate Battle",
+      "aired": "1991-04-24"
+    },
+    {
+      "ep": 88,
+      "type": "manga_canon",
+      "title": "Clash of the Super Powers",
+      "aired": "1991-05-01"
+    },
+    {
+      "ep": 89,
+      "type": "manga_canon",
+      "title": "Frieza's Boast",
+      "aired": "1991-05-08"
+    },
+    {
+      "ep": 90,
+      "type": "manga_canon",
+      "title": "Bold and Fearless",
+      "aired": "1991-05-15"
+    },
+    {
+      "ep": 91,
+      "type": "manga_canon",
+      "title": "Embodiment of Fire",
+      "aired": "1991-05-22"
+    },
+    {
+      "ep": 92,
+      "type": "manga_canon",
+      "title": "Trump Card",
+      "aired": "1991-05-29"
+    },
+    {
+      "ep": 93,
+      "type": "manga_canon",
+      "title": "Keep the Chance Alive",
+      "aired": "1991-06-05"
+    },
+    {
+      "ep": 94,
+      "type": "manga_canon",
+      "title": "Power of the Spirit",
+      "aired": "1991-06-12"
+    },
+    {
+      "ep": 95,
+      "type": "manga_canon",
+      "title": "Transformed at Last",
+      "aired": "1991-06-19"
+    },
+    {
+      "ep": 96,
+      "type": "manga_canon",
+      "title": "Explosion of Anger",
+      "aired": "1991-06-26"
+    },
+    {
+      "ep": 97,
+      "type": "manga_canon",
+      "title": "Namek's Destruction",
+      "aired": "1991-07-03"
+    },
+    {
+      "ep": 98,
+      "type": "manga_canon",
+      "title": "A Final Attack",
+      "aired": "1991-07-10"
+    },
+    {
+      "ep": 99,
+      "type": "manga_canon",
+      "title": "Approaching Destruction",
+      "aired": "1991-07-17"
+    },
+    {
+      "ep": 100,
+      "type": "filler",
+      "title": "Gohan Returns",
+      "aired": "1991-07-24"
+    },
+    {
+      "ep": 101,
+      "type": "manga_canon",
+      "title": "The Last Wish",
+      "aired": "1991-07-31"
+    },
+    {
+      "ep": 102,
+      "type": "filler",
+      "title": "Duel on a Vanishing Planet",
+      "aired": "1991-08-07"
+    },
+    {
+      "ep": 103,
+      "type": "manga_canon",
+      "title": "Pathos of Frieza",
+      "aired": "1991-08-14"
+    },
+    {
+      "ep": 104,
+      "type": "manga_canon",
+      "title": "Frieza Defeated!!",
+      "aired": "1991-08-21"
+    },
+    {
+      "ep": 105,
+      "type": "manga_canon",
+      "title": "Mighty Blast of Rage",
+      "aired": "1991-08-28"
+    },
+    {
+      "ep": 106,
+      "type": "manga_canon",
+      "title": "Namek's Explosion... Goku's End?",
+      "aired": "1991-09-04"
+    },
+    {
+      "ep": 107,
+      "type": "manga_canon",
+      "title": "Goku's Alive!!",
+      "aired": "1991-09-11"
+    },
+    {
+      "ep": 108,
+      "type": "filler",
+      "title": "The Heavens Tremble",
+      "aired": "1991-09-18"
+    },
+    {
+      "ep": 109,
+      "type": "filler",
+      "title": "Black Fog of Terror",
+      "aired": "1991-09-25"
+    },
+    {
+      "ep": 110,
+      "type": "filler",
+      "title": "Battle in Kami's Lookout",
+      "aired": "1991-10-02"
+    },
+    {
+      "ep": 111,
+      "type": "filler",
+      "title": "Fight With Piccolo",
+      "aired": "1991-10-09"
+    },
+    {
+      "ep": 112,
+      "type": "filler",
+      "title": "Call For Restoration",
+      "aired": "1991-10-16"
+    },
+    {
+      "ep": 113,
+      "type": "filler",
+      "title": "Suicidal Course",
+      "aired": "1991-10-23"
+    },
+    {
+      "ep": 114,
+      "type": "filler",
+      "title": "Extreme Measures",
+      "aired": "1991-10-30"
+    },
+    {
+      "ep": 115,
+      "type": "filler",
+      "title": "The World Awakens",
+      "aired": "1991-11-06"
+    },
+    {
+      "ep": 116,
+      "type": "filler",
+      "title": "Brief Chance for Victory",
+      "aired": "1991-11-13"
+    },
+    {
+      "ep": 117,
+      "type": "filler",
+      "title": "Krillin's Proposal",
+      "aired": "1991-11-20"
+    },
+    {
+      "ep": 118,
+      "type": "manga_canon",
+      "title": "Frieza's Counterattack",
+      "aired": "1991-11-27"
+    },
+    {
+      "ep": 119,
+      "type": "manga_canon",
+      "title": "The Mysterious Youth",
+      "aired": "1991-12-04"
+    },
+    {
+      "ep": 120,
+      "type": "manga_canon",
+      "title": "Another Super Saiyan?",
+      "aired": "1991-12-11"
+    },
+    {
+      "ep": 121,
+      "type": "manga_canon",
+      "title": "Welcome Back Goku",
+      "aired": "1991-12-18"
+    },
+    {
+      "ep": 122,
+      "type": "manga_canon",
+      "title": "Mystery Revealed",
+      "aired": "1992-01-15"
+    },
+    {
+      "ep": 123,
+      "type": "manga_canon",
+      "title": "Goku's Special Technique",
+      "aired": "1992-01-22"
+    },
+    {
+      "ep": 124,
+      "type": "filler",
+      "title": "Z Warriors Prepare",
+      "aired": "1992-01-29"
+    },
+    {
+      "ep": 125,
+      "type": "filler",
+      "title": "Goku's Ordeal",
+      "aired": "1992-02-05"
+    },
+    {
+      "ep": 126,
+      "type": "manga_canon",
+      "title": "The Androids Appear",
+      "aired": "1992-02-12"
+    },
+    {
+      "ep": 127,
+      "type": "manga_canon",
+      "title": "A Handy Trick",
+      "aired": "1992-02-19"
+    },
+    {
+      "ep": 128,
+      "type": "manga_canon",
+      "title": "Double Trouble for Goku",
+      "aired": "1992-02-26"
+    },
+    {
+      "ep": 129,
+      "type": "manga_canon",
+      "title": "Upgrade to Super Saiyan",
+      "aired": "1992-03-04"
+    },
+    {
+      "ep": 130,
+      "type": "manga_canon",
+      "title": "The Secret of Dr. Gero",
+      "aired": "1992-03-11"
+    },
+    {
+      "ep": 131,
+      "type": "manga_canon",
+      "title": "More Androids?!",
+      "aired": "1992-03-18"
+    },
+    {
+      "ep": 132,
+      "type": "manga_canon",
+      "title": "Follow Dr. Gero",
+      "aired": "1992-03-25"
+    },
+    {
+      "ep": 133,
+      "type": "manga_canon",
+      "title": "Nightmare Comes True",
+      "aired": "1992-04-01"
+    },
+    {
+      "ep": 134,
+      "type": "manga_canon",
+      "title": "Goku's Assassin",
+      "aired": "1992-04-08"
+    },
+    {
+      "ep": 135,
+      "type": "manga_canon",
+      "title": "Deadly Beauty",
+      "aired": "1992-04-15"
+    },
+    {
+      "ep": 136,
+      "type": "manga_canon",
+      "title": "No Match for the Androids",
+      "aired": "1992-04-22"
+    },
+    {
+      "ep": 137,
+      "type": "manga_canon",
+      "title": "Last Ditch Effort",
+      "aired": "1992-04-29"
+    },
+    {
+      "ep": 138,
+      "type": "manga_canon",
+      "title": "Closing In",
+      "aired": "1992-05-06"
+    },
+    {
+      "ep": 139,
+      "type": "manga_canon",
+      "title": "Unwelcome Discovery",
+      "aired": "1992-05-13"
+    },
+    {
+      "ep": 140,
+      "type": "manga_canon",
+      "title": "Seized with Fear",
+      "aired": "1992-05-20"
+    },
+    {
+      "ep": 141,
+      "type": "manga_canon",
+      "title": "The Reunion",
+      "aired": "1992-05-27"
+    },
+    {
+      "ep": 142,
+      "type": "manga_canon",
+      "title": "Borrowed Powers",
+      "aired": "1992-06-03"
+    },
+    {
+      "ep": 143,
+      "type": "manga_canon",
+      "title": "His Name is Cell",
+      "aired": "1992-06-10"
+    },
+    {
+      "ep": 144,
+      "type": "manga_canon",
+      "title": "Piccolo's Folly",
+      "aired": "1992-06-17"
+    },
+    {
+      "ep": 145,
+      "type": "manga_canon",
+      "title": "Laboratory Basement",
+      "aired": "1992-06-24"
+    },
+    {
+      "ep": 146,
+      "type": "manga_canon",
+      "title": "Our Hero Awakes",
+      "aired": "1992-07-01"
+    },
+    {
+      "ep": 147,
+      "type": "manga_canon",
+      "title": "Time Chamber",
+      "aired": "1992-07-08"
+    },
+    {
+      "ep": 148,
+      "type": "manga_canon",
+      "title": "The Monster Is Coming",
+      "aired": "1992-07-15"
+    },
+    {
+      "ep": 149,
+      "type": "manga_canon",
+      "title": "He's Here",
+      "aired": "1992-07-22"
+    },
+    {
+      "ep": 150,
+      "type": "manga_canon",
+      "title": "Up to Piccolo",
+      "aired": "1992-07-29"
+    },
+    {
+      "ep": 151,
+      "type": "manga_canon",
+      "title": "Silent Warrior",
+      "aired": "1992-08-05"
+    },
+    {
+      "ep": 152,
+      "type": "manga_canon",
+      "title": "Say Goodbye, 17",
+      "aired": "1992-08-12"
+    },
+    {
+      "ep": 153,
+      "type": "manga_canon",
+      "title": "Sacrifice",
+      "aired": "1992-08-19"
+    },
+    {
+      "ep": 154,
+      "type": "manga_canon",
+      "title": "Saiyans Emerge",
+      "aired": "1992-08-26"
+    },
+    {
+      "ep": 155,
+      "type": "manga_canon",
+      "title": "Super Vegeta",
+      "aired": "1992-09-02"
+    },
+    {
+      "ep": 156,
+      "type": "manga_canon",
+      "title": "Bow to the Prince",
+      "aired": "1992-09-09"
+    },
+    {
+      "ep": 157,
+      "type": "manga_canon",
+      "title": "Hour of Temptation",
+      "aired": "1992-09-16"
+    },
+    {
+      "ep": 158,
+      "type": "manga_canon",
+      "title": "Krillin's Decision.",
+      "aired": "1992-09-23"
+    },
+    {
+      "ep": 159,
+      "type": "manga_canon",
+      "title": "The Last Defense",
+      "aired": "1992-09-30"
+    },
+    {
+      "ep": 160,
+      "type": "manga_canon",
+      "title": "Cell is Complete",
+      "aired": "1992-10-14"
+    },
+    {
+      "ep": 161,
+      "type": "manga_canon",
+      "title": "Vegeta Must Pay",
+      "aired": "1992-10-21"
+    },
+    {
+      "ep": 162,
+      "type": "manga_canon",
+      "title": "Trunks Ascends",
+      "aired": "1992-10-28"
+    },
+    {
+      "ep": 163,
+      "type": "manga_canon",
+      "title": "Saving Throw",
+      "aired": "1992-11-04"
+    },
+    {
+      "ep": 164,
+      "type": "manga_canon",
+      "title": "Ghosts from Tomorrow",
+      "aired": "1992-11-11"
+    },
+    {
+      "ep": 165,
+      "type": "manga_canon",
+      "title": "The Cell Games",
+      "aired": "1992-11-18"
+    },
+    {
+      "ep": 166,
+      "type": "manga_canon",
+      "title": "What is the Tournament?",
+      "aired": "1992-11-25"
+    },
+    {
+      "ep": 167,
+      "type": "manga_canon",
+      "title": "The Doomsday Broadcast",
+      "aired": "1992-12-02"
+    },
+    {
+      "ep": 168,
+      "type": "manga_canon",
+      "title": "Meet Me in the Ring",
+      "aired": "1992-12-09"
+    },
+    {
+      "ep": 169,
+      "type": "manga_canon",
+      "title": "No Worries Here",
+      "aired": "1992-12-16"
+    },
+    {
+      "ep": 170,
+      "type": "filler",
+      "title": "A Girl Named Lime",
+      "aired": "1993-01-13"
+    },
+    {
+      "ep": 171,
+      "type": "filler",
+      "title": "Memories of Gohan",
+      "aired": "1993-01-20"
+    },
+    {
+      "ep": 172,
+      "type": "manga_canon",
+      "title": "A New Guardian",
+      "aired": "1993-01-27"
+    },
+    {
+      "ep": 173,
+      "type": "manga_canon",
+      "title": "Dende's Dragon",
+      "aired": "1993-02-03"
+    },
+    {
+      "ep": 174,
+      "type": "filler",
+      "title": "The Puzzle of General Tao",
+      "aired": "1993-02-10"
+    },
+    {
+      "ep": 175,
+      "type": "manga_canon",
+      "title": "The Games Begin",
+      "aired": "1993-02-17"
+    },
+    {
+      "ep": 176,
+      "type": "manga_canon",
+      "title": "Losers Fight First",
+      "aired": "1993-03-03"
+    },
+    {
+      "ep": 177,
+      "type": "manga_canon",
+      "title": "Goku vs. Cell",
+      "aired": "1993-03-10"
+    },
+    {
+      "ep": 178,
+      "type": "manga_canon",
+      "title": "Cell's Bag of Tricks",
+      "aired": "1993-03-17"
+    },
+    {
+      "ep": 179,
+      "type": "manga_canon",
+      "title": "No More Rules",
+      "aired": "1993-03-31"
+    },
+    {
+      "ep": 180,
+      "type": "manga_canon",
+      "title": "The Fight is Over",
+      "aired": "1993-04-07"
+    },
+    {
+      "ep": 181,
+      "type": "manga_canon",
+      "title": "Faith in a Boy",
+      "aired": "1993-04-14"
+    },
+    {
+      "ep": 182,
+      "type": "manga_canon",
+      "title": "Gohan's Plea",
+      "aired": "1993-04-21"
+    },
+    {
+      "ep": 183,
+      "type": "manga_canon",
+      "title": "Android Explosion",
+      "aired": "1993-04-28"
+    },
+    {
+      "ep": 184,
+      "type": "manga_canon",
+      "title": "Cell Juniors Attack!",
+      "aired": "1993-05-05"
+    },
+    {
+      "ep": 185,
+      "type": "manga_canon",
+      "title": "Awakening",
+      "aired": "1993-05-12"
+    },
+    {
+      "ep": 186,
+      "type": "manga_canon",
+      "title": "The Unstoppable Gohan",
+      "aired": "1993-05-19"
+    },
+    {
+      "ep": 187,
+      "type": "manga_canon",
+      "title": "Cell's Break Down",
+      "aired": "1993-05-26"
+    },
+    {
+      "ep": 188,
+      "type": "manga_canon",
+      "title": "A Hero's Farewell",
+      "aired": "1993-06-02"
+    },
+    {
+      "ep": 189,
+      "type": "manga_canon",
+      "title": "Cell Returns!",
+      "aired": "1993-06-16"
+    },
+    {
+      "ep": 190,
+      "type": "manga_canon",
+      "title": "The Horror Won't End",
+      "aired": "1993-06-23"
+    },
+    {
+      "ep": 191,
+      "type": "manga_canon",
+      "title": "Save the World",
+      "aired": "1993-06-30"
+    },
+    {
+      "ep": 192,
+      "type": "manga_canon",
+      "title": "Goku's Decision",
+      "aired": "1993-07-07"
+    },
+    {
+      "ep": 193,
+      "type": "manga_canon",
+      "title": "One More Wish",
+      "aired": "1993-07-14"
+    },
+    {
+      "ep": 194,
+      "type": "manga_canon",
+      "title": "Free the Future",
+      "aired": "1993-07-21"
+    },
+    {
+      "ep": 195,
+      "type": "filler",
+      "title": "Warriors of the Dead",
+      "aired": "1993-07-28"
+    },
+    {
+      "ep": 196,
+      "type": "filler",
+      "title": "Tournament Begins",
+      "aired": "1993-08-11"
+    },
+    {
+      "ep": 197,
+      "type": "filler",
+      "title": "Water Fight",
+      "aired": "1993-08-18"
+    },
+    {
+      "ep": 198,
+      "type": "filler",
+      "title": "Final Round",
+      "aired": "1993-08-25"
+    },
+    {
+      "ep": 199,
+      "type": "filler",
+      "title": "Goku vs. Pikkon",
+      "aired": "1993-09-01"
+    },
+    {
+      "ep": 200,
+      "type": "manga_canon",
+      "title": "Gohan Goes to High School",
+      "aired": "1993-09-08"
+    },
+    {
+      "ep": 201,
+      "type": "manga_canon",
+      "title": "I am Saiyaman!",
+      "aired": "1993-09-15"
+    },
+    {
+      "ep": 202,
+      "type": "filler",
+      "title": "Gohan's First Date",
+      "aired": "1993-09-29"
+    },
+    {
+      "ep": 203,
+      "type": "filler",
+      "title": "Rescue Videl",
+      "aired": "1993-10-20"
+    },
+    {
+      "ep": 204,
+      "type": "mixed_canon_filler",
+      "title": "Blackmail",
+      "aired": "1993-10-27"
+    },
+    {
+      "ep": 205,
+      "type": "manga_canon",
+      "title": "I'll Fight Too!",
+      "aired": "1993-11-03"
+    },
+    {
+      "ep": 206,
+      "type": "manga_canon",
+      "title": "The Newest Super Saiyan",
+      "aired": "1993-11-10"
+    },
+    {
+      "ep": 207,
+      "type": "manga_canon",
+      "title": "Take Flight, Videl",
+      "aired": "1993-11-17"
+    },
+    {
+      "ep": 208,
+      "type": "manga_canon",
+      "title": "Gather for the Tournament",
+      "aired": "1993-11-24"
+    },
+    {
+      "ep": 209,
+      "type": "manga_canon",
+      "title": "Camera Shy",
+      "aired": "1993-12-08"
+    },
+    {
+      "ep": 210,
+      "type": "manga_canon",
+      "title": "The World Tournament",
+      "aired": "1993-12-15"
+    },
+    {
+      "ep": 211,
+      "type": "manga_canon",
+      "title": "Trunks vs. Goten",
+      "aired": "1993-12-22"
+    },
+    {
+      "ep": 212,
+      "type": "manga_canon",
+      "title": "Best of the Boys",
+      "aired": "1994-01-12"
+    },
+    {
+      "ep": 213,
+      "type": "manga_canon",
+      "title": "Big Trouble, Little Trunks",
+      "aired": "1994-01-19"
+    },
+    {
+      "ep": 214,
+      "type": "manga_canon",
+      "title": "Who Will Fight Who?",
+      "aired": "1994-01-26"
+    },
+    {
+      "ep": 215,
+      "type": "manga_canon",
+      "title": "Forfeit of Piccolo",
+      "aired": "1994-02-02"
+    },
+    {
+      "ep": 216,
+      "type": "manga_canon",
+      "title": "A Dark and Secret Power",
+      "aired": "1994-02-09"
+    },
+    {
+      "ep": 217,
+      "type": "manga_canon",
+      "title": "Videl Is Crushed",
+      "aired": "1994-02-16"
+    },
+    {
+      "ep": 218,
+      "type": "manga_canon",
+      "title": "Identities Revealed",
+      "aired": "1994-02-23"
+    },
+    {
+      "ep": 219,
+      "type": "manga_canon",
+      "title": "Energy Drain",
+      "aired": "1994-03-02"
+    },
+    {
+      "ep": 220,
+      "type": "manga_canon",
+      "title": "The Wizard's Curse",
+      "aired": "1994-03-09"
+    },
+    {
+      "ep": 221,
+      "type": "manga_canon",
+      "title": "King of the Demons",
+      "aired": "1994-03-16"
+    },
+    {
+      "ep": 222,
+      "type": "manga_canon",
+      "title": "Vegeta Attacks",
+      "aired": "1994-03-23"
+    },
+    {
+      "ep": 223,
+      "type": "manga_canon",
+      "title": "Next Up, Goku",
+      "aired": "1994-04-13"
+    },
+    {
+      "ep": 224,
+      "type": "manga_canon",
+      "title": "Battle Supreme",
+      "aired": "1994-04-20"
+    },
+    {
+      "ep": 225,
+      "type": "manga_canon",
+      "title": "Eighteen Unmasks",
+      "aired": "1994-04-27"
+    },
+    {
+      "ep": 226,
+      "type": "manga_canon",
+      "title": "Pay to Win",
+      "aired": "1994-05-04"
+    },
+    {
+      "ep": 227,
+      "type": "manga_canon",
+      "title": "Heart of a Villain",
+      "aired": "1994-05-18"
+    },
+    {
+      "ep": 228,
+      "type": "manga_canon",
+      "title": "The Dark Prince Returns",
+      "aired": "1994-05-25"
+    },
+    {
+      "ep": 229,
+      "type": "mixed_canon_filler",
+      "title": "Vegeta's Pride",
+      "aired": "1994-06-15"
+    },
+    {
+      "ep": 230,
+      "type": "manga_canon",
+      "title": "The Long Awaited Fight",
+      "aired": "1994-06-22"
+    },
+    {
+      "ep": 231,
+      "type": "manga_canon",
+      "title": "Magic Ball of Buu",
+      "aired": "1994-06-29"
+    },
+    {
+      "ep": 232,
+      "type": "manga_canon",
+      "title": "Buu is Hatched",
+      "aired": "1994-07-06"
+    },
+    {
+      "ep": 233,
+      "type": "manga_canon",
+      "title": "The Losses Begin",
+      "aired": "1994-07-13"
+    },
+    {
+      "ep": 234,
+      "type": "manga_canon",
+      "title": "The Terror of Mr. Buu",
+      "aired": "1994-07-27"
+    },
+    {
+      "ep": 235,
+      "type": "manga_canon",
+      "title": "Meal Time",
+      "aired": "1994-08-03"
+    },
+    {
+      "ep": 236,
+      "type": "manga_canon",
+      "title": "The Warrior's Decision",
+      "aired": "1994-08-17"
+    },
+    {
+      "ep": 237,
+      "type": "manga_canon",
+      "title": "Final Atonement",
+      "aired": "1994-08-24"
+    },
+    {
+      "ep": 238,
+      "type": "manga_canon",
+      "title": "Evil Lives On",
+      "aired": "1994-08-31"
+    },
+    {
+      "ep": 239,
+      "type": "manga_canon",
+      "title": "Find the Dragon Balls",
+      "aired": "1994-09-07"
+    },
+    {
+      "ep": 240,
+      "type": "manga_canon",
+      "title": "Revival",
+      "aired": "1994-09-21"
+    },
+    {
+      "ep": 241,
+      "type": "manga_canon",
+      "title": "Global Announcement",
+      "aired": "1994-09-28"
+    },
+    {
+      "ep": 242,
+      "type": "manga_canon",
+      "title": "Learn to Fuse!",
+      "aired": "1994-10-12"
+    },
+    {
+      "ep": 243,
+      "type": "manga_canon",
+      "title": "The Z Sword",
+      "aired": "1994-10-19"
+    },
+    {
+      "ep": 244,
+      "type": "manga_canon",
+      "title": "Race to Capsule Corp.",
+      "aired": "1994-11-02"
+    },
+    {
+      "ep": 245,
+      "type": "manga_canon",
+      "title": "Super Saiyan 3?!",
+      "aired": "1994-11-09"
+    },
+    {
+      "ep": 246,
+      "type": "manga_canon",
+      "title": "Buu's Mutiny",
+      "aired": "1994-11-16"
+    },
+    {
+      "ep": 247,
+      "type": "manga_canon",
+      "title": "The Fusion Dance",
+      "aired": "1994-11-23"
+    },
+    {
+      "ep": 248,
+      "type": "manga_canon",
+      "title": "Goku's Time is Up",
+      "aired": "1994-11-30"
+    },
+    {
+      "ep": 249,
+      "type": "manga_canon",
+      "title": "Return to Other World",
+      "aired": "1994-12-07"
+    },
+    {
+      "ep": 250,
+      "type": "manga_canon",
+      "title": "Out from the Broken Sword",
+      "aired": "1994-12-14"
+    },
+    {
+      "ep": 251,
+      "type": "mixed_canon_filler",
+      "title": "Gotenks Is Born",
+      "aired": "1994-12-21"
+    },
+    {
+      "ep": 252,
+      "type": "manga_canon",
+      "title": "Unlikely Friendship",
+      "aired": "1995-01-11"
+    },
+    {
+      "ep": 253,
+      "type": "manga_canon",
+      "title": "I Kill No More",
+      "aired": "1995-01-25"
+    },
+    {
+      "ep": 254,
+      "type": "manga_canon",
+      "title": "The Evil of Men",
+      "aired": "1995-02-01"
+    },
+    {
+      "ep": 255,
+      "type": "manga_canon",
+      "title": "Buu Against Buu",
+      "aired": "1995-02-08"
+    },
+    {
+      "ep": 256,
+      "type": "manga_canon",
+      "title": "Empty Planet",
+      "aired": "1995-02-15"
+    },
+    {
+      "ep": 257,
+      "type": "manga_canon",
+      "title": "Time Struggle",
+      "aired": "1995-02-22"
+    },
+    {
+      "ep": 258,
+      "type": "manga_canon",
+      "title": "Super Moves of Gotenks",
+      "aired": "1995-03-01"
+    },
+    {
+      "ep": 259,
+      "type": "manga_canon",
+      "title": "Trapped In Forever",
+      "aired": "1995-03-08"
+    },
+    {
+      "ep": 260,
+      "type": "manga_canon",
+      "title": "Feeding Frenzy",
+      "aired": "1995-03-15"
+    },
+    {
+      "ep": 261,
+      "type": "manga_canon",
+      "title": "Gotenks Is Awesome!",
+      "aired": "1995-03-22"
+    },
+    {
+      "ep": 262,
+      "type": "manga_canon",
+      "title": "Unlucky Break",
+      "aired": "1995-04-26"
+    },
+    {
+      "ep": 263,
+      "type": "manga_canon",
+      "title": "A Whole New Gohan",
+      "aired": "1995-05-03"
+    },
+    {
+      "ep": 264,
+      "type": "manga_canon",
+      "title": "Search for Survivors",
+      "aired": "1995-05-17"
+    },
+    {
+      "ep": 265,
+      "type": "manga_canon",
+      "title": "Majin-Buu Transforms",
+      "aired": "1995-05-24"
+    },
+    {
+      "ep": 266,
+      "type": "manga_canon",
+      "title": "The Old Kai's Weapon",
+      "aired": "1995-05-31"
+    },
+    {
+      "ep": 267,
+      "type": "manga_canon",
+      "title": "Ready to Fuse?",
+      "aired": "1995-06-07"
+    },
+    {
+      "ep": 268,
+      "type": "manga_canon",
+      "title": "Union of Rivals",
+      "aired": "1995-06-28"
+    },
+    {
+      "ep": 269,
+      "type": "manga_canon",
+      "title": "Meet Vegito",
+      "aired": "1995-07-05"
+    },
+    {
+      "ep": 270,
+      "type": "manga_canon",
+      "title": "Rip in the Universe",
+      "aired": "1995-07-12"
+    },
+    {
+      "ep": 271,
+      "type": "manga_canon",
+      "title": "Vegito... Downsized",
+      "aired": "1995-07-19"
+    },
+    {
+      "ep": 272,
+      "type": "manga_canon",
+      "title": "The Incredible Fighting Candy",
+      "aired": "1995-07-26"
+    },
+    {
+      "ep": 273,
+      "type": "manga_canon",
+      "title": "The Innards of Buu",
+      "aired": "1995-08-02"
+    },
+    {
+      "ep": 274,
+      "type": "filler",
+      "title": "Mind Trap",
+      "aired": "1995-08-09"
+    },
+    {
+      "ep": 275,
+      "type": "manga_canon",
+      "title": "Deadly Vision",
+      "aired": "1995-08-16"
+    },
+    {
+      "ep": 276,
+      "type": "manga_canon",
+      "title": "Evil Kid Buu!",
+      "aired": "1995-08-23"
+    },
+    {
+      "ep": 277,
+      "type": "manga_canon",
+      "title": "End of Earth",
+      "aired": "1995-09-06"
+    },
+    {
+      "ep": 278,
+      "type": "manga_canon",
+      "title": "True Saiyans Fight Alone",
+      "aired": "1995-09-13"
+    },
+    {
+      "ep": 279,
+      "type": "manga_canon",
+      "title": "Battle for the Universe Begins",
+      "aired": "1995-09-20"
+    },
+    {
+      "ep": 280,
+      "type": "manga_canon",
+      "title": "Vegeta's Respect",
+      "aired": "1995-10-18"
+    },
+    {
+      "ep": 281,
+      "type": "manga_canon",
+      "title": "Minute of Desperation",
+      "aired": "1995-11-01"
+    },
+    {
+      "ep": 282,
+      "type": "manga_canon",
+      "title": "Old Buu Emerges",
+      "aired": "1995-11-08"
+    },
+    {
+      "ep": 283,
+      "type": "manga_canon",
+      "title": "Earth Reborn",
+      "aired": "1995-11-15"
+    },
+    {
+      "ep": 284,
+      "type": "manga_canon",
+      "title": "Call to Action",
+      "aired": "1995-11-22"
+    },
+    {
+      "ep": 285,
+      "type": "manga_canon",
+      "title": "People of Earth Unite",
+      "aired": "1995-11-29"
+    },
+    {
+      "ep": 286,
+      "type": "manga_canon",
+      "title": "Spirit Bomb Triumphant",
+      "aired": "1995-12-13"
+    },
+    {
+      "ep": 287,
+      "type": "mixed_canon_filler",
+      "title": "Celebrations with Majin Buu",
+      "aired": "1995-12-20"
+    },
+    {
+      "ep": 288,
+      "type": "filler",
+      "title": "He's Always Late",
+      "aired": "1996-01-10"
+    },
+    {
+      "ep": 289,
+      "type": "manga_canon",
+      "title": "Granddaughter Pan",
+      "aired": "1996-01-17"
+    },
+    {
+      "ep": 290,
+      "type": "manga_canon",
+      "title": "Buu's Reincarnation",
+      "aired": "1996-01-24"
+    },
+    {
+      "ep": 291,
+      "type": "manga_canon",
+      "title": "Goku's Next Journey",
+      "aired": "1996-01-31"
+    }
+  ]
+}

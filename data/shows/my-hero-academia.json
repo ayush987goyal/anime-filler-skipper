@@ -1,0 +1,1054 @@
+{
+  "slug": "my-hero-academia",
+  "title": "My Hero Academia",
+  "sourceUrl": "https://www.animefillerlist.com/shows/my-hero-academia",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 170,
+  "fillerCount": 4,
+  "fillerRanges": [
+    [
+      39,
+      39
+    ],
+    [
+      58,
+      58
+    ],
+    [
+      64,
+      64
+    ],
+    [
+      104,
+      104
+    ]
+  ],
+  "animeCanonRanges": [
+    [
+      32,
+      32
+    ]
+  ],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "manga_canon",
+      "title": "Izuku Midoriya: Origin",
+      "aired": "2016-04-03"
+    },
+    {
+      "ep": 2,
+      "type": "manga_canon",
+      "title": "What It Takes To Be a Hero",
+      "aired": "2016-04-10"
+    },
+    {
+      "ep": 3,
+      "type": "manga_canon",
+      "title": "Roaring Muscles",
+      "aired": "2016-04-17"
+    },
+    {
+      "ep": 4,
+      "type": "manga_canon",
+      "title": "Start Line",
+      "aired": "2016-04-24"
+    },
+    {
+      "ep": 5,
+      "type": "manga_canon",
+      "title": "What I Can Do for Now",
+      "aired": "2016-05-01"
+    },
+    {
+      "ep": 6,
+      "type": "manga_canon",
+      "title": "Rage, You Damn Nerd",
+      "aired": "2016-05-08"
+    },
+    {
+      "ep": 7,
+      "type": "manga_canon",
+      "title": "Deku vs. Kacchan",
+      "aired": "2016-05-15"
+    },
+    {
+      "ep": 8,
+      "type": "manga_canon",
+      "title": "Bakugo's Start Line",
+      "aired": "2016-05-22"
+    },
+    {
+      "ep": 9,
+      "type": "manga_canon",
+      "title": "Yeah, Just Do Your Best, Iida!",
+      "aired": "2016-05-29"
+    },
+    {
+      "ep": 10,
+      "type": "manga_canon",
+      "title": "Encounter With the Unknown",
+      "aired": "2016-06-05"
+    },
+    {
+      "ep": 11,
+      "type": "manga_canon",
+      "title": "Game Over",
+      "aired": "2016-06-12"
+    },
+    {
+      "ep": 12,
+      "type": "manga_canon",
+      "title": "All Might",
+      "aired": "2016-06-19"
+    },
+    {
+      "ep": 13,
+      "type": "manga_canon",
+      "title": "In Each of Our Hearts",
+      "aired": "2016-06-26"
+    },
+    {
+      "ep": 14,
+      "type": "manga_canon",
+      "title": "That's the Idea, Ochaco",
+      "aired": "2017-04-01"
+    },
+    {
+      "ep": 15,
+      "type": "manga_canon",
+      "title": "Roaring Sports Festival",
+      "aired": "2017-04-08"
+    },
+    {
+      "ep": 16,
+      "type": "manga_canon",
+      "title": "In Their Own Quirky Ways",
+      "aired": "2017-04-15"
+    },
+    {
+      "ep": 17,
+      "type": "manga_canon",
+      "title": "Strategy, Strategy, Strategy",
+      "aired": "2017-04-22"
+    },
+    {
+      "ep": 18,
+      "type": "manga_canon",
+      "title": "Cavalry Battle Finale",
+      "aired": "2017-04-29"
+    },
+    {
+      "ep": 19,
+      "type": "manga_canon",
+      "title": "The Boy Born With Everything",
+      "aired": "2017-05-06"
+    },
+    {
+      "ep": 20,
+      "type": "manga_canon",
+      "title": "Victory or Defeat",
+      "aired": "2017-05-13"
+    },
+    {
+      "ep": 21,
+      "type": "manga_canon",
+      "title": "Battle on, Challengers!",
+      "aired": "2017-05-20"
+    },
+    {
+      "ep": 22,
+      "type": "manga_canon",
+      "title": "Bakugo vs. Uraraka",
+      "aired": "2017-05-27"
+    },
+    {
+      "ep": 23,
+      "type": "manga_canon",
+      "title": "Shoto Todoroki: Origin",
+      "aired": "2017-06-03"
+    },
+    {
+      "ep": 24,
+      "type": "manga_canon",
+      "title": "Fight on, Iida",
+      "aired": "2017-06-10"
+    },
+    {
+      "ep": 25,
+      "type": "manga_canon",
+      "title": "Todoroki vs. Bakugo",
+      "aired": "2017-06-17"
+    },
+    {
+      "ep": 26,
+      "type": "manga_canon",
+      "title": "Time To Pick Some Names",
+      "aired": "2017-06-24"
+    },
+    {
+      "ep": 27,
+      "type": "manga_canon",
+      "title": "Bizarre! Gran Torino Appears",
+      "aired": "2017-07-08"
+    },
+    {
+      "ep": 28,
+      "type": "manga_canon",
+      "title": "Midoriya and Shigaraki",
+      "aired": "2017-07-15"
+    },
+    {
+      "ep": 29,
+      "type": "manga_canon",
+      "title": "Hero Killer: Stain vs. U.A. Students",
+      "aired": "2017-07-22"
+    },
+    {
+      "ep": 30,
+      "type": "manga_canon",
+      "title": "Climax",
+      "aired": "2017-07-29"
+    },
+    {
+      "ep": 31,
+      "type": "manga_canon",
+      "title": "The Aftermath of Hero Killer: Stain",
+      "aired": "2017-08-05"
+    },
+    {
+      "ep": 32,
+      "type": "anime_canon",
+      "title": "Everyone's Internships",
+      "aired": "2017-08-12"
+    },
+    {
+      "ep": 33,
+      "type": "manga_canon",
+      "title": "Listen Up!! A Tale From the Past",
+      "aired": "2017-08-19"
+    },
+    {
+      "ep": 34,
+      "type": "manga_canon",
+      "title": "Gear up for Final Exams",
+      "aired": "2017-09-02"
+    },
+    {
+      "ep": 35,
+      "type": "manga_canon",
+      "title": "Yaoyorozu: Rising",
+      "aired": "2017-09-09"
+    },
+    {
+      "ep": 36,
+      "type": "manga_canon",
+      "title": "Stripping the Varnish",
+      "aired": "2017-09-16"
+    },
+    {
+      "ep": 37,
+      "type": "manga_canon",
+      "title": "Katsuki Bakugo: Origin",
+      "aired": "2017-09-23"
+    },
+    {
+      "ep": 38,
+      "type": "manga_canon",
+      "title": "Encounter",
+      "aired": "2017-09-30"
+    },
+    {
+      "ep": 39,
+      "type": "filler",
+      "title": "Game Start",
+      "aired": "2018-04-07"
+    },
+    {
+      "ep": 40,
+      "type": "manga_canon",
+      "title": "Wild, Wild Pussycats",
+      "aired": "2018-04-14"
+    },
+    {
+      "ep": 41,
+      "type": "manga_canon",
+      "title": "Kota",
+      "aired": "2018-04-21"
+    },
+    {
+      "ep": 42,
+      "type": "manga_canon",
+      "title": "My Hero",
+      "aired": "2018-04-28"
+    },
+    {
+      "ep": 43,
+      "type": "manga_canon",
+      "title": "Drive It Home, Iron Fist!!!",
+      "aired": "2018-05-05"
+    },
+    {
+      "ep": 44,
+      "type": "manga_canon",
+      "title": "Roaring Upheaval",
+      "aired": "2018-05-12"
+    },
+    {
+      "ep": 45,
+      "type": "manga_canon",
+      "title": "What a Twist!",
+      "aired": "2018-05-19"
+    },
+    {
+      "ep": 46,
+      "type": "manga_canon",
+      "title": "From Iida to Midoriya",
+      "aired": "2018-05-26"
+    },
+    {
+      "ep": 47,
+      "type": "manga_canon",
+      "title": "All For One",
+      "aired": "2018-06-02"
+    },
+    {
+      "ep": 48,
+      "type": "manga_canon",
+      "title": "Symbol of Peace",
+      "aired": "2018-06-09"
+    },
+    {
+      "ep": 49,
+      "type": "manga_canon",
+      "title": "One For All",
+      "aired": "2018-06-16"
+    },
+    {
+      "ep": 50,
+      "type": "manga_canon",
+      "title": "End of the Beginning, Beginning of the End",
+      "aired": "2018-06-23"
+    },
+    {
+      "ep": 51,
+      "type": "manga_canon",
+      "title": "Moving Into Dorms",
+      "aired": "2018-06-30"
+    },
+    {
+      "ep": 52,
+      "type": "manga_canon",
+      "title": "Create Those Ultimate Moves",
+      "aired": "2018-07-14"
+    },
+    {
+      "ep": 53,
+      "type": "manga_canon",
+      "title": "The Test",
+      "aired": "2018-07-21"
+    },
+    {
+      "ep": 54,
+      "type": "mixed_canon_filler",
+      "title": "Shiketsu High Lurking",
+      "aired": "2018-07-28"
+    },
+    {
+      "ep": 55,
+      "type": "mixed_canon_filler",
+      "title": "Class 1-A",
+      "aired": "2018-08-04"
+    },
+    {
+      "ep": 56,
+      "type": "manga_canon",
+      "title": "RUSH!",
+      "aired": "2018-08-11"
+    },
+    {
+      "ep": 57,
+      "type": "manga_canon",
+      "title": "Rescue Exercises",
+      "aired": "2018-08-18"
+    },
+    {
+      "ep": 58,
+      "type": "filler",
+      "title": "Special Episode: Save the World With Love!",
+      "aired": "2018-08-25"
+    },
+    {
+      "ep": 59,
+      "type": "manga_canon",
+      "title": "What's the Big Idea?",
+      "aired": "2018-09-01"
+    },
+    {
+      "ep": 60,
+      "type": "manga_canon",
+      "title": "A Talk About Your Quirk",
+      "aired": "2018-09-08"
+    },
+    {
+      "ep": 61,
+      "type": "manga_canon",
+      "title": "Deku vs. Kacchan, Part 2",
+      "aired": "2018-09-15"
+    },
+    {
+      "ep": 62,
+      "type": "manga_canon",
+      "title": "A Season for Encounters",
+      "aired": "2018-09-22"
+    },
+    {
+      "ep": 63,
+      "type": "manga_canon",
+      "title": "Unrivaled",
+      "aired": "2018-09-29"
+    },
+    {
+      "ep": 64,
+      "type": "filler",
+      "title": "The Scoop on U.A. Class 1-A",
+      "aired": "2019-10-12"
+    },
+    {
+      "ep": 65,
+      "type": "manga_canon",
+      "title": "Overhaul",
+      "aired": "2019-10-19"
+    },
+    {
+      "ep": 66,
+      "type": "manga_canon",
+      "title": "Boy Meets...",
+      "aired": "2019-10-26"
+    },
+    {
+      "ep": 67,
+      "type": "manga_canon",
+      "title": "Fighting Fate",
+      "aired": "2019-11-09"
+    },
+    {
+      "ep": 68,
+      "type": "manga_canon",
+      "title": "Let's Go, Gutsy Red Riot",
+      "aired": "2019-11-16"
+    },
+    {
+      "ep": 69,
+      "type": "manga_canon",
+      "title": "An Unpleasant Talk",
+      "aired": "2019-11-23"
+    },
+    {
+      "ep": 70,
+      "type": "manga_canon",
+      "title": "GO!!",
+      "aired": "2019-11-30"
+    },
+    {
+      "ep": 71,
+      "type": "manga_canon",
+      "title": "Suneater of the Big Three",
+      "aired": "2019-12-07"
+    },
+    {
+      "ep": 72,
+      "type": "manga_canon",
+      "title": "Red Riot",
+      "aired": "2019-12-14"
+    },
+    {
+      "ep": 73,
+      "type": "manga_canon",
+      "title": "Temp Squad",
+      "aired": "2019-12-21"
+    },
+    {
+      "ep": 74,
+      "type": "manga_canon",
+      "title": "Lemillion",
+      "aired": "2019-12-28"
+    },
+    {
+      "ep": 75,
+      "type": "manga_canon",
+      "title": "Unforeseen Hope",
+      "aired": "2020-01-04"
+    },
+    {
+      "ep": 76,
+      "type": "manga_canon",
+      "title": "Infinite 100%",
+      "aired": "2020-01-11"
+    },
+    {
+      "ep": 77,
+      "type": "manga_canon",
+      "title": "Bright Future",
+      "aired": "2020-01-18"
+    },
+    {
+      "ep": 78,
+      "type": "manga_canon",
+      "title": "Smoldering Flames",
+      "aired": "2020-01-25"
+    },
+    {
+      "ep": 79,
+      "type": "manga_canon",
+      "title": "Win Those Kids' Hearts",
+      "aired": "2020-02-01"
+    },
+    {
+      "ep": 80,
+      "type": "manga_canon",
+      "title": "Relief for License Trainees",
+      "aired": "2020-02-08"
+    },
+    {
+      "ep": 81,
+      "type": "manga_canon",
+      "title": "School Festival",
+      "aired": "2020-02-15"
+    },
+    {
+      "ep": 82,
+      "type": "manga_canon",
+      "title": "Prepping for the School Festival Is the Most Fun Part",
+      "aired": "2020-02-22"
+    },
+    {
+      "ep": 83,
+      "type": "manga_canon",
+      "title": "Gold Tips Imperial",
+      "aired": "2020-02-29"
+    },
+    {
+      "ep": 84,
+      "type": "manga_canon",
+      "title": "Deku vs. Gentle Criminal",
+      "aired": "2020-03-07"
+    },
+    {
+      "ep": 85,
+      "type": "manga_canon",
+      "title": "School Festival Start!!",
+      "aired": "2020-03-14"
+    },
+    {
+      "ep": 86,
+      "type": "manga_canon",
+      "title": "Let It Flow! School Festival!",
+      "aired": "2020-03-21"
+    },
+    {
+      "ep": 87,
+      "type": "manga_canon",
+      "title": "Japanese Hero Billboard Chart",
+      "aired": "2020-03-28"
+    },
+    {
+      "ep": 88,
+      "type": "manga_canon",
+      "title": "His Start",
+      "aired": "2020-04-04"
+    },
+    {
+      "ep": 89,
+      "type": "mixed_canon_filler",
+      "title": "All Hands on Deck! Class 1-A",
+      "aired": "2021-03-27"
+    },
+    {
+      "ep": 90,
+      "type": "manga_canon",
+      "title": "Vestiges",
+      "aired": "2021-04-03"
+    },
+    {
+      "ep": 91,
+      "type": "manga_canon",
+      "title": "Clash! Class A vs. Class B!",
+      "aired": "2021-04-10"
+    },
+    {
+      "ep": 92,
+      "type": "manga_canon",
+      "title": "Make It Happen, Shinso!",
+      "aired": "2021-04-17"
+    },
+    {
+      "ep": 93,
+      "type": "manga_canon",
+      "title": "Operation New Improv Moves",
+      "aired": "2021-04-24"
+    },
+    {
+      "ep": 94,
+      "type": "manga_canon",
+      "title": "Foresight",
+      "aired": "2021-05-01"
+    },
+    {
+      "ep": 95,
+      "type": "manga_canon",
+      "title": "Match 3",
+      "aired": "2021-05-08"
+    },
+    {
+      "ep": 96,
+      "type": "manga_canon",
+      "title": "Match 3 Conclusion",
+      "aired": "2021-05-15"
+    },
+    {
+      "ep": 97,
+      "type": "manga_canon",
+      "title": "Early Bird!",
+      "aired": "2021-05-22"
+    },
+    {
+      "ep": 98,
+      "type": "manga_canon",
+      "title": "That Which Is Inherited",
+      "aired": "2021-05-29"
+    },
+    {
+      "ep": 99,
+      "type": "manga_canon",
+      "title": "Our Brawl",
+      "aired": "2021-06-05"
+    },
+    {
+      "ep": 100,
+      "type": "manga_canon",
+      "title": "The New Power and All For One",
+      "aired": "2021-06-12"
+    },
+    {
+      "ep": 101,
+      "type": "manga_canon",
+      "title": "Have a Merry Christmas!",
+      "aired": "2021-06-19"
+    },
+    {
+      "ep": 102,
+      "type": "manga_canon",
+      "title": "Off to Endeavor's Agency!",
+      "aired": "2021-06-26"
+    },
+    {
+      "ep": 103,
+      "type": "manga_canon",
+      "title": "One Thing at a Time",
+      "aired": "2021-07-10"
+    },
+    {
+      "ep": 104,
+      "type": "filler",
+      "title": "Long Time No See, Selkie",
+      "aired": "2021-07-17"
+    },
+    {
+      "ep": 105,
+      "type": "mixed_canon_filler",
+      "title": "The Hellish Todoroki Family",
+      "aired": "2021-07-24"
+    },
+    {
+      "ep": 106,
+      "type": "manga_canon",
+      "title": "The Unforgiven",
+      "aired": "2021-07-31"
+    },
+    {
+      "ep": 107,
+      "type": "manga_canon",
+      "title": "More of a Hero Than Anyone",
+      "aired": "2021-08-14"
+    },
+    {
+      "ep": 108,
+      "type": "manga_canon",
+      "title": "My Villain Academia",
+      "aired": "2021-08-21"
+    },
+    {
+      "ep": 109,
+      "type": "manga_canon",
+      "title": "Revival Party",
+      "aired": "2021-08-28"
+    },
+    {
+      "ep": 110,
+      "type": "manga_canon",
+      "title": "Sad Man's Parade",
+      "aired": "2021-09-04"
+    },
+    {
+      "ep": 111,
+      "type": "manga_canon",
+      "title": "Tenko Shimura: Origin",
+      "aired": "2021-09-11"
+    },
+    {
+      "ep": 112,
+      "type": "manga_canon",
+      "title": "Tomura Shigaraki: Origin",
+      "aired": "2021-09-18"
+    },
+    {
+      "ep": 113,
+      "type": "manga_canon",
+      "title": "The High, Deep Blue Sky",
+      "aired": "2021-09-25"
+    },
+    {
+      "ep": 114,
+      "type": "manga_canon",
+      "title": "A Quiet Beginning",
+      "aired": "2022-10-01"
+    },
+    {
+      "ep": 115,
+      "type": "manga_canon",
+      "title": "Mirko, the No. 5 Hero",
+      "aired": "2022-10-08"
+    },
+    {
+      "ep": 116,
+      "type": "manga_canon",
+      "title": "One's Justice",
+      "aired": "2022-10-15"
+    },
+    {
+      "ep": 117,
+      "type": "manga_canon",
+      "title": "Inheritance",
+      "aired": "2022-10-22"
+    },
+    {
+      "ep": 118,
+      "type": "manga_canon",
+      "title": "The Thrill of Destruction",
+      "aired": "2022-10-29"
+    },
+    {
+      "ep": 119,
+      "type": "manga_canon",
+      "title": "Encounter, Part 2",
+      "aired": "2022-11-05"
+    },
+    {
+      "ep": 120,
+      "type": "manga_canon",
+      "title": "Disaster Walker",
+      "aired": "2022-11-12"
+    },
+    {
+      "ep": 121,
+      "type": "manga_canon",
+      "title": "League of Villains vs. U.A. Students",
+      "aired": "2022-11-19"
+    },
+    {
+      "ep": 122,
+      "type": "manga_canon",
+      "title": "Katsuki Bakugo: Rising",
+      "aired": "2022-11-26"
+    },
+    {
+      "ep": 123,
+      "type": "manga_canon",
+      "title": "The Ones Within Us",
+      "aired": "2022-12-03"
+    },
+    {
+      "ep": 124,
+      "type": "manga_canon",
+      "title": "Dabi's Dance",
+      "aired": "2022-12-10"
+    },
+    {
+      "ep": 125,
+      "type": "manga_canon",
+      "title": "Threads of Hope",
+      "aired": "2022-12-17"
+    },
+    {
+      "ep": 126,
+      "type": "manga_canon",
+      "title": "Final Performance",
+      "aired": "2022-12-24"
+    },
+    {
+      "ep": 127,
+      "type": "mixed_canon_filler",
+      "title": "Hellish Hell",
+      "aired": "2023-01-07"
+    },
+    {
+      "ep": 128,
+      "type": "manga_canon",
+      "title": "Tartarus",
+      "aired": "2023-01-14"
+    },
+    {
+      "ep": 129,
+      "type": "manga_canon",
+      "title": "The Hellish Todoroki Family, Part 2",
+      "aired": "2023-01-21"
+    },
+    {
+      "ep": 130,
+      "type": "manga_canon",
+      "title": "The Wrong Way To Put Out a Fire",
+      "aired": "2023-01-28"
+    },
+    {
+      "ep": 131,
+      "type": "manga_canon",
+      "title": "Izuku Midoriya and Tomura Shigaraki",
+      "aired": "2023-02-04"
+    },
+    {
+      "ep": 132,
+      "type": "manga_canon",
+      "title": "Full Power!!",
+      "aired": "2023-02-11"
+    },
+    {
+      "ep": 133,
+      "type": "manga_canon",
+      "title": "Hired Gun",
+      "aired": "2023-02-18"
+    },
+    {
+      "ep": 134,
+      "type": "manga_canon",
+      "title": "The Lovely Lady Nagant",
+      "aired": "2023-02-25"
+    },
+    {
+      "ep": 135,
+      "type": "manga_canon",
+      "title": "Friend",
+      "aired": "2023-03-04"
+    },
+    {
+      "ep": 136,
+      "type": "manga_canon",
+      "title": "Deku vs. Class A",
+      "aired": "2023-03-11"
+    },
+    {
+      "ep": 137,
+      "type": "manga_canon",
+      "title": "A Young Woman's Declaration",
+      "aired": "2023-03-18"
+    },
+    {
+      "ep": 138,
+      "type": "manga_canon",
+      "title": "No Man Is an Island",
+      "aired": "2023-03-25"
+    },
+    {
+      "ep": 139,
+      "type": "manga_canon",
+      "title": "In the Nick of Time! A Big-Time Maverick From the West!",
+      "aired": "2024-05-04"
+    },
+    {
+      "ep": 140,
+      "type": "manga_canon",
+      "title": "Specter",
+      "aired": "2024-05-11"
+    },
+    {
+      "ep": 141,
+      "type": "manga_canon",
+      "title": "Villain",
+      "aired": "2024-05-18"
+    },
+    {
+      "ep": 142,
+      "type": "manga_canon",
+      "title": "The Story of How We All Became Heroes",
+      "aired": "2024-05-25"
+    },
+    {
+      "ep": 143,
+      "type": "manga_canon",
+      "title": "Let You Down",
+      "aired": "2024-06-01"
+    },
+    {
+      "ep": 144,
+      "type": "manga_canon",
+      "title": "Division",
+      "aired": "2024-06-08"
+    },
+    {
+      "ep": 145,
+      "type": "manga_canon",
+      "title": "Inflation",
+      "aired": "2024-06-15"
+    },
+    {
+      "ep": 146,
+      "type": "manga_canon",
+      "title": "Two Flashfires",
+      "aired": "2024-06-22"
+    },
+    {
+      "ep": 147,
+      "type": "manga_canon",
+      "title": "Extras",
+      "aired": "2024-06-29"
+    },
+    {
+      "ep": 148,
+      "type": "manga_canon",
+      "title": "Wounded Hero, Burning Bright and True!!",
+      "aired": "2024-07-13"
+    },
+    {
+      "ep": 149,
+      "type": "manga_canon",
+      "title": "Light Fades To Rain",
+      "aired": "2024-07-20"
+    },
+    {
+      "ep": 150,
+      "type": "manga_canon",
+      "title": "Those Who Defend, Those Who Violate",
+      "aired": "2024-08-03"
+    },
+    {
+      "ep": 151,
+      "type": "manga_canon",
+      "title": "A Chain of Events, Across the Ages",
+      "aired": "2024-08-17"
+    },
+    {
+      "ep": 152,
+      "type": "manga_canon",
+      "title": "Together With Shoji",
+      "aired": "2024-08-24"
+    },
+    {
+      "ep": 153,
+      "type": "manga_canon",
+      "title": "Butterfly Effect",
+      "aired": "2024-08-31"
+    },
+    {
+      "ep": 154,
+      "type": "manga_canon",
+      "title": "The Chain Thus Far",
+      "aired": "2024-09-07"
+    },
+    {
+      "ep": 155,
+      "type": "manga_canon",
+      "title": "Hopes",
+      "aired": "2024-09-14"
+    },
+    {
+      "ep": 156,
+      "type": "manga_canon",
+      "title": "It's a Small World",
+      "aired": "2024-09-21"
+    },
+    {
+      "ep": 157,
+      "type": "manga_canon",
+      "title": "I Am Here",
+      "aired": "2024-09-28"
+    },
+    {
+      "ep": 158,
+      "type": "manga_canon",
+      "title": "A Girl's Ego",
+      "aired": "2024-10-05"
+    },
+    {
+      "ep": 159,
+      "type": "manga_canon",
+      "title": "Battle Without a Quirk",
+      "aired": "2024-10-12"
+    },
+    {
+      "ep": 160,
+      "type": "manga_canon",
+      "title": "Toshinori Yagi: Rising/Origin",
+      "aired": "2025-10-04"
+    },
+    {
+      "ep": 161,
+      "type": "manga_canon",
+      "title": "The End of an Era, and the Beginning",
+      "aired": "2025-10-11"
+    },
+    {
+      "ep": 162,
+      "type": "manga_canon",
+      "title": "The Final Boss!!",
+      "aired": "2025-10-18"
+    },
+    {
+      "ep": 163,
+      "type": "manga_canon",
+      "title": "Quirk: Explosion!!",
+      "aired": "2025-10-25"
+    },
+    {
+      "ep": 164,
+      "type": "manga_canon",
+      "title": "History's Greatest Villain",
+      "aired": "2025-11-01"
+    },
+    {
+      "ep": 165,
+      "type": "manga_canon",
+      "title": "Wrench It Open, Izuku Midoriya!!",
+      "aired": "2025-11-08"
+    },
+    {
+      "ep": 166,
+      "type": "manga_canon",
+      "title": "From Aizawa",
+      "aired": "2025-11-15"
+    },
+    {
+      "ep": 167,
+      "type": "manga_canon",
+      "title": "Izuku Midoriya: Rising",
+      "aired": "2025-11-22"
+    },
+    {
+      "ep": 168,
+      "type": "manga_canon",
+      "title": "Epilogue / The Hellish Todoroki Family: Final",
+      "aired": "2025-11-29"
+    },
+    {
+      "ep": 169,
+      "type": "manga_canon",
+      "title": "The Girl Who Loves Smiles",
+      "aired": "2025-12-06"
+    },
+    {
+      "ep": 170,
+      "type": "manga_canon",
+      "title": "My Hero Academia",
+      "aired": "2025-12-13"
+    }
+  ]
+}

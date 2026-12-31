@@ -1,0 +1,247 @@
+{
+  "slug": "blue-exorcist",
+  "title": "Blue Exorcist",
+  "sourceUrl": "https://www.animefillerlist.com/shows/blue-exorcist",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 37,
+  "fillerCount": 10,
+  "fillerRanges": [
+    [
+      6,
+      6
+    ],
+    [
+      11,
+      11
+    ],
+    [
+      18,
+      25
+    ]
+  ],
+  "animeCanonRanges": [],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "mixed_canon_filler",
+      "title": "The Devil Resides in Human Souls",
+      "aired": "2011-04-17"
+    },
+    {
+      "ep": 2,
+      "type": "mixed_canon_filler",
+      "title": "Gehenna Gate",
+      "aired": "2011-04-24"
+    },
+    {
+      "ep": 3,
+      "type": "mixed_canon_filler",
+      "title": "Brothers",
+      "aired": "2011-05-01"
+    },
+    {
+      "ep": 4,
+      "type": "manga_canon",
+      "title": "The Garden of Amahara",
+      "aired": "2011-05-08"
+    },
+    {
+      "ep": 5,
+      "type": "manga_canon",
+      "title": "A Boy from the Cursed Temple",
+      "aired": "2011-05-15"
+    },
+    {
+      "ep": 6,
+      "type": "filler",
+      "title": "The Phantom Chef",
+      "aired": "2011-05-22"
+    },
+    {
+      "ep": 7,
+      "type": "manga_canon",
+      "title": "A Flock of Plovers",
+      "aired": "2011-05-29"
+    },
+    {
+      "ep": 8,
+      "type": "manga_canon",
+      "title": "Now a Certain Man Was Sick...",
+      "aired": "2011-06-05"
+    },
+    {
+      "ep": 9,
+      "type": "manga_canon",
+      "title": "Memories",
+      "aired": "2011-06-12"
+    },
+    {
+      "ep": 10,
+      "type": "manga_canon",
+      "title": "Black Cat",
+      "aired": "2011-06-19"
+    },
+    {
+      "ep": 11,
+      "type": "filler",
+      "title": "Demon of the Deep Seas",
+      "aired": "2011-06-26"
+    },
+    {
+      "ep": 12,
+      "type": "manga_canon",
+      "title": "A Game of Tag",
+      "aired": "2011-07-03"
+    },
+    {
+      "ep": 13,
+      "type": "manga_canon",
+      "title": "Proof",
+      "aired": "2011-07-10"
+    },
+    {
+      "ep": 14,
+      "type": "manga_canon",
+      "title": "A Fun Camping Trip",
+      "aired": "2011-07-17"
+    },
+    {
+      "ep": 15,
+      "type": "manga_canon",
+      "title": "Act of Kindness",
+      "aired": "2011-07-24"
+    },
+    {
+      "ep": 16,
+      "type": "mixed_canon_filler",
+      "title": "The Wager",
+      "aired": "2011-07-31"
+    },
+    {
+      "ep": 17,
+      "type": "mixed_canon_filler",
+      "title": "Temptation",
+      "aired": "2011-08-07"
+    },
+    {
+      "ep": 18,
+      "type": "filler",
+      "title": "Gufu",
+      "aired": "2011-08-14"
+    },
+    {
+      "ep": 19,
+      "type": "filler",
+      "title": "An Ordinary Day",
+      "aired": "2011-08-21"
+    },
+    {
+      "ep": 20,
+      "type": "filler",
+      "title": "Mask",
+      "aired": "2011-08-28"
+    },
+    {
+      "ep": 21,
+      "type": "filler",
+      "title": "The Secret Garden",
+      "aired": "2011-09-04"
+    },
+    {
+      "ep": 22,
+      "type": "filler",
+      "title": "Demon-hunting",
+      "aired": "2011-09-11"
+    },
+    {
+      "ep": 23,
+      "type": "filler",
+      "title": "Truth",
+      "aired": "2011-09-18"
+    },
+    {
+      "ep": 24,
+      "type": "filler",
+      "title": "Satan's Spawn",
+      "aired": "2011-09-25"
+    },
+    {
+      "ep": 25,
+      "type": "filler",
+      "title": "Stop, Time",
+      "aired": "2011-10-02"
+    },
+    {
+      "ep": 26,
+      "type": "manga_canon",
+      "title": "Small Beginnings",
+      "aired": "2017-01-07"
+    },
+    {
+      "ep": 27,
+      "type": "manga_canon",
+      "title": "Strange Bedfellows",
+      "aired": "2017-01-14"
+    },
+    {
+      "ep": 28,
+      "type": "manga_canon",
+      "title": "Suspicion Will Raise Bogies",
+      "aired": "2017-01-21"
+    },
+    {
+      "ep": 29,
+      "type": "manga_canon",
+      "title": "Act of Treachery",
+      "aired": "2017-01-28"
+    },
+    {
+      "ep": 30,
+      "type": "manga_canon",
+      "title": "Mysterious Connections",
+      "aired": "2017-02-04"
+    },
+    {
+      "ep": 31,
+      "type": "manga_canon",
+      "title": "A Wolf in Sheep's Clothing",
+      "aired": "2017-02-11"
+    },
+    {
+      "ep": 32,
+      "type": "manga_canon",
+      "title": "Like a Fire Burning Bright",
+      "aired": "2017-02-18"
+    },
+    {
+      "ep": 33,
+      "type": "manga_canon",
+      "title": "From Father to Son",
+      "aired": "2017-02-25"
+    },
+    {
+      "ep": 34,
+      "type": "manga_canon",
+      "title": "Through Thick and Thin",
+      "aired": "2017-03-04"
+    },
+    {
+      "ep": 35,
+      "type": "manga_canon",
+      "title": "Unbowed and Unbroken",
+      "aired": "2017-03-11"
+    },
+    {
+      "ep": 36,
+      "type": "manga_canon",
+      "title": "Shine Bright as the Sun",
+      "aired": "2017-03-18"
+    },
+    {
+      "ep": 37,
+      "type": "manga_canon",
+      "title": "Candid and Open",
+      "aired": "2017-03-25"
+    }
+  ]
+}

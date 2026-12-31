@@ -1,0 +1,328 @@
+{
+  "slug": "soul-eater",
+  "title": "Soul Eater",
+  "sourceUrl": "https://www.animefillerlist.com/shows/soul-eater",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 51,
+  "fillerCount": 1,
+  "fillerRanges": [
+    [
+      17,
+      17
+    ]
+  ],
+  "animeCanonRanges": [
+    [
+      39,
+      51
+    ]
+  ],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "manga_canon",
+      "title": "Resonance of the Soul – Will Soul Eater Become a Death Scythe?",
+      "aired": "2008-04-07"
+    },
+    {
+      "ep": 2,
+      "type": "manga_canon",
+      "title": "I Am the Star! The Big Man Is Showing Up Here?",
+      "aired": "2008-04-14"
+    },
+    {
+      "ep": 3,
+      "type": "manga_canon",
+      "title": "The Perfect Boy – Death the Kid's Magnificent Mission?",
+      "aired": "2008-04-21"
+    },
+    {
+      "ep": 4,
+      "type": "manga_canon",
+      "title": "Engage the Witch Hunter! A Remedial Lesson in the Graveyard?",
+      "aired": "2008-04-28"
+    },
+    {
+      "ep": 5,
+      "type": "manga_canon",
+      "title": "Shape of the Soul – Enter the Ultimate Meister Stein?",
+      "aired": "2008-05-05"
+    },
+    {
+      "ep": 6,
+      "type": "manga_canon",
+      "title": "The New Student – Kid's First Day at the Academy, Will It Be an Entrance to Remember?",
+      "aired": "2008-05-12"
+    },
+    {
+      "ep": 7,
+      "type": "mixed_canon_filler",
+      "title": "Black-blooded Terror – There's a Weapon inside Crona?",
+      "aired": "2008-05-19"
+    },
+    {
+      "ep": 8,
+      "type": "manga_canon",
+      "title": "Medusa the Witch – The One Who Possesses a Great Evil Soul?",
+      "aired": "2008-05-26"
+    },
+    {
+      "ep": 9,
+      "type": "manga_canon",
+      "title": "Legend of the Holy Sword – Kid and Black☆Star's Great Adventure?",
+      "aired": "2008-06-02"
+    },
+    {
+      "ep": 10,
+      "type": "manga_canon",
+      "title": "The Enchanted Sword Masamune – Break the Soul Possession: A Heart Sings in the Rain?",
+      "aired": "2008-06-09"
+    },
+    {
+      "ep": 11,
+      "type": "manga_canon",
+      "title": "Tsubaki, the Camellia Blossom – What Lies Beyond the Grief?",
+      "aired": "2008-06-16"
+    },
+    {
+      "ep": 12,
+      "type": "manga_canon",
+      "title": "Courage That Beats Out Fear – Maka Albarn's Great Resolution?",
+      "aired": "2008-06-23"
+    },
+    {
+      "ep": 13,
+      "type": "manga_canon",
+      "title": "The Man with the Magic Eye – Soul and Maka's Diverging Soul Wavelength?",
+      "aired": "2008-06-30"
+    },
+    {
+      "ep": 14,
+      "type": "manga_canon",
+      "title": "The Super Written Exam – Heart-Pounding, Reeling, and Restless. You're Kidding!?",
+      "aired": "2008-07-07"
+    },
+    {
+      "ep": 15,
+      "type": "manga_canon",
+      "title": "The Soul Eating Black Dragon – Scaredy-cat Liz and Her Merry Friends?",
+      "aired": "2008-07-14"
+    },
+    {
+      "ep": 16,
+      "type": "manga_canon",
+      "title": "Fierce Battle Aboard the Ghost Ship – The Hell inside My Head?",
+      "aired": "2008-07-21"
+    },
+    {
+      "ep": 17,
+      "type": "filler",
+      "title": "Legend of the Holy Sword 2 – Wanna Go Drinking, Gambling, and Playing?",
+      "aired": "2008-07-28"
+    },
+    {
+      "ep": 18,
+      "type": "manga_canon",
+      "title": "The Eve Party Nightmare – And so the Curtain Rises?",
+      "aired": "2008-08-04"
+    },
+    {
+      "ep": 19,
+      "type": "manga_canon",
+      "title": "The Underground Battle Commences – Break Through Medusa's Vector Arrow?",
+      "aired": "2008-08-11"
+    },
+    {
+      "ep": 20,
+      "type": "manga_canon",
+      "title": "The Black Blood Resonance Battle! – A Small Soul's Grand Struggle against Fear?",
+      "aired": "2008-08-18"
+    },
+    {
+      "ep": 21,
+      "type": "manga_canon",
+      "title": "May My Soul Reach You – A Dry Heart inside Unbearable Isolation?",
+      "aired": "2008-08-25"
+    },
+    {
+      "ep": 22,
+      "type": "manga_canon",
+      "title": "The Seal Shrine – The Immortal Man's Tricks?",
+      "aired": "2008-09-01"
+    },
+    {
+      "ep": 23,
+      "type": "manga_canon",
+      "title": "Dead or Alive – In the Rift between Revival and Dazzlement?",
+      "aired": "2008-09-08"
+    },
+    {
+      "ep": 24,
+      "type": "manga_canon",
+      "title": "The Battle of the Gods – Death City on the Verge of Collapse?",
+      "aired": "2008-09-15"
+    },
+    {
+      "ep": 25,
+      "type": "manga_canon",
+      "title": "The Death Scythes Convene – Stop Dad's Staff Reassignment!?",
+      "aired": "2008-09-22"
+    },
+    {
+      "ep": 26,
+      "type": "manga_canon",
+      "title": "The Exciting and Embarrassing Trial Enrollment! The DWMA New Lifestyle Support Fair Is Open?",
+      "aired": "2008-09-29"
+    },
+    {
+      "ep": 27,
+      "type": "manga_canon",
+      "title": "800 Years of Bloodlust – Advent of the Heretic Witch?",
+      "aired": "2008-10-06"
+    },
+    {
+      "ep": 28,
+      "type": "manga_canon",
+      "title": "The Sword God Rises – Does It Have a Sweet or Salty Taste?",
+      "aired": "2008-10-13"
+    },
+    {
+      "ep": 29,
+      "type": "manga_canon",
+      "title": "Medusa's Revival! A Spider and Snake's Fateful Reunion?",
+      "aired": "2008-10-20"
+    },
+    {
+      "ep": 30,
+      "type": "manga_canon",
+      "title": "The Red Hot Runaway Express – A Magic Tool Left Behind by the Great Wizard?",
+      "aired": "2008-10-27"
+    },
+    {
+      "ep": 31,
+      "type": "manga_canon",
+      "title": "Drying Happiness! Whose Tears Sparkle in the Moonlight?",
+      "aired": "2008-11-03"
+    },
+    {
+      "ep": 32,
+      "type": "manga_canon",
+      "title": "Legend of the Holy Sword 3 – The Academy Gang Leader's Tale?",
+      "aired": "2008-11-10"
+    },
+    {
+      "ep": 33,
+      "type": "manga_canon",
+      "title": "Resonance Link – Play the Melody of the Souls?",
+      "aired": "2008-11-17"
+    },
+    {
+      "ep": 34,
+      "type": "manga_canon",
+      "title": "The Battle for Brew – Clash: The DWMA vs. Arachnophobia?",
+      "aired": "2008-11-24"
+    },
+    {
+      "ep": 35,
+      "type": "manga_canon",
+      "title": "Mosquito's Storm! Ten Minutes to Fight in the World of the Past?",
+      "aired": "2008-12-01"
+    },
+    {
+      "ep": 36,
+      "type": "manga_canon",
+      "title": "Unleash the Seven's Resonance Link! A Recital of Destruction and Creation?",
+      "aired": "2008-12-08"
+    },
+    {
+      "ep": 37,
+      "type": "manga_canon",
+      "title": "The Detective's First Case – Kid Exposes the DWMA's Secret?",
+      "aired": "2008-12-15"
+    },
+    {
+      "ep": 38,
+      "type": "manga_canon",
+      "title": "Asura's Temptation – The Big Man's Uncontainable Irritation?",
+      "aired": "2008-12-22"
+    },
+    {
+      "ep": 39,
+      "type": "anime_canon",
+      "title": "Crona's Escape – Show Me Your Smile, Please?",
+      "aired": "2009-01-05"
+    },
+    {
+      "ep": 40,
+      "type": "anime_canon",
+      "title": "The Cards Are Cut – Medusa Surrenders to the DWMA?",
+      "aired": "2009-01-12"
+    },
+    {
+      "ep": 41,
+      "type": "anime_canon",
+      "title": "Twirl 'Round and 'Round – A New World in Which the Doc Dances?",
+      "aired": "2009-01-19"
+    },
+    {
+      "ep": 42,
+      "type": "anime_canon",
+      "title": "Charge Baba Yaga's Castle! Things Are Kind of Gloomy?",
+      "aired": "2009-01-26"
+    },
+    {
+      "ep": 43,
+      "type": "anime_canon",
+      "title": "The Last Magic Tool – Mission Impossible for Unarmed Kid?",
+      "aired": "2009-02-02"
+    },
+    {
+      "ep": 44,
+      "type": "anime_canon",
+      "title": "Weakling Crona's Determination – For You, for Always Being by My Side?",
+      "aired": "2009-02-09"
+    },
+    {
+      "ep": 45,
+      "type": "anime_canon",
+      "title": "Anti-magic Wavelength – Fierce Attack, the Anger-filled Demon Hunter?",
+      "aired": "2009-02-16"
+    },
+    {
+      "ep": 46,
+      "type": "anime_canon",
+      "title": "Warrior or Slaughterer? Showdown: Mifune vs. Black☆Star?",
+      "aired": "2009-02-23"
+    },
+    {
+      "ep": 47,
+      "type": "anime_canon",
+      "title": "The Miraculous Coffee Table Flip – Fly, Our Death City Robot?",
+      "aired": "2009-03-02"
+    },
+    {
+      "ep": 48,
+      "type": "anime_canon",
+      "title": "Lord Death Wields a Death Scythe – Just One Step from Utter Darkness?",
+      "aired": "2009-03-09"
+    },
+    {
+      "ep": 49,
+      "type": "anime_canon",
+      "title": "Asura Wakes – To the End of the World?",
+      "aired": "2009-03-16"
+    },
+    {
+      "ep": 50,
+      "type": "anime_canon",
+      "title": "Sink or Swim?! The Men Who Transcend the Gods?",
+      "aired": "2009-03-23"
+    },
+    {
+      "ep": 51,
+      "type": "anime_canon",
+      "title": "The Word Is Bravery!",
+      "aired": "2009-03-30"
+    }
+  ]
+}

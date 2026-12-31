@@ -1,0 +1,1876 @@
+{
+  "slug": "boruto-naruto-next-generations",
+  "title": "Boruto: Naruto Next Generations",
+  "sourceUrl": "https://www.animefillerlist.com/shows/boruto-naruto-next-generations",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 293,
+  "fillerCount": 28,
+  "fillerRanges": [
+    [
+      16,
+      17
+    ],
+    [
+      40,
+      41
+    ],
+    [
+      48,
+      50
+    ],
+    [
+      67,
+      69
+    ],
+    [
+      96,
+      97
+    ],
+    [
+      112,
+      119
+    ],
+    [
+      138,
+      140
+    ],
+    [
+      152,
+      154
+    ],
+    [
+      156,
+      156
+    ],
+    [
+      256,
+      256
+    ]
+  ],
+  "animeCanonRanges": [
+    [
+      2,
+      15
+    ],
+    [
+      25,
+      38
+    ],
+    [
+      42,
+      47
+    ],
+    [
+      51,
+      52
+    ],
+    [
+      60,
+      60
+    ],
+    [
+      70,
+      92
+    ],
+    [
+      98,
+      105
+    ],
+    [
+      120,
+      126
+    ],
+    [
+      128,
+      137
+    ],
+    [
+      141,
+      147
+    ],
+    [
+      155,
+      155
+    ],
+    [
+      158,
+      180
+    ],
+    [
+      190,
+      191
+    ],
+    [
+      209,
+      209
+    ],
+    [
+      221,
+      255
+    ],
+    [
+      257,
+      281
+    ]
+  ],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "mixed_canon_filler",
+      "title": "Boruto Uzumaki!",
+      "aired": "2017-04-05"
+    },
+    {
+      "ep": 2,
+      "type": "anime_canon",
+      "title": "The Hokage's Son!",
+      "aired": "2017-04-12"
+    },
+    {
+      "ep": 3,
+      "type": "anime_canon",
+      "title": "Metal Lee Goes Wild!",
+      "aired": "2017-04-19"
+    },
+    {
+      "ep": 4,
+      "type": "anime_canon",
+      "title": "A Ninjutsu Battle of the Sexes!",
+      "aired": "2017-04-26"
+    },
+    {
+      "ep": 5,
+      "type": "anime_canon",
+      "title": "The Mysterious Transfer Student!",
+      "aired": "2017-05-03"
+    },
+    {
+      "ep": 6,
+      "type": "anime_canon",
+      "title": "The Final Lesson!",
+      "aired": "2017-05-10"
+    },
+    {
+      "ep": 7,
+      "type": "anime_canon",
+      "title": "Love and Potato Chips!",
+      "aired": "2017-05-17"
+    },
+    {
+      "ep": 8,
+      "type": "anime_canon",
+      "title": "The Dream's Revelation",
+      "aired": "2017-05-24"
+    },
+    {
+      "ep": 9,
+      "type": "anime_canon",
+      "title": "Proof of Oneself",
+      "aired": "2017-05-31"
+    },
+    {
+      "ep": 10,
+      "type": "anime_canon",
+      "title": "The Ghost Incident: The Investigation Begins!",
+      "aired": "2017-06-07"
+    },
+    {
+      "ep": 11,
+      "type": "anime_canon",
+      "title": "The Shadow of the Mastermind",
+      "aired": "2017-06-14"
+    },
+    {
+      "ep": 12,
+      "type": "anime_canon",
+      "title": "Boruto and Mitsuki",
+      "aired": "2017-06-21"
+    },
+    {
+      "ep": 13,
+      "type": "anime_canon",
+      "title": "The Demon Beast Appears!",
+      "aired": "2017-06-28"
+    },
+    {
+      "ep": 14,
+      "type": "anime_canon",
+      "title": "The Path That Boruto Can See",
+      "aired": "2017-07-05"
+    },
+    {
+      "ep": 15,
+      "type": "anime_canon",
+      "title": "A New Path",
+      "aired": "2017-07-12"
+    },
+    {
+      "ep": 16,
+      "type": "filler",
+      "title": "Crisis: The Threat of Failing!",
+      "aired": "2017-07-19"
+    },
+    {
+      "ep": 17,
+      "type": "filler",
+      "title": "Run, Sarada!",
+      "aired": "2017-07-26"
+    },
+    {
+      "ep": 18,
+      "type": "mixed_canon_filler",
+      "title": "A Day in the Life of the Uzumaki Family",
+      "aired": "2017-08-02"
+    },
+    {
+      "ep": 19,
+      "type": "manga_canon",
+      "title": "Sarada Uchiha",
+      "aired": "2017-08-09"
+    },
+    {
+      "ep": 20,
+      "type": "manga_canon",
+      "title": "The Boy With the Sharingan",
+      "aired": "2017-08-16"
+    },
+    {
+      "ep": 21,
+      "type": "manga_canon",
+      "title": "Sasuke and Sarada",
+      "aired": "2017-08-23"
+    },
+    {
+      "ep": 22,
+      "type": "manga_canon",
+      "title": "Connected Feelings",
+      "aired": "2017-08-30"
+    },
+    {
+      "ep": 23,
+      "type": "manga_canon",
+      "title": "Bonds Come in All Shapes",
+      "aired": "2017-09-06"
+    },
+    {
+      "ep": 24,
+      "type": "mixed_canon_filler",
+      "title": "Boruto and Sarada",
+      "aired": "2017-09-13"
+    },
+    {
+      "ep": 25,
+      "type": "anime_canon",
+      "title": "The Turbulent Field Trip",
+      "aired": "2017-09-20"
+    },
+    {
+      "ep": 26,
+      "type": "anime_canon",
+      "title": "The Mizukage's Successor",
+      "aired": "2017-09-27"
+    },
+    {
+      "ep": 27,
+      "type": "anime_canon",
+      "title": "A Shinobi Bout of Friendship",
+      "aired": "2017-10-04"
+    },
+    {
+      "ep": 28,
+      "type": "anime_canon",
+      "title": "Declaration of War",
+      "aired": "2017-10-11"
+    },
+    {
+      "ep": 29,
+      "type": "anime_canon",
+      "title": "The New Seven Ninja Swordsmen!",
+      "aired": "2017-10-18"
+    },
+    {
+      "ep": 30,
+      "type": "anime_canon",
+      "title": "The Sharingan vs. the Lightning Blade, Kiba the Fang!",
+      "aired": "2017-10-25"
+    },
+    {
+      "ep": 31,
+      "type": "anime_canon",
+      "title": "Boruto and Kagura",
+      "aired": "2017-11-01"
+    },
+    {
+      "ep": 32,
+      "type": "anime_canon",
+      "title": "The Quest for Souvenirs",
+      "aired": "2017-11-08"
+    },
+    {
+      "ep": 33,
+      "type": "anime_canon",
+      "title": "The Super Beast Scroll Slump!",
+      "aired": "2017-11-15"
+    },
+    {
+      "ep": 34,
+      "type": "anime_canon",
+      "title": "The Night of the Shooting Stars",
+      "aired": "2017-11-22"
+    },
+    {
+      "ep": 35,
+      "type": "anime_canon",
+      "title": "The Parent Teacher Conference!",
+      "aired": "2017-11-29"
+    },
+    {
+      "ep": 36,
+      "type": "anime_canon",
+      "title": "The Graduation Exam Begins!",
+      "aired": "2017-12-06"
+    },
+    {
+      "ep": 37,
+      "type": "anime_canon",
+      "title": "A Shinobi's Resolve",
+      "aired": "2017-12-13"
+    },
+    {
+      "ep": 38,
+      "type": "anime_canon",
+      "title": "Formation of the Three-Man Squad?",
+      "aired": "2017-12-20"
+    },
+    {
+      "ep": 39,
+      "type": "manga_canon",
+      "title": "The Path Lit by the Full Moon",
+      "aired": "2017-12-27"
+    },
+    {
+      "ep": 40,
+      "type": "filler",
+      "title": "Team 7: The First Mission!",
+      "aired": "2018-01-10"
+    },
+    {
+      "ep": 41,
+      "type": "filler",
+      "title": "Strength in Unity",
+      "aired": "2018-01-17"
+    },
+    {
+      "ep": 42,
+      "type": "anime_canon",
+      "title": "A Ninja's Job",
+      "aired": "2018-01-24"
+    },
+    {
+      "ep": 43,
+      "type": "anime_canon",
+      "title": "The Byakuya Gang Surfaces!",
+      "aired": "2018-01-31"
+    },
+    {
+      "ep": 44,
+      "type": "anime_canon",
+      "title": "Shikadai’s Doubts",
+      "aired": "2018-02-07"
+    },
+    {
+      "ep": 45,
+      "type": "anime_canon",
+      "title": "Memories From the Day of Snow",
+      "aired": "2018-02-14"
+    },
+    {
+      "ep": 46,
+      "type": "anime_canon",
+      "title": "Go! The Crest of Night Strategy",
+      "aired": "2018-02-21"
+    },
+    {
+      "ep": 47,
+      "type": "anime_canon",
+      "title": "The Figure I Want To Be",
+      "aired": "2018-02-28"
+    },
+    {
+      "ep": 48,
+      "type": "filler",
+      "title": "The Genin Documentary!",
+      "aired": "2018-03-07"
+    },
+    {
+      "ep": 49,
+      "type": "filler",
+      "title": "Wasabi and Namida",
+      "aired": "2018-03-14"
+    },
+    {
+      "ep": 50,
+      "type": "filler",
+      "title": "The Chunin Exams: The Recommendation Meeting",
+      "aired": "2018-03-21"
+    },
+    {
+      "ep": 51,
+      "type": "anime_canon",
+      "title": "Boruto's Birthday",
+      "aired": "2018-03-28"
+    },
+    {
+      "ep": 52,
+      "type": "anime_canon",
+      "title": "Sasuke's Shadow",
+      "aired": "2018-04-04"
+    },
+    {
+      "ep": 53,
+      "type": "manga_canon",
+      "title": "Himawari's Birthday",
+      "aired": "2018-04-11"
+    },
+    {
+      "ep": 54,
+      "type": "manga_canon",
+      "title": "Sasuke and Boruto",
+      "aired": "2018-04-18"
+    },
+    {
+      "ep": 55,
+      "type": "manga_canon",
+      "title": "The Scientific Ninja Tool",
+      "aired": "2018-04-25"
+    },
+    {
+      "ep": 56,
+      "type": "manga_canon",
+      "title": "Rivals, Gather!",
+      "aired": "2018-05-03"
+    },
+    {
+      "ep": 57,
+      "type": "manga_canon",
+      "title": "The Reason I Can't Lose",
+      "aired": "2018-05-10"
+    },
+    {
+      "ep": 58,
+      "type": "manga_canon",
+      "title": "The Tournament Begins!",
+      "aired": "2018-05-17"
+    },
+    {
+      "ep": 59,
+      "type": "mixed_canon_filler",
+      "title": "Boruto vs. Shikadai",
+      "aired": "2018-05-24"
+    },
+    {
+      "ep": 60,
+      "type": "anime_canon",
+      "title": "The Hidden Leaf vs. the Hidden Sand",
+      "aired": "2018-05-31"
+    },
+    {
+      "ep": 61,
+      "type": "manga_canon",
+      "title": "The Iron Sand User: Shinki",
+      "aired": "2018-06-07"
+    },
+    {
+      "ep": 62,
+      "type": "manga_canon",
+      "title": "The Otsutsuki Invasion",
+      "aired": "2018-06-14"
+    },
+    {
+      "ep": 63,
+      "type": "manga_canon",
+      "title": "Sasuke's Secret Weapon",
+      "aired": "2018-06-28"
+    },
+    {
+      "ep": 64,
+      "type": "manga_canon",
+      "title": "Rescuing Naruto!",
+      "aired": "2018-07-05"
+    },
+    {
+      "ep": 65,
+      "type": "manga_canon",
+      "title": "Father and Child",
+      "aired": "2018-07-19"
+    },
+    {
+      "ep": 66,
+      "type": "manga_canon",
+      "title": "My Story!",
+      "aired": "2018-07-26"
+    },
+    {
+      "ep": 67,
+      "type": "filler",
+      "title": "Super Cho-Cho Butterfly Mode!",
+      "aired": "2018-08-02"
+    },
+    {
+      "ep": 68,
+      "type": "filler",
+      "title": "Super Cho-Cho Kiss Mode!",
+      "aired": "2018-08-09"
+    },
+    {
+      "ep": 69,
+      "type": "filler",
+      "title": "Super Cho-Cho Love Upheaval!",
+      "aired": "2018-08-16"
+    },
+    {
+      "ep": 70,
+      "type": "anime_canon",
+      "title": "The Other Side of Anxiety",
+      "aired": "2018-08-23"
+    },
+    {
+      "ep": 71,
+      "type": "anime_canon",
+      "title": "The Hardest Rock in the World",
+      "aired": "2018-08-30"
+    },
+    {
+      "ep": 72,
+      "type": "anime_canon",
+      "title": "Mitsuki’s Will",
+      "aired": "2018-09-06"
+    },
+    {
+      "ep": 73,
+      "type": "anime_canon",
+      "title": "The Other Side of the Moon",
+      "aired": "2018-09-13"
+    },
+    {
+      "ep": 74,
+      "type": "anime_canon",
+      "title": "The Enemy, Ino-Shika-Cho!",
+      "aired": "2018-09-20"
+    },
+    {
+      "ep": 75,
+      "type": "anime_canon",
+      "title": "The Trials of Ryuchi Cave",
+      "aired": "2018-09-20"
+    },
+    {
+      "ep": 76,
+      "type": "anime_canon",
+      "title": "Incurring Wrath",
+      "aired": "2018-10-07"
+    },
+    {
+      "ep": 77,
+      "type": "anime_canon",
+      "title": "A Fierce Enemy: Garaga’s Ferocious Attack!",
+      "aired": "2018-10-14"
+    },
+    {
+      "ep": 78,
+      "type": "anime_canon",
+      "title": "Everyone’s Motives",
+      "aired": "2018-10-21"
+    },
+    {
+      "ep": 79,
+      "type": "anime_canon",
+      "title": "Reunion With Mitsuki",
+      "aired": "2018-10-28"
+    },
+    {
+      "ep": 80,
+      "type": "anime_canon",
+      "title": "Mitsuki’s Friend",
+      "aired": "2018-11-04"
+    },
+    {
+      "ep": 81,
+      "type": "anime_canon",
+      "title": "Boruto's Wish",
+      "aired": "2018-11-11"
+    },
+    {
+      "ep": 82,
+      "type": "anime_canon",
+      "title": "Infiltrating the Hidden Stone Village",
+      "aired": "2018-11-18"
+    },
+    {
+      "ep": 83,
+      "type": "anime_canon",
+      "title": "Ohnoki’s Justice",
+      "aired": "2018-11-25"
+    },
+    {
+      "ep": 84,
+      "type": "anime_canon",
+      "title": "Ohnoki's Thoughts, Ku's Thoughts",
+      "aired": "2018-12-02"
+    },
+    {
+      "ep": 85,
+      "type": "anime_canon",
+      "title": "The Heart Stone",
+      "aired": "2018-12-09"
+    },
+    {
+      "ep": 86,
+      "type": "anime_canon",
+      "title": "Kozuchi's Will",
+      "aired": "2018-12-16"
+    },
+    {
+      "ep": 87,
+      "type": "anime_canon",
+      "title": "The Sensation of Living",
+      "aired": "2018-12-23"
+    },
+    {
+      "ep": 88,
+      "type": "anime_canon",
+      "title": "Clash: Kokuyou!",
+      "aired": "2019-01-06"
+    },
+    {
+      "ep": 89,
+      "type": "anime_canon",
+      "title": "A Piercing Heart",
+      "aired": "2019-01-13"
+    },
+    {
+      "ep": 90,
+      "type": "anime_canon",
+      "title": "Mitsuki and Sekiei",
+      "aired": "2019-01-20"
+    },
+    {
+      "ep": 91,
+      "type": "anime_canon",
+      "title": "Ohnoki's Will",
+      "aired": "2019-01-27"
+    },
+    {
+      "ep": 92,
+      "type": "anime_canon",
+      "title": "A New Ordinary",
+      "aired": "2019-02-03"
+    },
+    {
+      "ep": 93,
+      "type": "mixed_canon_filler",
+      "title": "Family Day",
+      "aired": "2019-02-10"
+    },
+    {
+      "ep": 94,
+      "type": "mixed_canon_filler",
+      "title": "A Heaping Helping! The Eating Contest!",
+      "aired": "2019-02-17"
+    },
+    {
+      "ep": 95,
+      "type": "mixed_canon_filler",
+      "title": "Tactics for Getting Along With Your Daughter",
+      "aired": "2019-02-24"
+    },
+    {
+      "ep": 96,
+      "type": "filler",
+      "title": "Blood, Sweat and Namida",
+      "aired": "2019-03-03"
+    },
+    {
+      "ep": 97,
+      "type": "filler",
+      "title": "Shikadai's Decision",
+      "aired": "2019-03-10"
+    },
+    {
+      "ep": 98,
+      "type": "anime_canon",
+      "title": "The Cursed Forest",
+      "aired": "2019-03-17"
+    },
+    {
+      "ep": 99,
+      "type": "anime_canon",
+      "title": "Jugo and the Curse Mark",
+      "aired": "2019-03-24"
+    },
+    {
+      "ep": 100,
+      "type": "anime_canon",
+      "title": "The Predestined Path",
+      "aired": "2019-03-31"
+    },
+    {
+      "ep": 101,
+      "type": "anime_canon",
+      "title": "Jugo’s Reinforcements",
+      "aired": "2019-04-07"
+    },
+    {
+      "ep": 102,
+      "type": "anime_canon",
+      "title": "Melee!",
+      "aired": "2019-04-14"
+    },
+    {
+      "ep": 103,
+      "type": "anime_canon",
+      "title": "Migration Season",
+      "aired": "2019-04-21"
+    },
+    {
+      "ep": 104,
+      "type": "anime_canon",
+      "title": "The Little Roommate",
+      "aired": "2019-04-28"
+    },
+    {
+      "ep": 105,
+      "type": "anime_canon",
+      "title": "A Wound on the Heart",
+      "aired": "2019-05-05"
+    },
+    {
+      "ep": 106,
+      "type": "manga_canon",
+      "title": "The Steam Ninja Scrolls: The S-Rank Mission!",
+      "aired": "2019-05-12"
+    },
+    {
+      "ep": 107,
+      "type": "manga_canon",
+      "title": "The Steam Ninja Scrolls: The Dog and Cat War!",
+      "aired": "2019-05-19"
+    },
+    {
+      "ep": 108,
+      "type": "manga_canon",
+      "title": "The Steam Ninja Scrolls: The Haunted Inn!",
+      "aired": "2019-05-26"
+    },
+    {
+      "ep": 109,
+      "type": "manga_canon",
+      "title": "The Steam Ninja Scrolls: Potato Chips and the Giant Boulder!",
+      "aired": "2019-06-02"
+    },
+    {
+      "ep": 110,
+      "type": "manga_canon",
+      "title": "The Steam Ninja Scrolls: The Resurrection Hot Springs!",
+      "aired": "2019-06-09"
+    },
+    {
+      "ep": 111,
+      "type": "manga_canon",
+      "title": "The Steam Ninja Scrolls: Mirai's King!",
+      "aired": "2019-06-16"
+    },
+    {
+      "ep": 112,
+      "type": "filler",
+      "title": "The Chunin Selection Conference",
+      "aired": "2019-06-23"
+    },
+    {
+      "ep": 113,
+      "type": "filler",
+      "title": "The Qualities of a Captain",
+      "aired": "2019-06-30"
+    },
+    {
+      "ep": 114,
+      "type": "filler",
+      "title": "X Cards Proxy War!",
+      "aired": "2019-07-07"
+    },
+    {
+      "ep": 115,
+      "type": "filler",
+      "title": "Team 25",
+      "aired": "2019-07-14"
+    },
+    {
+      "ep": 116,
+      "type": "filler",
+      "title": "Konohamaru and Remon",
+      "aired": "2019-07-21"
+    },
+    {
+      "ep": 117,
+      "type": "filler",
+      "title": "Remon’s Secret",
+      "aired": "2019-07-28"
+    },
+    {
+      "ep": 118,
+      "type": "filler",
+      "title": "Something That Steals Memories",
+      "aired": "2019-08-04"
+    },
+    {
+      "ep": 119,
+      "type": "filler",
+      "title": "Konohamaru’s Ninja Way",
+      "aired": "2019-08-11"
+    },
+    {
+      "ep": 120,
+      "type": "anime_canon",
+      "title": "With Sasuke as the Goal",
+      "aired": "2019-08-18"
+    },
+    {
+      "ep": 121,
+      "type": "anime_canon",
+      "title": "The Entrusted Mission: Protect the One Tails!",
+      "aired": "2019-08-25"
+    },
+    {
+      "ep": 122,
+      "type": "anime_canon",
+      "title": "The Puppet Battle!",
+      "aired": "2019-09-01"
+    },
+    {
+      "ep": 123,
+      "type": "anime_canon",
+      "title": "Urashiki Returns",
+      "aired": "2019-09-08"
+    },
+    {
+      "ep": 124,
+      "type": "anime_canon",
+      "title": "Decision Time",
+      "aired": "2019-09-15"
+    },
+    {
+      "ep": 125,
+      "type": "anime_canon",
+      "title": "Boruto and Shinki",
+      "aired": "2019-09-22"
+    },
+    {
+      "ep": 126,
+      "type": "anime_canon",
+      "title": "Shukaku's Trick",
+      "aired": "2019-09-29"
+    },
+    {
+      "ep": 127,
+      "type": "mixed_canon_filler",
+      "title": "Make-Out Tactics",
+      "aired": "2019-10-06"
+    },
+    {
+      "ep": 128,
+      "type": "anime_canon",
+      "title": "Urashiki’s Target",
+      "aired": "2019-10-13"
+    },
+    {
+      "ep": 129,
+      "type": "anime_canon",
+      "title": "The Village Hidden in the Leaves",
+      "aired": "2019-10-20"
+    },
+    {
+      "ep": 130,
+      "type": "anime_canon",
+      "title": "Genin, Assemble!",
+      "aired": "2019-10-27"
+    },
+    {
+      "ep": 131,
+      "type": "anime_canon",
+      "title": "The Power of the Nine Tails",
+      "aired": "2019-11-03"
+    },
+    {
+      "ep": 132,
+      "type": "anime_canon",
+      "title": "Jiraiya's Assignment",
+      "aired": "2019-11-10"
+    },
+    {
+      "ep": 133,
+      "type": "anime_canon",
+      "title": "A Village Without Sasuke",
+      "aired": "2019-11-24"
+    },
+    {
+      "ep": 134,
+      "type": "anime_canon",
+      "title": "The Power To See the Future",
+      "aired": "2019-12-01"
+    },
+    {
+      "ep": 135,
+      "type": "anime_canon",
+      "title": "The Last Battle, Urashiki",
+      "aired": "2019-12-08"
+    },
+    {
+      "ep": 136,
+      "type": "anime_canon",
+      "title": "Crossing Time!",
+      "aired": "2019-12-15"
+    },
+    {
+      "ep": 137,
+      "type": "anime_canon",
+      "title": "The Samurai Exchange Student",
+      "aired": "2019-12-22"
+    },
+    {
+      "ep": 138,
+      "type": "filler",
+      "title": "Hiashi's Birthday",
+      "aired": "2019-12-29"
+    },
+    {
+      "ep": 139,
+      "type": "filler",
+      "title": "The Terror! Enko Onikuma",
+      "aired": "2020-01-12"
+    },
+    {
+      "ep": 140,
+      "type": "filler",
+      "title": "The Mind Transfer Jutsu That Lost to Potato Chips",
+      "aired": "2020-01-19"
+    },
+    {
+      "ep": 141,
+      "type": "anime_canon",
+      "title": "The Shinobi Prison: Hozuki Castle",
+      "aired": "2020-01-26"
+    },
+    {
+      "ep": 142,
+      "type": "anime_canon",
+      "title": "A Test of Willpower",
+      "aired": "2020-02-02"
+    },
+    {
+      "ep": 143,
+      "type": "anime_canon",
+      "title": "The Criminal Targeting Kokuri",
+      "aired": "2020-02-09"
+    },
+    {
+      "ep": 144,
+      "type": "anime_canon",
+      "title": "Kokuri's Secret",
+      "aired": "2020-02-16"
+    },
+    {
+      "ep": 145,
+      "type": "anime_canon",
+      "title": "Breaking Out of Hozuki Castle",
+      "aired": "2020-02-23"
+    },
+    {
+      "ep": 146,
+      "type": "anime_canon",
+      "title": "Executing the Prison Break!",
+      "aired": "2020-03-01"
+    },
+    {
+      "ep": 147,
+      "type": "anime_canon",
+      "title": "The Fateful Moonlit Battle",
+      "aired": "2020-03-08"
+    },
+    {
+      "ep": 148,
+      "type": "manga_canon",
+      "title": "A New Mission!!",
+      "aired": "2020-03-15"
+    },
+    {
+      "ep": 149,
+      "type": "manga_canon",
+      "title": "Friends!!",
+      "aired": "2020-03-22"
+    },
+    {
+      "ep": 150,
+      "type": "manga_canon",
+      "title": "The Value of a Hidden Ace",
+      "aired": "2020-03-29"
+    },
+    {
+      "ep": 151,
+      "type": "manga_canon",
+      "title": "Boruto and Tento",
+      "aired": "2020-04-05"
+    },
+    {
+      "ep": 152,
+      "type": "filler",
+      "title": "Developing One's Medical Ninjutsu",
+      "aired": "2020-04-12"
+    },
+    {
+      "ep": 153,
+      "type": "filler",
+      "title": "Harmony in Gold",
+      "aired": "2020-04-19"
+    },
+    {
+      "ep": 154,
+      "type": "filler",
+      "title": "Himawari's Ninja Trial Session",
+      "aired": "2020-04-26"
+    },
+    {
+      "ep": 155,
+      "type": "anime_canon",
+      "title": "Mitsuki's Rainy Day",
+      "aired": "2020-07-05"
+    },
+    {
+      "ep": 156,
+      "type": "filler",
+      "title": "I Can't Stay in My Slim Form",
+      "aired": "2020-07-12"
+    },
+    {
+      "ep": 157,
+      "type": "mixed_canon_filler",
+      "title": "Kara's Footprints",
+      "aired": "2020-07-19"
+    },
+    {
+      "ep": 158,
+      "type": "anime_canon",
+      "title": "The Man Who Disappeared",
+      "aired": "2020-07-26"
+    },
+    {
+      "ep": 159,
+      "type": "anime_canon",
+      "title": "The Hashirama Cell",
+      "aired": "2020-08-02"
+    },
+    {
+      "ep": 160,
+      "type": "anime_canon",
+      "title": "To the Land of Silence",
+      "aired": "2020-08-09"
+    },
+    {
+      "ep": 161,
+      "type": "anime_canon",
+      "title": "The Castle of Nightmares",
+      "aired": "2020-08-16"
+    },
+    {
+      "ep": 162,
+      "type": "anime_canon",
+      "title": "Escaping the Tightening Net",
+      "aired": "2020-08-23"
+    },
+    {
+      "ep": 163,
+      "type": "anime_canon",
+      "title": "The Pursuers",
+      "aired": "2020-08-30"
+    },
+    {
+      "ep": 164,
+      "type": "anime_canon",
+      "title": "The Forbidden Jutsu of Death",
+      "aired": "2020-09-06"
+    },
+    {
+      "ep": 165,
+      "type": "anime_canon",
+      "title": "The Quadruplets' Duty",
+      "aired": "2020-09-13"
+    },
+    {
+      "ep": 166,
+      "type": "anime_canon",
+      "title": "Death Match",
+      "aired": "2020-09-20"
+    },
+    {
+      "ep": 167,
+      "type": "anime_canon",
+      "title": "Their Decision",
+      "aired": "2020-09-27"
+    },
+    {
+      "ep": 168,
+      "type": "anime_canon",
+      "title": "Training Begins!",
+      "aired": "2020-10-04"
+    },
+    {
+      "ep": 169,
+      "type": "anime_canon",
+      "title": "A Joint Mission With the Sand",
+      "aired": "2020-10-11"
+    },
+    {
+      "ep": 170,
+      "type": "anime_canon",
+      "title": "A New Rasengan",
+      "aired": "2020-10-18"
+    },
+    {
+      "ep": 171,
+      "type": "anime_canon",
+      "title": "The Results of Training",
+      "aired": "2020-10-25"
+    },
+    {
+      "ep": 172,
+      "type": "anime_canon",
+      "title": "A Signature of Fear",
+      "aired": "2020-11-01"
+    },
+    {
+      "ep": 173,
+      "type": "anime_canon",
+      "title": "The Secret Behind the Underground Room",
+      "aired": "2020-11-08"
+    },
+    {
+      "ep": 174,
+      "type": "anime_canon",
+      "title": "The Revival of the Divine Tree",
+      "aired": "2020-11-15"
+    },
+    {
+      "ep": 175,
+      "type": "anime_canon",
+      "title": "Beyond the Limits!",
+      "aired": "2020-11-22"
+    },
+    {
+      "ep": 176,
+      "type": "anime_canon",
+      "title": "Blockade the A-Un Gate!",
+      "aired": "2020-11-29"
+    },
+    {
+      "ep": 177,
+      "type": "anime_canon",
+      "title": "The Iron Wall's Sensing System",
+      "aired": "2020-12-06"
+    },
+    {
+      "ep": 178,
+      "type": "anime_canon",
+      "title": "Our Fathers' Example",
+      "aired": "2020-12-13"
+    },
+    {
+      "ep": 179,
+      "type": "anime_canon",
+      "title": "Victor's Scheme",
+      "aired": "2020-12-20"
+    },
+    {
+      "ep": 180,
+      "type": "anime_canon",
+      "title": "The Assassin, Mugino",
+      "aired": "2020-12-27"
+    },
+    {
+      "ep": 181,
+      "type": "manga_canon",
+      "title": "The Vessel",
+      "aired": "2021-01-10"
+    },
+    {
+      "ep": 182,
+      "type": "manga_canon",
+      "title": "Ao",
+      "aired": "2021-01-17"
+    },
+    {
+      "ep": 183,
+      "type": "manga_canon",
+      "title": "The Hand",
+      "aired": "2021-01-24"
+    },
+    {
+      "ep": 184,
+      "type": "manga_canon",
+      "title": "Puppets",
+      "aired": "2021-01-31"
+    },
+    {
+      "ep": 185,
+      "type": "manga_canon",
+      "title": "Tools",
+      "aired": "2021-02-07"
+    },
+    {
+      "ep": 186,
+      "type": "manga_canon",
+      "title": "How You Use It",
+      "aired": "2021-02-14"
+    },
+    {
+      "ep": 187,
+      "type": "manga_canon",
+      "title": "Karma",
+      "aired": "2021-02-21"
+    },
+    {
+      "ep": 188,
+      "type": "manga_canon",
+      "title": "Awakening",
+      "aired": "2021-02-28"
+    },
+    {
+      "ep": 189,
+      "type": "manga_canon",
+      "title": "Resonance",
+      "aired": "2021-03-07"
+    },
+    {
+      "ep": 190,
+      "type": "anime_canon",
+      "title": "Escape",
+      "aired": "2021-03-14"
+    },
+    {
+      "ep": 191,
+      "type": "anime_canon",
+      "title": "Stray Dog",
+      "aired": "2021-03-21"
+    },
+    {
+      "ep": 192,
+      "type": "mixed_canon_filler",
+      "title": "The Past",
+      "aired": "2021-03-28"
+    },
+    {
+      "ep": 193,
+      "type": "manga_canon",
+      "title": "Coexistence",
+      "aired": "2021-04-04"
+    },
+    {
+      "ep": 194,
+      "type": "manga_canon",
+      "title": "The Uzumaki Household",
+      "aired": "2021-04-11"
+    },
+    {
+      "ep": 195,
+      "type": "manga_canon",
+      "title": "A Vase",
+      "aired": "2021-04-18"
+    },
+    {
+      "ep": 196,
+      "type": "manga_canon",
+      "title": "A Binding Force",
+      "aired": "2021-04-25"
+    },
+    {
+      "ep": 197,
+      "type": "manga_canon",
+      "title": "Delta",
+      "aired": "2021-05-02"
+    },
+    {
+      "ep": 198,
+      "type": "manga_canon",
+      "title": "Monsters",
+      "aired": "2021-05-09"
+    },
+    {
+      "ep": 199,
+      "type": "manga_canon",
+      "title": "Overload",
+      "aired": "2021-05-16"
+    },
+    {
+      "ep": 200,
+      "type": "manga_canon",
+      "title": "Becoming a Student",
+      "aired": "2021-05-23"
+    },
+    {
+      "ep": 201,
+      "type": "manga_canon",
+      "title": "Empty Tears",
+      "aired": "2021-05-30"
+    },
+    {
+      "ep": 202,
+      "type": "manga_canon",
+      "title": "The Cult",
+      "aired": "2021-06-06"
+    },
+    {
+      "ep": 203,
+      "type": "manga_canon",
+      "title": "Suprise Attack!",
+      "aired": "2021-06-13"
+    },
+    {
+      "ep": 204,
+      "type": "manga_canon",
+      "title": "He's Bad News",
+      "aired": "2021-06-20"
+    },
+    {
+      "ep": 205,
+      "type": "manga_canon",
+      "title": "Proof",
+      "aired": "2021-06-27"
+    },
+    {
+      "ep": 206,
+      "type": "manga_canon",
+      "title": "The New Team Seven",
+      "aired": "2021-07-04"
+    },
+    {
+      "ep": 207,
+      "type": "manga_canon",
+      "title": "Regeneration",
+      "aired": "2021-07-11"
+    },
+    {
+      "ep": 208,
+      "type": "manga_canon",
+      "title": "Momoshiki's Manifestation",
+      "aired": "2021-07-18"
+    },
+    {
+      "ep": 209,
+      "type": "anime_canon",
+      "title": "The Outcast",
+      "aired": "2021-08-01"
+    },
+    {
+      "ep": 210,
+      "type": "mixed_canon_filler",
+      "title": "Clues to Kara",
+      "aired": "2021-08-08"
+    },
+    {
+      "ep": 211,
+      "type": "mixed_canon_filler",
+      "title": "The Chase",
+      "aired": "2021-08-15"
+    },
+    {
+      "ep": 212,
+      "type": "manga_canon",
+      "title": "Amado's Defection",
+      "aired": "2021-08-22"
+    },
+    {
+      "ep": 213,
+      "type": "manga_canon",
+      "title": "True Identity",
+      "aired": "2021-08-29"
+    },
+    {
+      "ep": 214,
+      "type": "manga_canon",
+      "title": "Predestined Fate",
+      "aired": "2021-09-05"
+    },
+    {
+      "ep": 215,
+      "type": "manga_canon",
+      "title": "Prepared",
+      "aired": "2021-09-12"
+    },
+    {
+      "ep": 216,
+      "type": "manga_canon",
+      "title": "Sacrifice",
+      "aired": "2021-09-19"
+    },
+    {
+      "ep": 217,
+      "type": "manga_canon",
+      "title": "Decision",
+      "aired": "2021-09-26"
+    },
+    {
+      "ep": 218,
+      "type": "manga_canon",
+      "title": "Partner",
+      "aired": "2021-10-03"
+    },
+    {
+      "ep": 219,
+      "type": "manga_canon",
+      "title": "Return",
+      "aired": "2021-10-10"
+    },
+    {
+      "ep": 220,
+      "type": "manga_canon",
+      "title": "Remaining Time",
+      "aired": "2021-10-17"
+    },
+    {
+      "ep": 221,
+      "type": "anime_canon",
+      "title": "The Chunin Exams Resume",
+      "aired": "2021-10-24"
+    },
+    {
+      "ep": 222,
+      "type": "anime_canon",
+      "title": "The Night Before the Final Round",
+      "aired": "2021-10-31"
+    },
+    {
+      "ep": 223,
+      "type": "anime_canon",
+      "title": "Inojin vs. Houki",
+      "aired": "2021-11-07"
+    },
+    {
+      "ep": 224,
+      "type": "anime_canon",
+      "title": "The Legend of the Monster Cat",
+      "aired": "2021-11-14"
+    },
+    {
+      "ep": 225,
+      "type": "anime_canon",
+      "title": "Showdown Between Best Friends",
+      "aired": "2021-11-21"
+    },
+    {
+      "ep": 226,
+      "type": "anime_canon",
+      "title": "Samurai vs. Science",
+      "aired": "2021-11-28"
+    },
+    {
+      "ep": 227,
+      "type": "anime_canon",
+      "title": "Team 7's Last Mission?!",
+      "aired": "2021-12-05"
+    },
+    {
+      "ep": 228,
+      "type": "anime_canon",
+      "title": "Kawaki's Path To Becoming a Ninja",
+      "aired": "2021-12-12"
+    },
+    {
+      "ep": 229,
+      "type": "anime_canon",
+      "title": "Breach of Orders",
+      "aired": "2021-12-19"
+    },
+    {
+      "ep": 230,
+      "type": "anime_canon",
+      "title": "A Wish",
+      "aired": "2021-12-26"
+    },
+    {
+      "ep": 231,
+      "type": "anime_canon",
+      "title": "The Rusty Sword",
+      "aired": "2022-01-09"
+    },
+    {
+      "ep": 232,
+      "type": "anime_canon",
+      "title": "Captain Denki's First Mission",
+      "aired": "2022-01-16"
+    },
+    {
+      "ep": 233,
+      "type": "anime_canon",
+      "title": "The New Team 7 Jumps Into Action",
+      "aired": "2022-01-23"
+    },
+    {
+      "ep": 234,
+      "type": "anime_canon",
+      "title": "The Unleashed Villian",
+      "aired": "2022-01-30"
+    },
+    {
+      "ep": 235,
+      "type": "anime_canon",
+      "title": "Infiltrating Dotou Island",
+      "aired": "2022-02-06"
+    },
+    {
+      "ep": 236,
+      "type": "anime_canon",
+      "title": "Cut and Run",
+      "aired": "2022-02-13"
+    },
+    {
+      "ep": 237,
+      "type": "anime_canon",
+      "title": "The Mobile Fortress",
+      "aired": "2022-02-20"
+    },
+    {
+      "ep": 238,
+      "type": "anime_canon",
+      "title": "A Killer on the Ship",
+      "aired": "2022-02-27"
+    },
+    {
+      "ep": 239,
+      "type": "anime_canon",
+      "title": "The Boy From the Isle of Shipbuilders",
+      "aired": "2022-03-06"
+    },
+    {
+      "ep": 240,
+      "type": "anime_canon",
+      "title": "Ikada's Dream",
+      "aired": "2022-03-13"
+    },
+    {
+      "ep": 241,
+      "type": "anime_canon",
+      "title": "Ikada's Secret",
+      "aired": "2022-03-20"
+    },
+    {
+      "ep": 242,
+      "type": "anime_canon",
+      "title": "Seiren",
+      "aired": "2022-03-27"
+    },
+    {
+      "ep": 243,
+      "type": "anime_canon",
+      "title": "Where I Belong",
+      "aired": "2022-04-03"
+    },
+    {
+      "ep": 244,
+      "type": "anime_canon",
+      "title": "Rift",
+      "aired": "2022-04-10"
+    },
+    {
+      "ep": 245,
+      "type": "anime_canon",
+      "title": "Funamushi's Tenacity",
+      "aired": "2022-04-17"
+    },
+    {
+      "ep": 246,
+      "type": "anime_canon",
+      "title": "A Heavy Loss",
+      "aired": "2022-04-24"
+    },
+    {
+      "ep": 247,
+      "type": "anime_canon",
+      "title": "For Kagura",
+      "aired": "2022-05-01"
+    },
+    {
+      "ep": 248,
+      "type": "anime_canon",
+      "title": "Another Fierce Battle",
+      "aired": "2022-05-08"
+    },
+    {
+      "ep": 249,
+      "type": "anime_canon",
+      "title": "Burgeoning Hatred",
+      "aired": "2022-05-15"
+    },
+    {
+      "ep": 250,
+      "type": "anime_canon",
+      "title": "The Blood of the Funato",
+      "aired": "2022-05-22"
+    },
+    {
+      "ep": 251,
+      "type": "anime_canon",
+      "title": "Their Resolve",
+      "aired": "2022-05-29"
+    },
+    {
+      "ep": 252,
+      "type": "anime_canon",
+      "title": "The Desire to Believe",
+      "aired": "2022-06-05"
+    },
+    {
+      "ep": 253,
+      "type": "anime_canon",
+      "title": "Conflicting Feelings",
+      "aired": "2022-06-12"
+    },
+    {
+      "ep": 254,
+      "type": "anime_canon",
+      "title": "The Spiral of Revenge",
+      "aired": "2022-06-19"
+    },
+    {
+      "ep": 255,
+      "type": "anime_canon",
+      "title": "A Tricky Assignment",
+      "aired": "2022-06-26"
+    },
+    {
+      "ep": 256,
+      "type": "filler",
+      "title": "The Ultimate Recipe",
+      "aired": "2022-07-03"
+    },
+    {
+      "ep": 257,
+      "type": "anime_canon",
+      "title": "Konohamaru Becomes the Hokage?!",
+      "aired": "2022-07-10"
+    },
+    {
+      "ep": 258,
+      "type": "anime_canon",
+      "title": "The Uzumaki Family's Hot Springs Vacation",
+      "aired": "2022-07-17"
+    },
+    {
+      "ep": 259,
+      "type": "anime_canon",
+      "title": "A Wound That Never Heals",
+      "aired": "2022-07-24"
+    },
+    {
+      "ep": 260,
+      "type": "anime_canon",
+      "title": "Fireworks of Love",
+      "aired": "2022-07-31"
+    },
+    {
+      "ep": 261,
+      "type": "anime_canon",
+      "title": "Kawaki Enters the Ninja Academy!",
+      "aired": "2022-08-07"
+    },
+    {
+      "ep": 262,
+      "type": "anime_canon",
+      "title": "The Princess’ Tea Party",
+      "aired": "2022-08-14"
+    },
+    {
+      "ep": 263,
+      "type": "anime_canon",
+      "title": "Bloom, Hana! The Teacher's Gifts",
+      "aired": "2022-08-21"
+    },
+    {
+      "ep": 264,
+      "type": "anime_canon",
+      "title": "The Seven Mysteries Investigative Team Forms!",
+      "aired": "2022-08-28"
+    },
+    {
+      "ep": 265,
+      "type": "anime_canon",
+      "title": "Team Rivalry: Practical Skills Training!",
+      "aired": "2022-09-04"
+    },
+    {
+      "ep": 266,
+      "type": "anime_canon",
+      "title": "Himawari Kidnapped!",
+      "aired": "2022-09-11"
+    },
+    {
+      "ep": 267,
+      "type": "anime_canon",
+      "title": "Kawaki's Cover Blown?!",
+      "aired": "2022-09-18"
+    },
+    {
+      "ep": 268,
+      "type": "anime_canon",
+      "title": "Target: The School Festival",
+      "aired": "2022-09-25"
+    },
+    {
+      "ep": 269,
+      "type": "anime_canon",
+      "title": "The Sneaking Shadow",
+      "aired": "2022-10-02"
+    },
+    {
+      "ep": 270,
+      "type": "anime_canon",
+      "title": "Two Sides of the Same Coin",
+      "aired": "2022-10-09"
+    },
+    {
+      "ep": 271,
+      "type": "anime_canon",
+      "title": "The Island of Treachery",
+      "aired": "2022-10-16"
+    },
+    {
+      "ep": 272,
+      "type": "anime_canon",
+      "title": "Students Unite!",
+      "aired": "2022-10-23"
+    },
+    {
+      "ep": 273,
+      "type": "anime_canon",
+      "title": "Farewell, Academy!",
+      "aired": "2022-10-30"
+    },
+    {
+      "ep": 274,
+      "type": "anime_canon",
+      "title": "A Flightless Hawk",
+      "aired": "2022-11-06"
+    },
+    {
+      "ep": 275,
+      "type": "anime_canon",
+      "title": "Into the Sky Again",
+      "aired": "2022-11-13"
+    },
+    {
+      "ep": 276,
+      "type": "anime_canon",
+      "title": "Welcome to the Maze",
+      "aired": "2022-11-20"
+    },
+    {
+      "ep": 277,
+      "type": "anime_canon",
+      "title": "Disappearing Lives",
+      "aired": "2022-11-27"
+    },
+    {
+      "ep": 278,
+      "type": "anime_canon",
+      "title": "Musical Chairs",
+      "aired": "2022-12-04"
+    },
+    {
+      "ep": 279,
+      "type": "anime_canon",
+      "title": "The Obstacle: Seven",
+      "aired": "2022-12-11"
+    },
+    {
+      "ep": 280,
+      "type": "anime_canon",
+      "title": "Breakthrough",
+      "aired": "2022-12-18"
+    },
+    {
+      "ep": 281,
+      "type": "anime_canon",
+      "title": "The Eighth Truth",
+      "aired": "2022-12-25"
+    },
+    {
+      "ep": 282,
+      "type": "manga_canon",
+      "title": "Sasuke's Story: Infiltration",
+      "aired": "2023-01-08"
+    },
+    {
+      "ep": 283,
+      "type": "manga_canon",
+      "title": "Sasuke's Story: Star Lines",
+      "aired": "2023-01-15"
+    },
+    {
+      "ep": 284,
+      "type": "manga_canon",
+      "title": "Sasuke's Story: The Secret in the Cellar",
+      "aired": "2023-01-22"
+    },
+    {
+      "ep": 285,
+      "type": "manga_canon",
+      "title": "Sasuke's Story: The Sky That Fell to the Earth",
+      "aired": "2023-01-29"
+    },
+    {
+      "ep": 286,
+      "type": "manga_canon",
+      "title": "Sasuke's Story: The Ring",
+      "aired": "2023-02-05"
+    },
+    {
+      "ep": 287,
+      "type": "manga_canon",
+      "title": "Claw Marks",
+      "aired": "2023-02-12"
+    },
+    {
+      "ep": 288,
+      "type": "manga_canon",
+      "title": "Captives",
+      "aired": "2023-02-19"
+    },
+    {
+      "ep": 289,
+      "type": "manga_canon",
+      "title": "Qualification",
+      "aired": "2023-02-26"
+    },
+    {
+      "ep": 290,
+      "type": "manga_canon",
+      "title": "Presence",
+      "aired": "2023-03-05"
+    },
+    {
+      "ep": 291,
+      "type": "manga_canon",
+      "title": "Control",
+      "aired": "2023-03-12"
+    },
+    {
+      "ep": 292,
+      "type": "manga_canon",
+      "title": "Hunger",
+      "aired": "2023-03-19"
+    },
+    {
+      "ep": 293,
+      "type": "manga_canon",
+      "title": "Farewell",
+      "aired": "2023-03-26"
+    }
+  ]
+}

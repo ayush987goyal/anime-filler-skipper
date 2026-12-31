@@ -1,0 +1,852 @@
+{
+  "slug": "dragon-ball-super",
+  "title": "Dragon Ball Super",
+  "sourceUrl": "https://www.animefillerlist.com/shows/dragon-ball-super",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 131,
+  "fillerCount": 14,
+  "fillerRanges": [
+    [
+      4,
+      4
+    ],
+    [
+      15,
+      15
+    ],
+    [
+      42,
+      46
+    ],
+    [
+      68,
+      70
+    ],
+    [
+      73,
+      76
+    ]
+  ],
+  "animeCanonRanges": [
+    [
+      16,
+      17
+    ],
+    [
+      22,
+      22
+    ],
+    [
+      50,
+      50
+    ],
+    [
+      52,
+      52
+    ],
+    [
+      71,
+      72
+    ],
+    [
+      78,
+      81
+    ],
+    [
+      90,
+      91
+    ],
+    [
+      94,
+      95
+    ]
+  ],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "mixed_canon_filler",
+      "title": "The Peace Reward - Who Will Get the 100 Million Zeni?",
+      "aired": "2015-07-05"
+    },
+    {
+      "ep": 2,
+      "type": "mixed_canon_filler",
+      "title": "To the Promised Resort! Vegeta Goes on a Family Trip!?",
+      "aired": "2015-07-12"
+    },
+    {
+      "ep": 3,
+      "type": "manga_canon",
+      "title": "Where's the Rest of the Dream?! In Search of the Super Saiyan God!",
+      "aired": "2015-07-19"
+    },
+    {
+      "ep": 4,
+      "type": "filler",
+      "title": "Aim for the Dragon Balls! Pilaf Gang in Action!",
+      "aired": "2015-08-02"
+    },
+    {
+      "ep": 5,
+      "type": "manga_canon",
+      "title": "The Ultimate Fight on King Kai's Planet! Goku Vs the God of Destruction Beerus",
+      "aired": "2015-08-09"
+    },
+    {
+      "ep": 6,
+      "type": "manga_canon",
+      "title": "Don't Anger the God of Destruction! Excitement at the Birthday Party",
+      "aired": "2015-08-16"
+    },
+    {
+      "ep": 7,
+      "type": "manga_canon",
+      "title": "How Dare You Hurt My Bulma! Vegeta's Sudden, Angry Shift?!",
+      "aired": "2015-08-23"
+    },
+    {
+      "ep": 8,
+      "type": "manga_canon",
+      "title": "Goku Arrives! A Last Chance from Beerus Sama?!",
+      "aired": "2015-08-30"
+    },
+    {
+      "ep": 9,
+      "type": "manga_canon",
+      "title": "Sorry for the Wait, Beerus Sama. The Super Saiyan God is Finally Born!",
+      "aired": "2015-09-06"
+    },
+    {
+      "ep": 10,
+      "type": "manga_canon",
+      "title": "Unleash It, Goku! The Power of the Super Saiyan God!!",
+      "aired": "2015-09-13"
+    },
+    {
+      "ep": 11,
+      "type": "manga_canon",
+      "title": "Let's Keep Going, Beerus Sama! Our Battle of Gods!",
+      "aired": "2015-09-20"
+    },
+    {
+      "ep": 12,
+      "type": "manga_canon",
+      "title": "The Universe Crumbles?! Clash! God of Destruction Vs. Super Saiyan God",
+      "aired": "2015-09-27"
+    },
+    {
+      "ep": 13,
+      "type": "manga_canon",
+      "title": "Goku, Surpass the Super Saiyan God!",
+      "aired": "2015-10-04"
+    },
+    {
+      "ep": 14,
+      "type": "manga_canon",
+      "title": "This Is Every Ounce of Power I Have! The Battle of Gods' Conclusion!",
+      "aired": "2015-10-11"
+    },
+    {
+      "ep": 15,
+      "type": "filler",
+      "title": "Make a Miracle, Satan the Hero! A Challenge from Outer Space",
+      "aired": "2015-10-18"
+    },
+    {
+      "ep": 16,
+      "type": "anime_canon",
+      "title": "Vegeta Becomes an Apprentice?! Winning Whis Over!",
+      "aired": "2015-10-25"
+    },
+    {
+      "ep": 17,
+      "type": "anime_canon",
+      "title": "Pan is Born! And Goku Goes on a Training Trip?!",
+      "aired": "2015-11-01"
+    },
+    {
+      "ep": 18,
+      "type": "manga_canon",
+      "title": "I'm Here, Too! Training Begins On Beerus' Planet!",
+      "aired": "2015-11-08"
+    },
+    {
+      "ep": 19,
+      "type": "manga_canon",
+      "title": "Despair Rises! The Emperor of Evil, Frieza, Resurrected!",
+      "aired": "2015-11-15"
+    },
+    {
+      "ep": 20,
+      "type": "manga_canon",
+      "title": "Jaco's Warning! Frieza and His 1000 Troops Approach",
+      "aired": "2015-11-22"
+    },
+    {
+      "ep": 21,
+      "type": "manga_canon",
+      "title": "The Start of Revenge! the Malice of Frieza Army Strikes Gohan!",
+      "aired": "2015-11-29"
+    },
+    {
+      "ep": 22,
+      "type": "anime_canon",
+      "title": "Change! an Unexpected Return! His Name Is Ginyu!!",
+      "aired": "2015-12-06"
+    },
+    {
+      "ep": 23,
+      "type": "manga_canon",
+      "title": "The Earth! Gohan! Absolute Peril! Hurry and Get Here, Son Goku!!",
+      "aired": "2015-12-13"
+    },
+    {
+      "ep": 24,
+      "type": "manga_canon",
+      "title": "Clash! Frieza Vs Son Goku - This Is The Result of My Training!",
+      "aired": "2015-12-20"
+    },
+    {
+      "ep": 25,
+      "type": "manga_canon",
+      "title": "An All-Out Battle! The Revenge of Golden Frieza",
+      "aired": "2015-12-27"
+    },
+    {
+      "ep": 26,
+      "type": "manga_canon",
+      "title": "A Glint of Hope Shines Through in a Crisis! Time to Fight Back, Son Goku!",
+      "aired": "2016-01-10"
+    },
+    {
+      "ep": 27,
+      "type": "manga_canon",
+      "title": "The Earth Explodes?! The Deciding Kamehameha",
+      "aired": "2016-01-17"
+    },
+    {
+      "ep": 28,
+      "type": "manga_canon",
+      "title": "The God of Destruction from Universe 6 - His Name Is Champa",
+      "aired": "2016-01-24"
+    },
+    {
+      "ep": 29,
+      "type": "manga_canon",
+      "title": "The Martial Arts Match Has Been Decided! The Team Captain Is Stronger Than Goku",
+      "aired": "2016-01-31"
+    },
+    {
+      "ep": 30,
+      "type": "manga_canon",
+      "title": "A Review Before the 'Martial Arts Match' - Who Are the Last Two Members?!",
+      "aired": "2016-02-07"
+    },
+    {
+      "ep": 31,
+      "type": "manga_canon",
+      "title": "Off to Zuno Sama's! Find Out Where Super Dragon Balls Are!",
+      "aired": "2016-02-14"
+    },
+    {
+      "ep": 32,
+      "type": "manga_canon",
+      "title": "The Match Begins! Let's All Go to the Nameless Planet!",
+      "aired": "2016-02-21"
+    },
+    {
+      "ep": 33,
+      "type": "manga_canon",
+      "title": "Behold, Universe 6! This Is the Super Saiyan? Son Goku!",
+      "aired": "2016-02-28"
+    },
+    {
+      "ep": 34,
+      "type": "manga_canon",
+      "title": "Piccolo Vs. Frost - Put It All on the Special Beam Cannon!",
+      "aired": "2016-03-06"
+    },
+    {
+      "ep": 35,
+      "type": "manga_canon",
+      "title": "Turn Rage into Strength! Vegeta's Full-On Battle",
+      "aired": "2016-03-20"
+    },
+    {
+      "ep": 36,
+      "type": "manga_canon",
+      "title": "An Unexpected Desperate Battle! Vegeta's Furious Explosion!",
+      "aired": "2016-03-27"
+    },
+    {
+      "ep": 37,
+      "type": "manga_canon",
+      "title": "Don't Forget Your Saiyan Pride! Vegeta Vs the Saiyan of Universe 6",
+      "aired": "2016-04-03"
+    },
+    {
+      "ep": 38,
+      "type": "manga_canon",
+      "title": "The Ultimate Warrior of Universe 6! Assassin Hit Appears!!",
+      "aired": "2016-04-10"
+    },
+    {
+      "ep": 39,
+      "type": "manga_canon",
+      "title": "The Advanced 'Time-Skip' Fights Back?! Will it Come Forth? Goku's New Technique!",
+      "aired": "2016-04-17"
+    },
+    {
+      "ep": 40,
+      "type": "manga_canon",
+      "title": "At Last, It Comes to an End! Is the Winner Beerus? Or is it Champa?",
+      "aired": "2016-04-24"
+    },
+    {
+      "ep": 41,
+      "type": "manga_canon",
+      "title": "Come, God of Dragons - And Pretty Please Grant My Wish!",
+      "aired": "2016-05-01"
+    },
+    {
+      "ep": 42,
+      "type": "filler",
+      "title": "Trouble at the Victory Celebration! Showdown at Last?! Monaka vs. Son Goku",
+      "aired": "2016-05-08"
+    },
+    {
+      "ep": 43,
+      "type": "filler",
+      "title": "Goku's 'Ki' is Out of Control?! Looking After Pan is A Lot of Trouble",
+      "aired": "2016-05-15"
+    },
+    {
+      "ep": 44,
+      "type": "filler",
+      "title": "Seal of Planet Potofu - Secret of the Superhuman Water is Unleashed",
+      "aired": "2016-05-22"
+    },
+    {
+      "ep": 45,
+      "type": "filler",
+      "title": "Vegeta Disappears?! The Threat Of Duplicated Vegeta!",
+      "aired": "2016-05-29"
+    },
+    {
+      "ep": 46,
+      "type": "filler",
+      "title": "Goku vs. Duplicated Vegeta! Who's Gonna Win?!",
+      "aired": "2016-06-05"
+    },
+    {
+      "ep": 47,
+      "type": "manga_canon",
+      "title": "An SOS from the Future! A Dark New Enemy Emerges!!",
+      "aired": "2016-06-12"
+    },
+    {
+      "ep": 48,
+      "type": "manga_canon",
+      "title": "Hope!! Once More Awaken in the Present, Trunks",
+      "aired": "2016-06-19"
+    },
+    {
+      "ep": 49,
+      "type": "manga_canon",
+      "title": "A Message from the Future - Goku Black Strikes!",
+      "aired": "2016-06-26"
+    },
+    {
+      "ep": 50,
+      "type": "anime_canon",
+      "title": "Goku Vs Black! The Closed Path to the Future",
+      "aired": "2016-07-03"
+    },
+    {
+      "ep": 51,
+      "type": "manga_canon",
+      "title": "Feelings That Travel Beyond Time - Trunks and Mai",
+      "aired": "2016-07-10"
+    },
+    {
+      "ep": 52,
+      "type": "anime_canon",
+      "title": "Teacher and Student Reunited - Son Gohan and \"Future\" Trunks",
+      "aired": "2016-07-17"
+    },
+    {
+      "ep": 53,
+      "type": "manga_canon",
+      "title": "Uncover Black's Identity! To the Sacred World of the Kais!",
+      "aired": "2016-07-31"
+    },
+    {
+      "ep": 54,
+      "type": "manga_canon",
+      "title": "The One Who Inherits the Saiyan Blood - Trunk's Resolve",
+      "aired": "2016-08-07"
+    },
+    {
+      "ep": 55,
+      "type": "manga_canon",
+      "title": "I Want to See Son Goku - Zen-Oh Sama's Summoning!",
+      "aired": "2016-08-21"
+    },
+    {
+      "ep": 56,
+      "type": "manga_canon",
+      "title": "Rematch With Goku Black! Super Saiyan Rosé Appears",
+      "aired": "2016-08-28"
+    },
+    {
+      "ep": 57,
+      "type": "manga_canon",
+      "title": "The God With the Immortal Body - Zamasu Descends",
+      "aired": "2016-09-04"
+    },
+    {
+      "ep": 58,
+      "type": "manga_canon",
+      "title": "Zamasu and Black - The Mystery of the Two Deepens",
+      "aired": "2016-09-11"
+    },
+    {
+      "ep": 59,
+      "type": "manga_canon",
+      "title": "Protect Supreme Kai Gowasu — Destroy Zamasu!",
+      "aired": "2016-09-25"
+    },
+    {
+      "ep": 60,
+      "type": "manga_canon",
+      "title": "Back to the Future - Goku Black's Identity is Revealed!!",
+      "aired": "2016-10-02"
+    },
+    {
+      "ep": 61,
+      "type": "manga_canon",
+      "title": "Zamasu's Ambition — The Awful \"Zero Mortal Plan\" Is Revealed",
+      "aired": "2016-10-09"
+    },
+    {
+      "ep": 62,
+      "type": "manga_canon",
+      "title": "I'll Protect the World! Trunks’ Furious Super Power Explodes!!",
+      "aired": "2016-10-16"
+    },
+    {
+      "ep": 63,
+      "type": "manga_canon",
+      "title": "Don’t Disrespect Saiyan Cells! Vegeta’s Heroic Battle Begins!!",
+      "aired": "2016-10-23"
+    },
+    {
+      "ep": 64,
+      "type": "manga_canon",
+      "title": "Revere Him! Praise Him! Fusion Zamasu's Explosive Birth!!",
+      "aired": "2016-10-30"
+    },
+    {
+      "ep": 65,
+      "type": "manga_canon",
+      "title": "Is This the Final Judgement?! The Ultimate Power of the Absolute God",
+      "aired": "2016-11-06"
+    },
+    {
+      "ep": 66,
+      "type": "manga_canon",
+      "title": "The Climactic Battle! The Miraculous Power of a Relentless Warrior!",
+      "aired": "2016-11-13"
+    },
+    {
+      "ep": 67,
+      "type": "manga_canon",
+      "title": "With New Hope!! In Our Hearts - Farewell, Trunks",
+      "aired": "2016-11-20"
+    },
+    {
+      "ep": 68,
+      "type": "filler",
+      "title": "Come Forth, Shenron! Whose Wish Will Be Granted?!",
+      "aired": "2016-11-27"
+    },
+    {
+      "ep": 69,
+      "type": "filler",
+      "title": "Goku vs Arale! A Ridiculous Battle Will End The Earth?!",
+      "aired": "2016-12-04"
+    },
+    {
+      "ep": 70,
+      "type": "filler",
+      "title": "Champa's Challenge! This Time We Fight With Baseball!",
+      "aired": "2016-12-11"
+    },
+    {
+      "ep": 71,
+      "type": "anime_canon",
+      "title": "The Death of Goku! The Guaranteed Assassination Mission",
+      "aired": "2016-12-18"
+    },
+    {
+      "ep": 72,
+      "type": "anime_canon",
+      "title": "Will There Be A Counterattack?! The Invisible Killing Strike!!",
+      "aired": "2016-12-25"
+    },
+    {
+      "ep": 73,
+      "type": "filler",
+      "title": "Gohan's Misfortune! An Unexpected Great Saiyaman Movie?!",
+      "aired": "2017-01-08"
+    },
+    {
+      "ep": 74,
+      "type": "filler",
+      "title": "For the Ones He Loves! The Unbeatable Great Saiyaman!!",
+      "aired": "2017-01-15"
+    },
+    {
+      "ep": 75,
+      "type": "filler",
+      "title": "Goku and Krillin Back to the Old Training Grounds",
+      "aired": "2017-01-22"
+    },
+    {
+      "ep": 76,
+      "type": "filler",
+      "title": "Defeat These Terrifying Enemies! Krillin's Fighting Spirit Returns!",
+      "aired": "2017-01-29"
+    },
+    {
+      "ep": 77,
+      "type": "manga_canon",
+      "title": "Let's Do it, Zen-Oh Sama! The All-Universe Martial Arts Tournament!!",
+      "aired": "2017-02-05"
+    },
+    {
+      "ep": 78,
+      "type": "anime_canon",
+      "title": "The Gods of Every Universe In Shock?! Losers Erased In The Tournament Of Power",
+      "aired": "2017-02-12"
+    },
+    {
+      "ep": 79,
+      "type": "anime_canon",
+      "title": "Universe 9’s Basil The Kicker VS Universe 7’s Majin Buu!!",
+      "aired": "2017-02-19"
+    },
+    {
+      "ep": 80,
+      "type": "anime_canon",
+      "title": "Awaken Your Sleeping Battle Spirit! Son Gohan's Fight!!",
+      "aired": "2017-02-26"
+    },
+    {
+      "ep": 81,
+      "type": "anime_canon",
+      "title": "Bergamo The Crusher VS Son Goku! Which One Wields The Limitless Power!?",
+      "aired": "2017-03-05"
+    },
+    {
+      "ep": 82,
+      "type": "manga_canon",
+      "title": "Never Forgive Son Goku! Toppo The Warrior Of Justice Intrudes!!",
+      "aired": "2017-03-19"
+    },
+    {
+      "ep": 83,
+      "type": "manga_canon",
+      "title": "Form the Universe 7 Representing Team! Who are the Strongest Ten?!",
+      "aired": "2017-03-26"
+    },
+    {
+      "ep": 84,
+      "type": "manga_canon",
+      "title": "Son Goku The Recruiter Invites Krillin And No. 18",
+      "aired": "2017-04-02"
+    },
+    {
+      "ep": 85,
+      "type": "manga_canon",
+      "title": "The Universes Begin To Make Their Moves Their Individual Motives",
+      "aired": "2017-04-09"
+    },
+    {
+      "ep": 86,
+      "type": "manga_canon",
+      "title": "Fists Cross For The First Time! Android #17 Vs Son Goku!!",
+      "aired": "2017-04-16"
+    },
+    {
+      "ep": 87,
+      "type": "manga_canon",
+      "title": "Hunt the Poachers! Goku and No. 17's United Front!!",
+      "aired": "2017-04-23"
+    },
+    {
+      "ep": 88,
+      "type": "manga_canon",
+      "title": "Gohan And Piccolo Teacher And Pupil Clash In Max Training!",
+      "aired": "2017-04-30"
+    },
+    {
+      "ep": 89,
+      "type": "mixed_canon_filler",
+      "title": "An Unknown Beauty Appears! The Tenshin-style Dojo's Mystery?!",
+      "aired": "2017-05-07"
+    },
+    {
+      "ep": 90,
+      "type": "anime_canon",
+      "title": "See The Wall That Must Be Passed! Goku Vs Gohan",
+      "aired": "2017-05-14"
+    },
+    {
+      "ep": 91,
+      "type": "anime_canon",
+      "title": "Which Universe Will Survive?! The Strongest Warriors Are Gathering!!",
+      "aired": "2017-05-21"
+    },
+    {
+      "ep": 92,
+      "type": "manga_canon",
+      "title": "Emergency Development! The Incomplete Ten Members!!",
+      "aired": "2017-05-28"
+    },
+    {
+      "ep": 93,
+      "type": "manga_canon",
+      "title": "You're The Tenth Warrior! Goku Goes To See Frieza!!",
+      "aired": "2017-06-04"
+    },
+    {
+      "ep": 94,
+      "type": "anime_canon",
+      "title": "The Emperor of Evil Returns! A Reception of Mysterious Assassins?!",
+      "aired": "2017-06-11"
+    },
+    {
+      "ep": 95,
+      "type": "anime_canon",
+      "title": "The Worst! The Most Evil! Frieza's Rampage!!",
+      "aired": "2017-06-18"
+    },
+    {
+      "ep": 96,
+      "type": "manga_canon",
+      "title": "The Time Is Here! To The World Of Void For The Fate Of The Universe!!",
+      "aired": "2017-06-25"
+    },
+    {
+      "ep": 97,
+      "type": "manga_canon",
+      "title": "Survive! The Tournament Of Power Begins At Last!!",
+      "aired": "2017-07-02"
+    },
+    {
+      "ep": 98,
+      "type": "manga_canon",
+      "title": "Oh, Uncertainty! A Universe Despairs!!",
+      "aired": "2017-07-09"
+    },
+    {
+      "ep": 99,
+      "type": "manga_canon",
+      "title": "Show Them! Krillin's True Power!!",
+      "aired": "2017-07-16"
+    },
+    {
+      "ep": 100,
+      "type": "manga_canon",
+      "title": "Out Of Control! The Savage Berserker Awakens!!",
+      "aired": "2017-07-23"
+    },
+    {
+      "ep": 101,
+      "type": "manga_canon",
+      "title": "The Impending Warriors of Justice! The Pride Troopers!!",
+      "aired": "2017-07-30"
+    },
+    {
+      "ep": 102,
+      "type": "manga_canon",
+      "title": "The Power of Love Explodes?! Universe 2's Little Witch Warriors!!",
+      "aired": "2017-08-06"
+    },
+    {
+      "ep": 103,
+      "type": "manga_canon",
+      "title": "Gohan, Show No Mercy! Showdown With Universe 10!!",
+      "aired": "2017-08-13"
+    },
+    {
+      "ep": 104,
+      "type": "manga_canon",
+      "title": "The Ultimate High Speed Battle Begins! Goku and Hit Join Forces!!",
+      "aired": "2017-08-20"
+    },
+    {
+      "ep": 105,
+      "type": "manga_canon",
+      "title": "A Desperate Battle! Master Roshi's Sacrifice!!",
+      "aired": "2017-08-27"
+    },
+    {
+      "ep": 106,
+      "type": "manga_canon",
+      "title": "Find Him! Death Match With An Invisible Attacker!!",
+      "aired": "2017-09-03"
+    },
+    {
+      "ep": 107,
+      "type": "manga_canon",
+      "title": "Revenge \"F\"! The Cunning Trap?!",
+      "aired": "2017-09-17"
+    },
+    {
+      "ep": 108,
+      "type": "manga_canon",
+      "title": "Frieza and Frost! Conjoined Malice?!",
+      "aired": "2017-09-24"
+    },
+    {
+      "ep": 109,
+      "type": "manga_canon",
+      "title": "The Ultimate Enemy Approaches Goku! Now, Let Loose! The Killer Spirit Bomb!!",
+      "aired": "2017-10-08"
+    },
+    {
+      "ep": 110,
+      "type": "manga_canon",
+      "title": "Son Goku Wakes! New Level of The Awakened!!",
+      "aired": "2017-10-08"
+    },
+    {
+      "ep": 111,
+      "type": "manga_canon",
+      "title": "The Surreal Supreme Battle! Hit vs Jiren!!",
+      "aired": "2017-10-15"
+    },
+    {
+      "ep": 112,
+      "type": "manga_canon",
+      "title": "A Saiyan's Vow! Vegeta's Resoution!!",
+      "aired": "2017-10-22"
+    },
+    {
+      "ep": 113,
+      "type": "manga_canon",
+      "title": "With Great Joy! The Repeat Battle-Crazy Saiyan Fight!!",
+      "aired": "2017-10-29"
+    },
+    {
+      "ep": 114,
+      "type": "manga_canon",
+      "title": "Intimidating Passion! The Birth of a New Super Warrior!!",
+      "aired": "2017-11-05"
+    },
+    {
+      "ep": 115,
+      "type": "manga_canon",
+      "title": "Goku vs Kefla! Super Saiyan Blue Defeated?!",
+      "aired": "2017-11-12"
+    },
+    {
+      "ep": 116,
+      "type": "manga_canon",
+      "title": "The Sign of a Comeback! Ultra Instinct's Huge Explosion!!",
+      "aired": "2017-11-19"
+    },
+    {
+      "ep": 117,
+      "type": "manga_canon",
+      "title": "Showdown of Love! Androids vs Universe 2!!",
+      "aired": "2017-11-26"
+    },
+    {
+      "ep": 118,
+      "type": "manga_canon",
+      "title": "Accelerated Tragedy - Vanishing Universes...",
+      "aired": "2017-12-03"
+    },
+    {
+      "ep": 119,
+      "type": "manga_canon",
+      "title": "Unavoidable?! The Fierce Stealth Attack!!",
+      "aired": "2017-12-10"
+    },
+    {
+      "ep": 120,
+      "type": "manga_canon",
+      "title": "The Perfect Survival Tactic! Universe 3's Menacing Assassin!!",
+      "aired": "2017-12-17"
+    },
+    {
+      "ep": 121,
+      "type": "manga_canon",
+      "title": "All-Out War! The Ultimate Quadruple Merge vs Universe 7's Full-Scale Attack!!",
+      "aired": "2017-12-24"
+    },
+    {
+      "ep": 122,
+      "type": "manga_canon",
+      "title": "For One's Own Pride! Vegeta's Challenge to be the Strongest!!",
+      "aired": "2018-01-07"
+    },
+    {
+      "ep": 123,
+      "type": "manga_canon",
+      "title": "Body and Soul, Full Power Release! Goku and Vegeta!!",
+      "aired": "2018-01-14"
+    },
+    {
+      "ep": 124,
+      "type": "manga_canon",
+      "title": "The Fiercely Overwhelming Assault! Gohan's Last Stand!!",
+      "aired": "2018-01-21"
+    },
+    {
+      "ep": 125,
+      "type": "manga_canon",
+      "title": "With Imposing Presence! God of Destruction Toppo Descends!!",
+      "aired": "2018-01-28"
+    },
+    {
+      "ep": 126,
+      "type": "manga_canon",
+      "title": "Surpass Even a God! Vegeta's Desperate Blow!!",
+      "aired": "2018-02-04"
+    },
+    {
+      "ep": 127,
+      "type": "manga_canon",
+      "title": "The Approaching Wall! The Final Barrier of Hope!!",
+      "aired": "2018-02-11"
+    },
+    {
+      "ep": 128,
+      "type": "manga_canon",
+      "title": "Noble Pride to the End! Vegeta Falls!!",
+      "aired": "2018-02-18"
+    },
+    {
+      "ep": 129,
+      "type": "manga_canon",
+      "title": "Limit Super Surpassed! Ultra Instinct Mastered!!",
+      "aired": "2018-03-04"
+    },
+    {
+      "ep": 130,
+      "type": "manga_canon",
+      "title": "The Greatest Showdown of All Time! The Ultimate Survival Battle!!",
+      "aired": "2018-03-18"
+    },
+    {
+      "ep": 131,
+      "type": "manga_canon",
+      "title": "The Miraculous Conclusion! Farewell, Goku! Until We Meet Again!!",
+      "aired": "2018-03-25"
+    }
+  ]
+}

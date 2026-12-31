@@ -1,0 +1,2018 @@
+{
+  "slug": "fairy-tail",
+  "title": "Fairy Tail",
+  "sourceUrl": "https://www.animefillerlist.com/shows/fairy-tail",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 328,
+  "fillerCount": 61,
+  "fillerRanges": [
+    [
+      9,
+      9
+    ],
+    [
+      19,
+      19
+    ],
+    [
+      50,
+      50
+    ],
+    [
+      70,
+      75
+    ],
+    [
+      125,
+      150
+    ],
+    [
+      202,
+      226
+    ],
+    [
+      268,
+      268
+    ]
+  ],
+  "animeCanonRanges": [
+    [
+      246,
+      246
+    ],
+    [
+      256,
+      256
+    ]
+  ],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "manga_canon",
+      "title": "The Fairy Tail",
+      "aired": "2009-10-12"
+    },
+    {
+      "ep": 2,
+      "type": "manga_canon",
+      "title": "Fire Dragon, Monkey and Bull",
+      "aired": "2009-10-19"
+    },
+    {
+      "ep": 3,
+      "type": "manga_canon",
+      "title": "Infiltrate the Everlue Mansion",
+      "aired": "2009-10-26"
+    },
+    {
+      "ep": 4,
+      "type": "manga_canon",
+      "title": "Dear Kaby",
+      "aired": "2009-11-02"
+    },
+    {
+      "ep": 5,
+      "type": "manga_canon",
+      "title": "The Wizard in Armor",
+      "aired": "2009-11-09"
+    },
+    {
+      "ep": 6,
+      "type": "manga_canon",
+      "title": "Fairies in the Wind",
+      "aired": "2009-11-16"
+    },
+    {
+      "ep": 7,
+      "type": "manga_canon",
+      "title": "Flame and Wind",
+      "aired": "2009-11-23"
+    },
+    {
+      "ep": 8,
+      "type": "manga_canon",
+      "title": "The Strongest Team",
+      "aired": "2009-11-30"
+    },
+    {
+      "ep": 9,
+      "type": "filler",
+      "title": "Natsu Devours a Village",
+      "aired": "2009-12-07"
+    },
+    {
+      "ep": 10,
+      "type": "manga_canon",
+      "title": "Natsu vs. Erza",
+      "aired": "2009-12-14"
+    },
+    {
+      "ep": 11,
+      "type": "manga_canon",
+      "title": "The Cursed Island",
+      "aired": "2009-12-21"
+    },
+    {
+      "ep": 12,
+      "type": "manga_canon",
+      "title": "Moon Drip",
+      "aired": "2010-01-04"
+    },
+    {
+      "ep": 13,
+      "type": "manga_canon",
+      "title": "Natsu vs. Yuka the Wave User",
+      "aired": "2010-01-11"
+    },
+    {
+      "ep": 14,
+      "type": "manga_canon",
+      "title": "Just Do Whatever!!",
+      "aired": "2010-01-18"
+    },
+    {
+      "ep": 15,
+      "type": "manga_canon",
+      "title": "Eternal Magic",
+      "aired": "2010-01-25"
+    },
+    {
+      "ep": 16,
+      "type": "manga_canon",
+      "title": "The Final Showdown on Galuna Island",
+      "aired": "2010-02-01"
+    },
+    {
+      "ep": 17,
+      "type": "manga_canon",
+      "title": "Burst",
+      "aired": "2010-02-08"
+    },
+    {
+      "ep": 18,
+      "type": "manga_canon",
+      "title": "Reach the Sky Above",
+      "aired": "2010-02-15"
+    },
+    {
+      "ep": 19,
+      "type": "filler",
+      "title": "Changeling",
+      "aired": "2010-02-22"
+    },
+    {
+      "ep": 20,
+      "type": "mixed_canon_filler",
+      "title": "Natsu and the Dragon Egg",
+      "aired": "2010-03-01"
+    },
+    {
+      "ep": 21,
+      "type": "manga_canon",
+      "title": "The Phantom Lord",
+      "aired": "2010-03-08"
+    },
+    {
+      "ep": 22,
+      "type": "manga_canon",
+      "title": "Lucy Heartfilia",
+      "aired": "2010-03-15"
+    },
+    {
+      "ep": 23,
+      "type": "manga_canon",
+      "title": "15 Minutes",
+      "aired": "2010-03-22"
+    },
+    {
+      "ep": 24,
+      "type": "manga_canon",
+      "title": "To Keep From Seeing Those Tears",
+      "aired": "2010-03-29"
+    },
+    {
+      "ep": 25,
+      "type": "manga_canon",
+      "title": "A Flower Blooms in the Rain",
+      "aired": "2010-04-12"
+    },
+    {
+      "ep": 26,
+      "type": "manga_canon",
+      "title": "Wings of Flame",
+      "aired": "2010-04-19"
+    },
+    {
+      "ep": 27,
+      "type": "manga_canon",
+      "title": "The Two Dragon Slayers",
+      "aired": "2010-04-26"
+    },
+    {
+      "ep": 28,
+      "type": "manga_canon",
+      "title": "Fairy Law",
+      "aired": "2010-05-03"
+    },
+    {
+      "ep": 29,
+      "type": "manga_canon",
+      "title": "My Resolve",
+      "aired": "2010-05-10"
+    },
+    {
+      "ep": 30,
+      "type": "manga_canon",
+      "title": "Next Generation",
+      "aired": "2010-05-17"
+    },
+    {
+      "ep": 31,
+      "type": "manga_canon",
+      "title": "A Star Removed From the Sky",
+      "aired": "2010-05-24"
+    },
+    {
+      "ep": 32,
+      "type": "manga_canon",
+      "title": "Celestial Spirit King",
+      "aired": "2010-05-31"
+    },
+    {
+      "ep": 33,
+      "type": "manga_canon",
+      "title": "The Tower of Heaven",
+      "aired": "2010-06-07"
+    },
+    {
+      "ep": 34,
+      "type": "manga_canon",
+      "title": "Jellal",
+      "aired": "2010-06-21"
+    },
+    {
+      "ep": 35,
+      "type": "manga_canon",
+      "title": "Voice of Darkness",
+      "aired": "2010-06-28"
+    },
+    {
+      "ep": 36,
+      "type": "manga_canon",
+      "title": "Heaven's Game",
+      "aired": "2010-07-05"
+    },
+    {
+      "ep": 37,
+      "type": "manga_canon",
+      "title": "Armor of the Heart",
+      "aired": "2010-07-12"
+    },
+    {
+      "ep": 38,
+      "type": "manga_canon",
+      "title": "Destiny",
+      "aired": "2010-07-19"
+    },
+    {
+      "ep": 39,
+      "type": "manga_canon",
+      "title": "Give Our Prayers to the Sacred Light",
+      "aired": "2010-07-26"
+    },
+    {
+      "ep": 40,
+      "type": "manga_canon",
+      "title": "Titania Falls",
+      "aired": "2010-08-02"
+    },
+    {
+      "ep": 41,
+      "type": "manga_canon",
+      "title": "Home",
+      "aired": "2010-08-09"
+    },
+    {
+      "ep": 42,
+      "type": "manga_canon",
+      "title": "Battle of Fairy Tail",
+      "aired": "2010-08-16"
+    },
+    {
+      "ep": 43,
+      "type": "manga_canon",
+      "title": "Defeat Your Friends To Save Your Friends",
+      "aired": "2010-08-23"
+    },
+    {
+      "ep": 44,
+      "type": "manga_canon",
+      "title": "Thunder Palace",
+      "aired": "2010-08-30"
+    },
+    {
+      "ep": 45,
+      "type": "manga_canon",
+      "title": "Advent of Satan",
+      "aired": "2010-09-06"
+    },
+    {
+      "ep": 46,
+      "type": "manga_canon",
+      "title": "Clash at Kardia Cathedral!",
+      "aired": "2010-09-13"
+    },
+    {
+      "ep": 47,
+      "type": "manga_canon",
+      "title": "Triple Dragons",
+      "aired": "2010-09-20"
+    },
+    {
+      "ep": 48,
+      "type": "manga_canon",
+      "title": "Fantasia",
+      "aired": "2010-09-27"
+    },
+    {
+      "ep": 49,
+      "type": "mixed_canon_filler",
+      "title": "The Day of the Fateful Encounter",
+      "aired": "2010-10-11"
+    },
+    {
+      "ep": 50,
+      "type": "filler",
+      "title": "Special Request: Watch Out for the Guy You Like!",
+      "aired": "2010-10-18"
+    },
+    {
+      "ep": 51,
+      "type": "manga_canon",
+      "title": "Love & Lucky",
+      "aired": "2010-10-25"
+    },
+    {
+      "ep": 52,
+      "type": "manga_canon",
+      "title": "Allied Forces, Assemble!",
+      "aired": "2010-11-01"
+    },
+    {
+      "ep": 53,
+      "type": "manga_canon",
+      "title": "Enter the Oración Seis!",
+      "aired": "2010-11-08"
+    },
+    {
+      "ep": 54,
+      "type": "manga_canon",
+      "title": "Maiden of the Sky",
+      "aired": "2010-11-15"
+    },
+    {
+      "ep": 55,
+      "type": "manga_canon",
+      "title": "The Girl and the Ghost",
+      "aired": "2010-11-22"
+    },
+    {
+      "ep": 56,
+      "type": "manga_canon",
+      "title": "Dead Grand Prix",
+      "aired": "2010-11-29"
+    },
+    {
+      "ep": 57,
+      "type": "manga_canon",
+      "title": "Darkness",
+      "aired": "2010-12-06"
+    },
+    {
+      "ep": 58,
+      "type": "manga_canon",
+      "title": "Celestial Skirmish",
+      "aired": "2010-12-13"
+    },
+    {
+      "ep": 59,
+      "type": "manga_canon",
+      "title": "Jellal of Days Gone By",
+      "aired": "2010-12-20"
+    },
+    {
+      "ep": 60,
+      "type": "manga_canon",
+      "title": "March of Destruction",
+      "aired": "2010-12-27"
+    },
+    {
+      "ep": 61,
+      "type": "manga_canon",
+      "title": "Super Aerial Battle: Natsu vs. Cobra!",
+      "aired": "2011-01-10"
+    },
+    {
+      "ep": 62,
+      "type": "manga_canon",
+      "title": "Wizard Saint Jura",
+      "aired": "2011-01-17"
+    },
+    {
+      "ep": 63,
+      "type": "manga_canon",
+      "title": "Your Words",
+      "aired": "2011-01-24"
+    },
+    {
+      "ep": 64,
+      "type": "manga_canon",
+      "title": "Zero",
+      "aired": "2011-01-31"
+    },
+    {
+      "ep": 65,
+      "type": "manga_canon",
+      "title": "From Pegasus to Fairies",
+      "aired": "2011-02-07"
+    },
+    {
+      "ep": 66,
+      "type": "manga_canon",
+      "title": "The Power of Feelings",
+      "aired": "2011-02-14"
+    },
+    {
+      "ep": 67,
+      "type": "manga_canon",
+      "title": "I'm With You",
+      "aired": "2011-02-21"
+    },
+    {
+      "ep": 68,
+      "type": "manga_canon",
+      "title": "A Guild for One",
+      "aired": "2011-02-28"
+    },
+    {
+      "ep": 69,
+      "type": "mixed_canon_filler",
+      "title": "Call of the Dragon",
+      "aired": "2011-03-07"
+    },
+    {
+      "ep": 70,
+      "type": "filler",
+      "title": "Natsu vs. Gray!!",
+      "aired": "2011-03-14"
+    },
+    {
+      "ep": 71,
+      "type": "filler",
+      "title": "Friendship Overcomes the Dead",
+      "aired": "2011-03-21"
+    },
+    {
+      "ep": 72,
+      "type": "filler",
+      "title": "A Fairy Tail Wizard",
+      "aired": "2011-03-28"
+    },
+    {
+      "ep": 73,
+      "type": "filler",
+      "title": "Rainbow Cherry Blossoms",
+      "aired": "2011-04-04"
+    },
+    {
+      "ep": 74,
+      "type": "filler",
+      "title": "Wendy's First Big Job!?",
+      "aired": "2011-04-11"
+    },
+    {
+      "ep": 75,
+      "type": "filler",
+      "title": "24-Hour Endurance Road Race",
+      "aired": "2011-04-16"
+    },
+    {
+      "ep": 76,
+      "type": "manga_canon",
+      "title": "Gildarts",
+      "aired": "2011-04-23"
+    },
+    {
+      "ep": 77,
+      "type": "manga_canon",
+      "title": "Earth Land",
+      "aired": "2011-04-30"
+    },
+    {
+      "ep": 78,
+      "type": "manga_canon",
+      "title": "Edolas",
+      "aired": "2011-05-07"
+    },
+    {
+      "ep": 79,
+      "type": "manga_canon",
+      "title": "Fairy Hunter",
+      "aired": "2011-05-14"
+    },
+    {
+      "ep": 80,
+      "type": "manga_canon",
+      "title": "Key of Hope",
+      "aired": "2011-05-21"
+    },
+    {
+      "ep": 81,
+      "type": "manga_canon",
+      "title": "Fireball",
+      "aired": "2011-05-28"
+    },
+    {
+      "ep": 82,
+      "type": "manga_canon",
+      "title": "Welcome Home",
+      "aired": "2011-06-04"
+    },
+    {
+      "ep": 83,
+      "type": "manga_canon",
+      "title": "Extalia",
+      "aired": "2011-06-11"
+    },
+    {
+      "ep": 84,
+      "type": "manga_canon",
+      "title": "Fly, to Our Friends!",
+      "aired": "2011-06-18"
+    },
+    {
+      "ep": 85,
+      "type": "manga_canon",
+      "title": "Code ETD",
+      "aired": "2011-06-25"
+    },
+    {
+      "ep": 86,
+      "type": "manga_canon",
+      "title": "Erza vs. Erza",
+      "aired": "2011-07-02"
+    },
+    {
+      "ep": 87,
+      "type": "manga_canon",
+      "title": "We're Talking About Lives Here!!!!",
+      "aired": "2011-07-09"
+    },
+    {
+      "ep": 88,
+      "type": "manga_canon",
+      "title": "For Pride's Sake, the River of Stars",
+      "aired": "2011-07-16"
+    },
+    {
+      "ep": 89,
+      "type": "manga_canon",
+      "title": "The Apocalyptic Dragon Chain Cannon",
+      "aired": "2011-07-23"
+    },
+    {
+      "ep": 90,
+      "type": "manga_canon",
+      "title": "The Boy Back Then",
+      "aired": "2011-07-30"
+    },
+    {
+      "ep": 91,
+      "type": "manga_canon",
+      "title": "Dragon Sense",
+      "aired": "2011-08-06"
+    },
+    {
+      "ep": 92,
+      "type": "manga_canon",
+      "title": "O Living Ones",
+      "aired": "2011-08-13"
+    },
+    {
+      "ep": 93,
+      "type": "manga_canon",
+      "title": "I'm Standing Right Here",
+      "aired": "2011-08-20"
+    },
+    {
+      "ep": 94,
+      "type": "manga_canon",
+      "title": "Bye-Bye, Edolas",
+      "aired": "2011-08-27"
+    },
+    {
+      "ep": 95,
+      "type": "manga_canon",
+      "title": "Lisanna",
+      "aired": "2011-09-03"
+    },
+    {
+      "ep": 96,
+      "type": "manga_canon",
+      "title": "He Who Extinguishes Life",
+      "aired": "2011-09-10"
+    },
+    {
+      "ep": 97,
+      "type": "manga_canon",
+      "title": "Best Partners",
+      "aired": "2011-09-17"
+    },
+    {
+      "ep": 98,
+      "type": "manga_canon",
+      "title": "Who's the Lucky One?",
+      "aired": "2011-09-24"
+    },
+    {
+      "ep": 99,
+      "type": "manga_canon",
+      "title": "Natsu vs. Gildarts",
+      "aired": "2011-10-01"
+    },
+    {
+      "ep": 100,
+      "type": "manga_canon",
+      "title": "Mest",
+      "aired": "2011-10-08"
+    },
+    {
+      "ep": 101,
+      "type": "manga_canon",
+      "title": "Black Wizard",
+      "aired": "2011-10-15"
+    },
+    {
+      "ep": 102,
+      "type": "manga_canon",
+      "title": "Iron Soul",
+      "aired": "2011-10-22"
+    },
+    {
+      "ep": 103,
+      "type": "manga_canon",
+      "title": "Makarov Charges",
+      "aired": "2011-10-29"
+    },
+    {
+      "ep": 104,
+      "type": "manga_canon",
+      "title": "Lost Magic",
+      "aired": "2011-11-05"
+    },
+    {
+      "ep": 105,
+      "type": "manga_canon",
+      "title": "Fire Dragon vs. Flame God",
+      "aired": "2011-11-12"
+    },
+    {
+      "ep": 106,
+      "type": "manga_canon",
+      "title": "Grand Magic World",
+      "aired": "2011-11-19"
+    },
+    {
+      "ep": 107,
+      "type": "manga_canon",
+      "title": "Arc of Embodiment",
+      "aired": "2011-11-26"
+    },
+    {
+      "ep": 108,
+      "type": "manga_canon",
+      "title": "Human Gate",
+      "aired": "2011-12-03"
+    },
+    {
+      "ep": 109,
+      "type": "manga_canon",
+      "title": "Lucy Fire",
+      "aired": "2011-12-10"
+    },
+    {
+      "ep": 110,
+      "type": "manga_canon",
+      "title": "Dead-End of Despair",
+      "aired": "2011-12-17"
+    },
+    {
+      "ep": 111,
+      "type": "manga_canon",
+      "title": "Tears of Love and Vitality",
+      "aired": "2011-12-24"
+    },
+    {
+      "ep": 112,
+      "type": "manga_canon",
+      "title": "The One Thing I Couldn't Say",
+      "aired": "2012-01-07"
+    },
+    {
+      "ep": 113,
+      "type": "manga_canon",
+      "title": "Tenrou Tree",
+      "aired": "2012-01-14"
+    },
+    {
+      "ep": 114,
+      "type": "manga_canon",
+      "title": "Erza vs. Azuma",
+      "aired": "2012-01-21"
+    },
+    {
+      "ep": 115,
+      "type": "manga_canon",
+      "title": "Freezing Fighting Spirit",
+      "aired": "2012-01-28"
+    },
+    {
+      "ep": 116,
+      "type": "manga_canon",
+      "title": "Power of Life",
+      "aired": "2012-02-04"
+    },
+    {
+      "ep": 117,
+      "type": "manga_canon",
+      "title": "Rolling Thunder",
+      "aired": "2012-02-11"
+    },
+    {
+      "ep": 118,
+      "type": "manga_canon",
+      "title": "The Man Without an Emblem",
+      "aired": "2012-02-18"
+    },
+    {
+      "ep": 119,
+      "type": "manga_canon",
+      "title": "Realm of the Abyss",
+      "aired": "2012-02-25"
+    },
+    {
+      "ep": 120,
+      "type": "manga_canon",
+      "title": "Daybreak on Tenrou Island",
+      "aired": "2012-03-02"
+    },
+    {
+      "ep": 121,
+      "type": "manga_canon",
+      "title": "The Right To Love",
+      "aired": "2012-03-09"
+    },
+    {
+      "ep": 122,
+      "type": "manga_canon",
+      "title": "Let's Hold Hands",
+      "aired": "2012-03-16"
+    },
+    {
+      "ep": 123,
+      "type": "manga_canon",
+      "title": "Fairy Tail, Year X791",
+      "aired": "2012-03-23"
+    },
+    {
+      "ep": 124,
+      "type": "manga_canon",
+      "title": "The Seven Year Gap",
+      "aired": "2012-03-31"
+    },
+    {
+      "ep": 125,
+      "type": "filler",
+      "title": "The Magic Ball",
+      "aired": "2012-04-07"
+    },
+    {
+      "ep": 126,
+      "type": "filler",
+      "title": "True Scoundrels - The Butt Jiggle Gang",
+      "aired": "2012-04-14"
+    },
+    {
+      "ep": 127,
+      "type": "filler",
+      "title": "The Terror of Invisible Lucy!",
+      "aired": "2012-04-21"
+    },
+    {
+      "ep": 128,
+      "type": "filler",
+      "title": "Father's Memento",
+      "aired": "2012-04-28"
+    },
+    {
+      "ep": 129,
+      "type": "filler",
+      "title": "Turbulent Showdown! Natsu vs. Laxus",
+      "aired": "2012-05-05"
+    },
+    {
+      "ep": 130,
+      "type": "filler",
+      "title": "Target: Lucy",
+      "aired": "2012-05-12"
+    },
+    {
+      "ep": 131,
+      "type": "filler",
+      "title": "The Fury of Legion",
+      "aired": "2012-05-19"
+    },
+    {
+      "ep": 132,
+      "type": "filler",
+      "title": "Key of the Starry Heavens",
+      "aired": "2012-05-26"
+    },
+    {
+      "ep": 133,
+      "type": "filler",
+      "title": "Travel Companions",
+      "aired": "2012-06-02"
+    },
+    {
+      "ep": 134,
+      "type": "filler",
+      "title": "Labyrinth Capriccio",
+      "aired": "2012-06-09"
+    },
+    {
+      "ep": 135,
+      "type": "filler",
+      "title": "Footprints of the Myth",
+      "aired": "2012-06-16"
+    },
+    {
+      "ep": 136,
+      "type": "filler",
+      "title": "True Scoundrels, Once Again",
+      "aired": "2012-06-23"
+    },
+    {
+      "ep": 137,
+      "type": "filler",
+      "title": "Defying Calculation",
+      "aired": "2012-06-30"
+    },
+    {
+      "ep": 138,
+      "type": "filler",
+      "title": "The Course of the Holy War",
+      "aired": "2012-07-07"
+    },
+    {
+      "ep": 139,
+      "type": "filler",
+      "title": "Time Begins To Tick",
+      "aired": "2012-07-14"
+    },
+    {
+      "ep": 140,
+      "type": "filler",
+      "title": "Enter the Neo-Oración Seis!",
+      "aired": "2012-07-21"
+    },
+    {
+      "ep": 141,
+      "type": "filler",
+      "title": "Get the Infinity Clock!",
+      "aired": "2012-07-28"
+    },
+    {
+      "ep": 142,
+      "type": "filler",
+      "title": "Dissonance of Battle",
+      "aired": "2012-08-04"
+    },
+    {
+      "ep": 143,
+      "type": "filler",
+      "title": "Anti-Link",
+      "aired": "2012-08-11"
+    },
+    {
+      "ep": 144,
+      "type": "filler",
+      "title": "Despair Unleashed",
+      "aired": "2012-08-18"
+    },
+    {
+      "ep": 145,
+      "type": "filler",
+      "title": "Real Nightmare",
+      "aired": "2012-08-25"
+    },
+    {
+      "ep": 146,
+      "type": "filler",
+      "title": "Time Spiral",
+      "aired": "2012-09-01"
+    },
+    {
+      "ep": 147,
+      "type": "filler",
+      "title": "To the Infinity Castle!",
+      "aired": "2012-09-08"
+    },
+    {
+      "ep": 148,
+      "type": "filler",
+      "title": "Angel Tears",
+      "aired": "2012-09-15"
+    },
+    {
+      "ep": 149,
+      "type": "filler",
+      "title": "I Hear the Voice of My Friend",
+      "aired": "2012-09-22"
+    },
+    {
+      "ep": 150,
+      "type": "filler",
+      "title": "Lucy and Michelle",
+      "aired": "2012-09-29"
+    },
+    {
+      "ep": 151,
+      "type": "mixed_canon_filler",
+      "title": "Sabertooth",
+      "aired": "2012-10-06"
+    },
+    {
+      "ep": 152,
+      "type": "manga_canon",
+      "title": "And So We Aim for the Top",
+      "aired": "2012-10-13"
+    },
+    {
+      "ep": 153,
+      "type": "manga_canon",
+      "title": "Song of the Stars",
+      "aired": "2012-10-20"
+    },
+    {
+      "ep": 154,
+      "type": "manga_canon",
+      "title": "For All the Time We Missed Each Other",
+      "aired": "2012-10-27"
+    },
+    {
+      "ep": 155,
+      "type": "manga_canon",
+      "title": "Crocus, the Flower-Blooming Capital",
+      "aired": "2012-11-03"
+    },
+    {
+      "ep": 156,
+      "type": "manga_canon",
+      "title": "Sky Labyrinth",
+      "aired": "2012-11-10"
+    },
+    {
+      "ep": 157,
+      "type": "manga_canon",
+      "title": "New Guild",
+      "aired": "2012-11-17"
+    },
+    {
+      "ep": 158,
+      "type": "manga_canon",
+      "title": "Night of Shooting Stars",
+      "aired": "2012-11-24"
+    },
+    {
+      "ep": 159,
+      "type": "manga_canon",
+      "title": "Lucy vs. Flare",
+      "aired": "2012-12-01"
+    },
+    {
+      "ep": 160,
+      "type": "manga_canon",
+      "title": "Portent",
+      "aired": "2012-12-08"
+    },
+    {
+      "ep": 161,
+      "type": "manga_canon",
+      "title": "Chariots",
+      "aired": "2012-12-15"
+    },
+    {
+      "ep": 162,
+      "type": "manga_canon",
+      "title": "Elfman vs. Bacchus",
+      "aired": "2012-12-22"
+    },
+    {
+      "ep": 163,
+      "type": "manga_canon",
+      "title": "Mirajane vs. Jenny",
+      "aired": "2013-01-05"
+    },
+    {
+      "ep": 164,
+      "type": "manga_canon",
+      "title": "Kagura vs. Yukino",
+      "aired": "2013-01-12"
+    },
+    {
+      "ep": 165,
+      "type": "manga_canon",
+      "title": "Hatred at Nightfall",
+      "aired": "2013-01-19"
+    },
+    {
+      "ep": 166,
+      "type": "manga_canon",
+      "title": "Pandemonium",
+      "aired": "2013-01-26"
+    },
+    {
+      "ep": 167,
+      "type": "manga_canon",
+      "title": "100 Against 1",
+      "aired": "2013-02-02"
+    },
+    {
+      "ep": 168,
+      "type": "manga_canon",
+      "title": "Laxus vs. Alexei",
+      "aired": "2013-02-09"
+    },
+    {
+      "ep": 169,
+      "type": "manga_canon",
+      "title": "Wendy vs. Shelia",
+      "aired": "2013-02-16"
+    },
+    {
+      "ep": 170,
+      "type": "manga_canon",
+      "title": "Small Fists",
+      "aired": "2013-02-23"
+    },
+    {
+      "ep": 171,
+      "type": "manga_canon",
+      "title": "Naval Battle",
+      "aired": "2013-03-02"
+    },
+    {
+      "ep": 172,
+      "type": "manga_canon",
+      "title": "A Parfum for You",
+      "aired": "2013-03-09"
+    },
+    {
+      "ep": 173,
+      "type": "manga_canon",
+      "title": "Battle of Dragon Slayers!",
+      "aired": "2013-03-16"
+    },
+    {
+      "ep": 174,
+      "type": "manga_canon",
+      "title": "Four Dragons",
+      "aired": "2013-03-23"
+    },
+    {
+      "ep": 175,
+      "type": "manga_canon",
+      "title": "Natsu vs. the Twin Dragons",
+      "aired": "2013-03-30"
+    },
+    {
+      "ep": 176,
+      "type": "manga_canon",
+      "title": "King of the Dragons",
+      "aired": "2014-04-05"
+    },
+    {
+      "ep": 177,
+      "type": "manga_canon",
+      "title": "The Eclipse Project",
+      "aired": "2014-04-12"
+    },
+    {
+      "ep": 178,
+      "type": "manga_canon",
+      "title": "Fairy Tactician",
+      "aired": "2014-04-19"
+    },
+    {
+      "ep": 179,
+      "type": "manga_canon",
+      "title": "Gray vs. Rufus",
+      "aired": "2014-04-26"
+    },
+    {
+      "ep": 180,
+      "type": "manga_canon",
+      "title": "The Hungry Wolf Knights",
+      "aired": "2014-05-03"
+    },
+    {
+      "ep": 181,
+      "type": "manga_canon",
+      "title": "Fairy Tail vs. Executioners",
+      "aired": "2014-05-10"
+    },
+    {
+      "ep": 182,
+      "type": "mixed_canon_filler",
+      "title": "Scorching Earth",
+      "aired": "2014-05-17"
+    },
+    {
+      "ep": 183,
+      "type": "mixed_canon_filler",
+      "title": "Our Place",
+      "aired": "2014-05-24"
+    },
+    {
+      "ep": 184,
+      "type": "manga_canon",
+      "title": "The Kingdom 'til Tomorrow",
+      "aired": "2014-05-31"
+    },
+    {
+      "ep": 185,
+      "type": "manga_canon",
+      "title": "Erza vs. Kagura",
+      "aired": "2014-06-07"
+    },
+    {
+      "ep": 186,
+      "type": "manga_canon",
+      "title": "A Future Racing Toward Despair",
+      "aired": "2014-06-14"
+    },
+    {
+      "ep": 187,
+      "type": "manga_canon",
+      "title": "Frog",
+      "aired": "2014-06-21"
+    },
+    {
+      "ep": 188,
+      "type": "manga_canon",
+      "title": "Roaring Thunder!",
+      "aired": "2014-06-28"
+    },
+    {
+      "ep": 189,
+      "type": "manga_canon",
+      "title": "Gloria",
+      "aired": "2014-07-05"
+    },
+    {
+      "ep": 190,
+      "type": "manga_canon",
+      "title": "The One Who Closes the Gate",
+      "aired": "2014-07-12"
+    },
+    {
+      "ep": 191,
+      "type": "manga_canon",
+      "title": "Natsu vs. Rogue",
+      "aired": "2014-07-19"
+    },
+    {
+      "ep": 192,
+      "type": "manga_canon",
+      "title": "For Me, Too",
+      "aired": "2014-07-26"
+    },
+    {
+      "ep": 193,
+      "type": "manga_canon",
+      "title": "Seven Dragons",
+      "aired": "2014-08-02"
+    },
+    {
+      "ep": 194,
+      "type": "manga_canon",
+      "title": "Zirconis' Magic",
+      "aired": "2014-08-09"
+    },
+    {
+      "ep": 195,
+      "type": "manga_canon",
+      "title": "People and People, Dragons and Dragons, People and Dragons",
+      "aired": "2014-08-16"
+    },
+    {
+      "ep": 196,
+      "type": "manga_canon",
+      "title": "Sin and Sacrifice",
+      "aired": "2014-08-23"
+    },
+    {
+      "ep": 197,
+      "type": "manga_canon",
+      "title": "Time of Life",
+      "aired": "2014-08-30"
+    },
+    {
+      "ep": 198,
+      "type": "manga_canon",
+      "title": "Fields of Gold",
+      "aired": "2014-09-06"
+    },
+    {
+      "ep": 199,
+      "type": "manga_canon",
+      "title": "The Grand Banquet",
+      "aired": "2014-09-13"
+    },
+    {
+      "ep": 200,
+      "type": "manga_canon",
+      "title": "Droplets of Time",
+      "aired": "2014-09-20"
+    },
+    {
+      "ep": 201,
+      "type": "mixed_canon_filler",
+      "title": "A Gift",
+      "aired": "2014-09-27"
+    },
+    {
+      "ep": 202,
+      "type": "filler",
+      "title": "Welcome Back, Frosch",
+      "aired": "2014-10-03"
+    },
+    {
+      "ep": 203,
+      "type": "filler",
+      "title": "Moulin Rouge",
+      "aired": "2014-10-11"
+    },
+    {
+      "ep": 204,
+      "type": "filler",
+      "title": "Full Effort Hospitality!",
+      "aired": "2014-10-18"
+    },
+    {
+      "ep": 205,
+      "type": "filler",
+      "title": "Signal of Rebellion",
+      "aired": "2014-10-25"
+    },
+    {
+      "ep": 206,
+      "type": "filler",
+      "title": "Library Panic",
+      "aired": "2014-11-01"
+    },
+    {
+      "ep": 207,
+      "type": "filler",
+      "title": "Hisui Rises!",
+      "aired": "2014-11-07"
+    },
+    {
+      "ep": 208,
+      "type": "filler",
+      "title": "Astral Spiritus",
+      "aired": "2014-11-14"
+    },
+    {
+      "ep": 209,
+      "type": "filler",
+      "title": "Wendy vs. Aquarius - Let's Have Fun in the Amusement Park!",
+      "aired": "2014-11-21"
+    },
+    {
+      "ep": 210,
+      "type": "filler",
+      "title": "Guild Deck vs. Celestial Deck",
+      "aired": "2014-11-28"
+    },
+    {
+      "ep": 211,
+      "type": "filler",
+      "title": "Gray vs. Cancer! Dance Battle!",
+      "aired": "2014-12-05"
+    },
+    {
+      "ep": 212,
+      "type": "filler",
+      "title": "Juvia vs. Aries! Desert Death Match!",
+      "aired": "2014-12-12"
+    },
+    {
+      "ep": 213,
+      "type": "filler",
+      "title": "Erza vs. Sagittarius! Horseback Showdown!",
+      "aired": "2014-12-19"
+    },
+    {
+      "ep": 214,
+      "type": "filler",
+      "title": "Natsu vs. Leo",
+      "aired": "2014-12-26"
+    },
+    {
+      "ep": 215,
+      "type": "filler",
+      "title": "Ophiuchus, the Snake Charmer",
+      "aired": "2015-01-09"
+    },
+    {
+      "ep": 216,
+      "type": "filler",
+      "title": "When the Stars Fall",
+      "aired": "2015-01-16"
+    },
+    {
+      "ep": 217,
+      "type": "filler",
+      "title": "Celestial Spirit Beast",
+      "aired": "2015-01-23"
+    },
+    {
+      "ep": 218,
+      "type": "filler",
+      "title": "Believe",
+      "aired": "2015-01-30"
+    },
+    {
+      "ep": 219,
+      "type": "filler",
+      "title": "What a Pure Heart Weaves",
+      "aired": "2015-02-06"
+    },
+    {
+      "ep": 220,
+      "type": "filler",
+      "title": "413 Days",
+      "aired": "2015-02-13"
+    },
+    {
+      "ep": 221,
+      "type": "filler",
+      "title": "The Labyrinth of White",
+      "aired": "2015-02-20"
+    },
+    {
+      "ep": 222,
+      "type": "filler",
+      "title": "Transform!",
+      "aired": "2015-02-28"
+    },
+    {
+      "ep": 223,
+      "type": "filler",
+      "title": "It's Kemo-Kemo!",
+      "aired": "2015-03-07"
+    },
+    {
+      "ep": 224,
+      "type": "filler",
+      "title": "The Place You Came To",
+      "aired": "2015-03-14"
+    },
+    {
+      "ep": 225,
+      "type": "filler",
+      "title": "Lightning Man",
+      "aired": "2015-03-21"
+    },
+    {
+      "ep": 226,
+      "type": "filler",
+      "title": "Fairy Tail of the Dead Meeeeeeeeen",
+      "aired": "2015-03-28"
+    },
+    {
+      "ep": 227,
+      "type": "manga_canon",
+      "title": "Morning of a New Adventure",
+      "aired": "2015-04-04"
+    },
+    {
+      "ep": 228,
+      "type": "manga_canon",
+      "title": "Wizards vs. Hunters",
+      "aired": "2015-04-11"
+    },
+    {
+      "ep": 229,
+      "type": "manga_canon",
+      "title": "Art of Regression",
+      "aired": "2015-04-18"
+    },
+    {
+      "ep": 230,
+      "type": "manga_canon",
+      "title": "The Demon Returns",
+      "aired": "2015-04-25"
+    },
+    {
+      "ep": 231,
+      "type": "manga_canon",
+      "title": "Gray vs. Doriate",
+      "aired": "2015-05-02"
+    },
+    {
+      "ep": 232,
+      "type": "manga_canon",
+      "title": "Voice of the Flame",
+      "aired": "2015-05-09"
+    },
+    {
+      "ep": 233,
+      "type": "manga_canon",
+      "title": "Song of the Fairies",
+      "aired": "2015-05-16"
+    },
+    {
+      "ep": 234,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter, Prologue - The Nine Demon Gates",
+      "aired": "2015-05-23"
+    },
+    {
+      "ep": 235,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter, Prologue - Fairies vs. Netherworld",
+      "aired": "2015-05-30"
+    },
+    {
+      "ep": 236,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter, Prologue - The White Legacy",
+      "aired": "2015-06-06"
+    },
+    {
+      "ep": 237,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter, Prologue - Natsu vs. Jackal",
+      "aired": "2015-06-13"
+    },
+    {
+      "ep": 238,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - Immorality and Sinners",
+      "aired": "2015-06-20"
+    },
+    {
+      "ep": 239,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - Jellal vs. Oración Seis",
+      "aired": "2015-06-27"
+    },
+    {
+      "ep": 240,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - A Place Reached by Prayer",
+      "aired": "2015-07-04"
+    },
+    {
+      "ep": 241,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - The Demon's Rebirth",
+      "aired": "2015-07-11"
+    },
+    {
+      "ep": 242,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - To Let Live or Die",
+      "aired": "2015-07-18"
+    },
+    {
+      "ep": 243,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - Wendy vs. Ezel",
+      "aired": "2015-07-25"
+    },
+    {
+      "ep": 244,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - Friends Forever",
+      "aired": "2015-08-01"
+    },
+    {
+      "ep": 245,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - Hell's Core",
+      "aired": "2015-08-08"
+    },
+    {
+      "ep": 246,
+      "type": "anime_canon",
+      "title": "Tartaros Chapter - Underworld King",
+      "aired": "2015-08-15"
+    },
+    {
+      "ep": 247,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - Alegria",
+      "aired": "2015-08-22"
+    },
+    {
+      "ep": 248,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - A Strike from the Stars",
+      "aired": "2015-08-29"
+    },
+    {
+      "ep": 249,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - Celestial Spirit King vs. Underworld King",
+      "aired": "2015-09-05"
+    },
+    {
+      "ep": 250,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - Erza vs. Minerva",
+      "aired": "2015-09-12"
+    },
+    {
+      "ep": 251,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - The Boy's Tale",
+      "aired": "2015-09-19"
+    },
+    {
+      "ep": 252,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - Gray vs. Silver",
+      "aired": "2015-09-26"
+    },
+    {
+      "ep": 253,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - A Silver Wish",
+      "aired": "2015-10-03"
+    },
+    {
+      "ep": 254,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - Air",
+      "aired": "2015-10-10"
+    },
+    {
+      "ep": 255,
+      "type": "mixed_canon_filler",
+      "title": "Tartaros Chapter - Steel",
+      "aired": "2015-10-17"
+    },
+    {
+      "ep": 256,
+      "type": "anime_canon",
+      "title": "Tartaros Chapter - Final Duels",
+      "aired": "2015-10-24"
+    },
+    {
+      "ep": 257,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - Wings of Despair",
+      "aired": "2015-10-31"
+    },
+    {
+      "ep": 258,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - Fire Dragon Iron Fist",
+      "aired": "2015-11-07"
+    },
+    {
+      "ep": 259,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - 00:00",
+      "aired": "2015-11-14"
+    },
+    {
+      "ep": 260,
+      "type": "mixed_canon_filler",
+      "title": "Tartaros Chapter - The Girl in the Crystal",
+      "aired": "2015-11-21"
+    },
+    {
+      "ep": 261,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - Absolute Demon",
+      "aired": "2015-11-28"
+    },
+    {
+      "ep": 262,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - Memento Mori",
+      "aired": "2015-12-05"
+    },
+    {
+      "ep": 263,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - Soaring Above Ishgar",
+      "aired": "2015-12-12"
+    },
+    {
+      "ep": 264,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter - Drops of Fire",
+      "aired": "2015-12-19"
+    },
+    {
+      "ep": 265,
+      "type": "manga_canon",
+      "title": "Tartaros Chapter, Finale - Where the Power of Life Lies",
+      "aired": "2015-12-26"
+    },
+    {
+      "ep": 266,
+      "type": "manga_canon",
+      "title": "Fairy Tail Zerø: The Fairy In Your Heart",
+      "aired": "2016-01-09"
+    },
+    {
+      "ep": 267,
+      "type": "manga_canon",
+      "title": "Fairy Tail Zerø: The Adventure Begins",
+      "aired": "2016-01-16"
+    },
+    {
+      "ep": 268,
+      "type": "filler",
+      "title": "Fairy Tail Zerø: Treasure Hunt",
+      "aired": "2016-01-23"
+    },
+    {
+      "ep": 269,
+      "type": "manga_canon",
+      "title": "Fairy Tail Zerø: Dancing with Blades",
+      "aired": "2016-01-30"
+    },
+    {
+      "ep": 270,
+      "type": "mixed_canon_filler",
+      "title": "Fairy Tail Zerø: Moonlit Lake",
+      "aired": "2016-02-06"
+    },
+    {
+      "ep": 271,
+      "type": "manga_canon",
+      "title": "Fairy Tail Zerø: Blue Skull",
+      "aired": "2016-02-13"
+    },
+    {
+      "ep": 272,
+      "type": "manga_canon",
+      "title": "Fairy Tail Zerø: Conveyer of Magic",
+      "aired": "2016-02-20"
+    },
+    {
+      "ep": 273,
+      "type": "manga_canon",
+      "title": "Fairy Tail Zerø: Treasure",
+      "aired": "2016-02-27"
+    },
+    {
+      "ep": 274,
+      "type": "manga_canon",
+      "title": "Fairy Tail Zerø: Law",
+      "aired": "2016-03-05"
+    },
+    {
+      "ep": 275,
+      "type": "manga_canon",
+      "title": "Fairy Tail Zerø: Eternal Adventure",
+      "aired": "2016-03-12"
+    },
+    {
+      "ep": 276,
+      "type": "manga_canon",
+      "title": "Challenger",
+      "aired": "2016-03-19"
+    },
+    {
+      "ep": 277,
+      "type": "manga_canon",
+      "title": "Message of Flame",
+      "aired": "2016-03-26"
+    },
+    {
+      "ep": 278,
+      "type": "manga_canon",
+      "title": "The Lamia Scale Thanksgiving Festival",
+      "aired": "2018-10-07"
+    },
+    {
+      "ep": 279,
+      "type": "manga_canon",
+      "title": "Because of Love",
+      "aired": "2018-10-14"
+    },
+    {
+      "ep": 280,
+      "type": "manga_canon",
+      "title": "Avatar",
+      "aired": "2018-10-21"
+    },
+    {
+      "ep": 281,
+      "type": "manga_canon",
+      "title": "Underground Clash",
+      "aired": "2018-10-28"
+    },
+    {
+      "ep": 282,
+      "type": "manga_canon",
+      "title": "The Purification Plan",
+      "aired": "2018-11-04"
+    },
+    {
+      "ep": 283,
+      "type": "manga_canon",
+      "title": "Ikusatsunagi",
+      "aired": "2018-11-11"
+    },
+    {
+      "ep": 284,
+      "type": "manga_canon",
+      "title": "Memoirs",
+      "aired": "2018-11-18"
+    },
+    {
+      "ep": 285,
+      "type": "manga_canon",
+      "title": "The 7th Guild Master",
+      "aired": "2018-11-25"
+    },
+    {
+      "ep": 286,
+      "type": "manga_canon",
+      "title": "Law of Space",
+      "aired": "2018-12-02"
+    },
+    {
+      "ep": 287,
+      "type": "manga_canon",
+      "title": "Emperor Spriggan",
+      "aired": "2018-12-09"
+    },
+    {
+      "ep": 288,
+      "type": "manga_canon",
+      "title": "To the God-Forsaken Land",
+      "aired": "2018-12-16"
+    },
+    {
+      "ep": 289,
+      "type": "manga_canon",
+      "title": "Mavis and Zeref",
+      "aired": "2018-12-23"
+    },
+    {
+      "ep": 290,
+      "type": "manga_canon",
+      "title": "Fairy Heart",
+      "aired": "2019-01-06"
+    },
+    {
+      "ep": 291,
+      "type": "manga_canon",
+      "title": "The Magnolia Defensive War",
+      "aired": "2019-01-13"
+    },
+    {
+      "ep": 292,
+      "type": "manga_canon",
+      "title": "Morning Star",
+      "aired": "2019-01-20"
+    },
+    {
+      "ep": 293,
+      "type": "manga_canon",
+      "title": "For Whom the Parfum Flows",
+      "aired": "2019-01-27"
+    },
+    {
+      "ep": 294,
+      "type": "manga_canon",
+      "title": "Natsu vs. Zeref",
+      "aired": "2019-02-03"
+    },
+    {
+      "ep": 295,
+      "type": "manga_canon",
+      "title": "Across 400 Years",
+      "aired": "2019-02-10"
+    },
+    {
+      "ep": 296,
+      "type": "manga_canon",
+      "title": "What I Want to Do",
+      "aired": "2019-02-17"
+    },
+    {
+      "ep": 297,
+      "type": "manga_canon",
+      "title": "Not Until the Battle is Over",
+      "aired": "2019-02-24"
+    },
+    {
+      "ep": 298,
+      "type": "manga_canon",
+      "title": "In a Silent Time",
+      "aired": "2019-03-03"
+    },
+    {
+      "ep": 299,
+      "type": "manga_canon",
+      "title": "Natsu, Revived!!",
+      "aired": "2019-03-10"
+    },
+    {
+      "ep": 300,
+      "type": "manga_canon",
+      "title": "Historia of Corpses",
+      "aired": "2019-03-17"
+    },
+    {
+      "ep": 301,
+      "type": "manga_canon",
+      "title": "Mettle",
+      "aired": "2019-03-24"
+    },
+    {
+      "ep": 302,
+      "type": "manga_canon",
+      "title": "The Third Seal",
+      "aired": "2019-03-31"
+    },
+    {
+      "ep": 303,
+      "type": "manga_canon",
+      "title": "Together, Always",
+      "aired": "2019-04-07"
+    },
+    {
+      "ep": 304,
+      "type": "manga_canon",
+      "title": "Fairy Tail Zero",
+      "aired": "2019-04-14"
+    },
+    {
+      "ep": 305,
+      "type": "manga_canon",
+      "title": "White Dragneel",
+      "aired": "2019-04-21"
+    },
+    {
+      "ep": 306,
+      "type": "manga_canon",
+      "title": "The Winter Wizard",
+      "aired": "2019-04-28"
+    },
+    {
+      "ep": 307,
+      "type": "manga_canon",
+      "title": "Gray and Juvia",
+      "aired": "2019-05-05"
+    },
+    {
+      "ep": 308,
+      "type": "manga_canon",
+      "title": "The Mightiest Demon of the Book of Zeref",
+      "aired": "2019-05-12"
+    },
+    {
+      "ep": 309,
+      "type": "manga_canon",
+      "title": "Broken Bonds",
+      "aired": "2019-05-19"
+    },
+    {
+      "ep": 310,
+      "type": "manga_canon",
+      "title": "Pleasure and Pain",
+      "aired": "2019-05-26"
+    },
+    {
+      "ep": 311,
+      "type": "manga_canon",
+      "title": "Natsu's Heart",
+      "aired": "2019-06-02"
+    },
+    {
+      "ep": 312,
+      "type": "mixed_canon_filler",
+      "title": "Sting, the White Shadow Dragon",
+      "aired": "2019-06-09"
+    },
+    {
+      "ep": 313,
+      "type": "manga_canon",
+      "title": "Dragon Seed",
+      "aired": "2019-06-16"
+    },
+    {
+      "ep": 314,
+      "type": "manga_canon",
+      "title": "Master Enchant",
+      "aired": "2019-06-23"
+    },
+    {
+      "ep": 315,
+      "type": "manga_canon",
+      "title": "Dragon or Demon",
+      "aired": "2019-06-30"
+    },
+    {
+      "ep": 316,
+      "type": "manga_canon",
+      "title": "Gray's Trump Card",
+      "aired": "2019-07-07"
+    },
+    {
+      "ep": 317,
+      "type": "manga_canon",
+      "title": "Dark Future",
+      "aired": "2019-07-14"
+    },
+    {
+      "ep": 318,
+      "type": "manga_canon",
+      "title": "My Name Is...",
+      "aired": "2019-07-21"
+    },
+    {
+      "ep": 319,
+      "type": "manga_canon",
+      "title": "Feelings",
+      "aired": "2019-07-28"
+    },
+    {
+      "ep": 320,
+      "type": "manga_canon",
+      "title": "Neo Eclipse",
+      "aired": "2019-08-04"
+    },
+    {
+      "ep": 321,
+      "type": "manga_canon",
+      "title": "Blind to Love",
+      "aired": "2019-08-11"
+    },
+    {
+      "ep": 322,
+      "type": "manga_canon",
+      "title": "The Gate of Vows",
+      "aired": "2019-08-18"
+    },
+    {
+      "ep": 323,
+      "type": "manga_canon",
+      "title": "Raging Fire of the Dragon",
+      "aired": "2019-08-25"
+    },
+    {
+      "ep": 324,
+      "type": "manga_canon",
+      "title": "When the Fire Dies",
+      "aired": "2019-09-01"
+    },
+    {
+      "ep": 325,
+      "type": "manga_canon",
+      "title": "World Destruction",
+      "aired": "2019-09-08"
+    },
+    {
+      "ep": 326,
+      "type": "manga_canon",
+      "title": "Magic of Hope",
+      "aired": "2019-09-15"
+    },
+    {
+      "ep": 327,
+      "type": "manga_canon",
+      "title": "Hearts Connected",
+      "aired": "2019-09-22"
+    },
+    {
+      "ep": 328,
+      "type": "manga_canon",
+      "title": "Dearest Friends",
+      "aired": "2019-09-29"
+    }
+  ]
+}

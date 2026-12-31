@@ -1,0 +1,3098 @@
+{
+  "slug": "naruto-shippuden",
+  "title": "Naruto Shippuden",
+  "sourceUrl": "https://www.animefillerlist.com/shows/naruto-shippuden",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 500,
+  "fillerCount": 203,
+  "fillerRanges": [
+    [
+      57,
+      71
+    ],
+    [
+      91,
+      112
+    ],
+    [
+      144,
+      151
+    ],
+    [
+      170,
+      171
+    ],
+    [
+      176,
+      196
+    ],
+    [
+      223,
+      242
+    ],
+    [
+      257,
+      260
+    ],
+    [
+      271,
+      271
+    ],
+    [
+      279,
+      281
+    ],
+    [
+      284,
+      295
+    ],
+    [
+      303,
+      320
+    ],
+    [
+      347,
+      361
+    ],
+    [
+      376,
+      377
+    ],
+    [
+      388,
+      390
+    ],
+    [
+      394,
+      413
+    ],
+    [
+      416,
+      417
+    ],
+    [
+      422,
+      423
+    ],
+    [
+      427,
+      450
+    ],
+    [
+      464,
+      468
+    ],
+    [
+      480,
+      483
+    ]
+  ],
+  "animeCanonRanges": [
+    [
+      28,
+      28
+    ]
+  ],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "mixed_canon_filler",
+      "title": "Homecoming",
+      "aired": "2007-02-15"
+    },
+    {
+      "ep": 2,
+      "type": "mixed_canon_filler",
+      "title": "The Akatsuki Makes Its Move",
+      "aired": "2007-02-15"
+    },
+    {
+      "ep": 3,
+      "type": "mixed_canon_filler",
+      "title": "The Results of Training",
+      "aired": "2007-02-22"
+    },
+    {
+      "ep": 4,
+      "type": "mixed_canon_filler",
+      "title": "The Jinchuriki of the Sand",
+      "aired": "2007-03-01"
+    },
+    {
+      "ep": 5,
+      "type": "mixed_canon_filler",
+      "title": "The Kazekage Stands Tall",
+      "aired": "2007-03-15"
+    },
+    {
+      "ep": 6,
+      "type": "mixed_canon_filler",
+      "title": "Mission Cleared",
+      "aired": "2007-03-29"
+    },
+    {
+      "ep": 7,
+      "type": "mixed_canon_filler",
+      "title": "Run, Kankuro",
+      "aired": "2007-03-29"
+    },
+    {
+      "ep": 8,
+      "type": "mixed_canon_filler",
+      "title": "Team Kakashi, Deployed",
+      "aired": "2007-04-12"
+    },
+    {
+      "ep": 9,
+      "type": "mixed_canon_filler",
+      "title": "The Jinchuriki's Tears",
+      "aired": "2007-04-12"
+    },
+    {
+      "ep": 10,
+      "type": "mixed_canon_filler",
+      "title": "Sealing Jutsu: Nine Phantom Dragons",
+      "aired": "2007-04-19"
+    },
+    {
+      "ep": 11,
+      "type": "mixed_canon_filler",
+      "title": "The Medical Ninja's Student",
+      "aired": "2007-04-26"
+    },
+    {
+      "ep": 12,
+      "type": "mixed_canon_filler",
+      "title": "The Retired Granny's Determination",
+      "aired": "2007-05-03"
+    },
+    {
+      "ep": 13,
+      "type": "mixed_canon_filler",
+      "title": "A Meeting With Destiny",
+      "aired": "2007-05-10"
+    },
+    {
+      "ep": 14,
+      "type": "mixed_canon_filler",
+      "title": "Naruto's Growth",
+      "aired": "2007-05-17"
+    },
+    {
+      "ep": 15,
+      "type": "mixed_canon_filler",
+      "title": "The Secret Weapon is Called....",
+      "aired": "2007-05-24"
+    },
+    {
+      "ep": 16,
+      "type": "mixed_canon_filler",
+      "title": "The Secret of Jinchuriki",
+      "aired": "2007-05-31"
+    },
+    {
+      "ep": 17,
+      "type": "mixed_canon_filler",
+      "title": "The Death of Gaara!",
+      "aired": "2007-06-07"
+    },
+    {
+      "ep": 18,
+      "type": "mixed_canon_filler",
+      "title": "Charge Tactic! Button Hook Entry!!",
+      "aired": "2007-06-21"
+    },
+    {
+      "ep": 19,
+      "type": "mixed_canon_filler",
+      "title": "Traps Activate! Team Guy's Enemies",
+      "aired": "2007-07-05"
+    },
+    {
+      "ep": 20,
+      "type": "manga_canon",
+      "title": "Hiruko vs. Two Kunoichi!",
+      "aired": "2007-07-19"
+    },
+    {
+      "ep": 21,
+      "type": "manga_canon",
+      "title": "Sasori's Real Face",
+      "aired": "2007-07-26"
+    },
+    {
+      "ep": 22,
+      "type": "manga_canon",
+      "title": "Chiyo's Secret Skills",
+      "aired": "2007-08-02"
+    },
+    {
+      "ep": 23,
+      "type": "manga_canon",
+      "title": "Father and Mother",
+      "aired": "2007-08-02"
+    },
+    {
+      "ep": 24,
+      "type": "mixed_canon_filler",
+      "title": "The Third Kazekage",
+      "aired": "2007-08-09"
+    },
+    {
+      "ep": 25,
+      "type": "mixed_canon_filler",
+      "title": "Three Minutes Between Life and Death",
+      "aired": "2007-08-16"
+    },
+    {
+      "ep": 26,
+      "type": "manga_canon",
+      "title": "Puppet Fight: 10 vs. 100!",
+      "aired": "2007-08-23"
+    },
+    {
+      "ep": 27,
+      "type": "manga_canon",
+      "title": "Impossible Dream",
+      "aired": "2007-08-30"
+    },
+    {
+      "ep": 28,
+      "type": "anime_canon",
+      "title": "Beasts! Alive Again!",
+      "aired": "2007-09-13"
+    },
+    {
+      "ep": 29,
+      "type": "manga_canon",
+      "title": "Kakashi Enlightened!",
+      "aired": "2007-09-27"
+    },
+    {
+      "ep": 30,
+      "type": "manga_canon",
+      "title": "Aesthetics of an Instant",
+      "aired": "2007-09-27"
+    },
+    {
+      "ep": 31,
+      "type": "manga_canon",
+      "title": "The Legacy!",
+      "aired": "2007-10-18"
+    },
+    {
+      "ep": 32,
+      "type": "manga_canon",
+      "title": "Return of the Kazekage",
+      "aired": "2007-10-25"
+    },
+    {
+      "ep": 33,
+      "type": "manga_canon",
+      "title": "The New Target",
+      "aired": "2007-11-08"
+    },
+    {
+      "ep": 34,
+      "type": "manga_canon",
+      "title": "Formation! New Team Kakashi!",
+      "aired": "2007-11-15"
+    },
+    {
+      "ep": 35,
+      "type": "manga_canon",
+      "title": "An Unnecessary Addition",
+      "aired": "2007-11-22"
+    },
+    {
+      "ep": 36,
+      "type": "manga_canon",
+      "title": "The Fake Smile",
+      "aired": "2007-11-29"
+    },
+    {
+      "ep": 37,
+      "type": "manga_canon",
+      "title": "Untitled",
+      "aired": "2007-11-29"
+    },
+    {
+      "ep": 38,
+      "type": "manga_canon",
+      "title": "Simulation",
+      "aired": "2007-12-06"
+    },
+    {
+      "ep": 39,
+      "type": "manga_canon",
+      "title": "The Tenchi Bridge",
+      "aired": "2007-12-13"
+    },
+    {
+      "ep": 40,
+      "type": "manga_canon",
+      "title": "Nine-Tails Unleashed",
+      "aired": "2007-12-20"
+    },
+    {
+      "ep": 41,
+      "type": "manga_canon",
+      "title": "The Top-Secret Mission Begins",
+      "aired": "2007-12-20"
+    },
+    {
+      "ep": 42,
+      "type": "manga_canon",
+      "title": "Orochimaru vs. Jinchuriki",
+      "aired": "2008-01-10"
+    },
+    {
+      "ep": 43,
+      "type": "manga_canon",
+      "title": "Sakura's Tears",
+      "aired": "2008-01-17"
+    },
+    {
+      "ep": 44,
+      "type": "manga_canon",
+      "title": "The Secret of the Battle!",
+      "aired": "2008-01-24"
+    },
+    {
+      "ep": 45,
+      "type": "mixed_canon_filler",
+      "title": "The Consequences of Betrayal",
+      "aired": "2008-01-31"
+    },
+    {
+      "ep": 46,
+      "type": "manga_canon",
+      "title": "The Unfinished Page",
+      "aired": "2008-02-07"
+    },
+    {
+      "ep": 47,
+      "type": "manga_canon",
+      "title": "Infiltration: The Den of the Snake!",
+      "aired": "2008-02-14"
+    },
+    {
+      "ep": 48,
+      "type": "manga_canon",
+      "title": "Bonds",
+      "aired": "2008-02-28"
+    },
+    {
+      "ep": 49,
+      "type": "mixed_canon_filler",
+      "title": "Something Important...",
+      "aired": "2008-03-06"
+    },
+    {
+      "ep": 50,
+      "type": "mixed_canon_filler",
+      "title": "The Picture Book's Story",
+      "aired": "2008-03-13"
+    },
+    {
+      "ep": 51,
+      "type": "manga_canon",
+      "title": "Reunion",
+      "aired": "2008-03-20"
+    },
+    {
+      "ep": 52,
+      "type": "manga_canon",
+      "title": "The Power of the Uchiha",
+      "aired": "2008-03-20"
+    },
+    {
+      "ep": 53,
+      "type": "manga_canon",
+      "title": "Title",
+      "aired": "2008-04-03"
+    },
+    {
+      "ep": 54,
+      "type": "mixed_canon_filler",
+      "title": "Nightmare",
+      "aired": "2008-04-03"
+    },
+    {
+      "ep": 55,
+      "type": "manga_canon",
+      "title": "Wind",
+      "aired": "2008-04-17"
+    },
+    {
+      "ep": 56,
+      "type": "mixed_canon_filler",
+      "title": "Squirming",
+      "aired": "2008-04-24"
+    },
+    {
+      "ep": 57,
+      "type": "filler",
+      "title": "Robbed of Sleep",
+      "aired": "2008-05-08"
+    },
+    {
+      "ep": 58,
+      "type": "filler",
+      "title": "Loneliness",
+      "aired": "2008-05-08"
+    },
+    {
+      "ep": 59,
+      "type": "filler",
+      "title": "A New Enemy",
+      "aired": "2008-05-15"
+    },
+    {
+      "ep": 60,
+      "type": "filler",
+      "title": "Impermanence",
+      "aired": "2008-05-22"
+    },
+    {
+      "ep": 61,
+      "type": "filler",
+      "title": "Contact",
+      "aired": "2008-05-29"
+    },
+    {
+      "ep": 62,
+      "type": "filler",
+      "title": "Teammate",
+      "aired": "2008-06-05"
+    },
+    {
+      "ep": 63,
+      "type": "filler",
+      "title": "The Two Kings",
+      "aired": "2008-06-19"
+    },
+    {
+      "ep": 64,
+      "type": "filler",
+      "title": "The Jet-Black Signal Fire",
+      "aired": "2008-07-03"
+    },
+    {
+      "ep": 65,
+      "type": "filler",
+      "title": "Lockdown of Darkness",
+      "aired": "2008-07-03"
+    },
+    {
+      "ep": 66,
+      "type": "filler",
+      "title": "Revived Souls",
+      "aired": "2008-07-10"
+    },
+    {
+      "ep": 67,
+      "type": "filler",
+      "title": "Everyone's Struggle to the Death",
+      "aired": "2008-07-24"
+    },
+    {
+      "ep": 68,
+      "type": "filler",
+      "title": "Moment of Awakening",
+      "aired": "2008-07-31"
+    },
+    {
+      "ep": 69,
+      "type": "filler",
+      "title": "Despair",
+      "aired": "2008-07-31"
+    },
+    {
+      "ep": 70,
+      "type": "filler",
+      "title": "Resonance",
+      "aired": "2008-08-07"
+    },
+    {
+      "ep": 71,
+      "type": "filler",
+      "title": "My Friend",
+      "aired": "2008-08-14"
+    },
+    {
+      "ep": 72,
+      "type": "manga_canon",
+      "title": "The Quietly Approaching Threat",
+      "aired": "2008-08-21"
+    },
+    {
+      "ep": 73,
+      "type": "manga_canon",
+      "title": "Akatsuki's Invasion",
+      "aired": "2008-08-28"
+    },
+    {
+      "ep": 74,
+      "type": "manga_canon",
+      "title": "Under the Starry Sky",
+      "aired": "2008-09-04"
+    },
+    {
+      "ep": 75,
+      "type": "manga_canon",
+      "title": "The Old Monk's Prayer",
+      "aired": "2008-09-11"
+    },
+    {
+      "ep": 76,
+      "type": "manga_canon",
+      "title": "The Next Step",
+      "aired": "2008-09-25"
+    },
+    {
+      "ep": 77,
+      "type": "manga_canon",
+      "title": "Climbing Silver",
+      "aired": "2008-09-25"
+    },
+    {
+      "ep": 78,
+      "type": "manga_canon",
+      "title": "The Judgment",
+      "aired": "2008-10-02"
+    },
+    {
+      "ep": 79,
+      "type": "manga_canon",
+      "title": "Unfulfilled Scream",
+      "aired": "2008-10-02"
+    },
+    {
+      "ep": 80,
+      "type": "manga_canon",
+      "title": "Last Words",
+      "aired": "2008-10-16"
+    },
+    {
+      "ep": 81,
+      "type": "manga_canon",
+      "title": "Sad News",
+      "aired": "2008-10-23"
+    },
+    {
+      "ep": 82,
+      "type": "manga_canon",
+      "title": "Team Ten",
+      "aired": "2008-10-30"
+    },
+    {
+      "ep": 83,
+      "type": "manga_canon",
+      "title": "Target: Locked On",
+      "aired": "2008-11-06"
+    },
+    {
+      "ep": 84,
+      "type": "manga_canon",
+      "title": "Kakuzu's Abilities",
+      "aired": "2008-11-13"
+    },
+    {
+      "ep": 85,
+      "type": "manga_canon",
+      "title": "Terrifying Secret",
+      "aired": "2008-11-20"
+    },
+    {
+      "ep": 86,
+      "type": "manga_canon",
+      "title": "Shikamaru's Genius",
+      "aired": "2008-12-04"
+    },
+    {
+      "ep": 87,
+      "type": "manga_canon",
+      "title": "When You Curse Someone, You Dig Your Own Grave",
+      "aired": "2008-12-04"
+    },
+    {
+      "ep": 88,
+      "type": "manga_canon",
+      "title": "Wind Style: Rasen Shuriken!",
+      "aired": "2008-12-11"
+    },
+    {
+      "ep": 89,
+      "type": "mixed_canon_filler",
+      "title": "The Price of Power",
+      "aired": "2008-12-18"
+    },
+    {
+      "ep": 90,
+      "type": "mixed_canon_filler",
+      "title": "A Shinobi's Determination",
+      "aired": "2008-12-25"
+    },
+    {
+      "ep": 91,
+      "type": "filler",
+      "title": "Orochimaru's Hideout Discovered",
+      "aired": "2009-01-08"
+    },
+    {
+      "ep": 92,
+      "type": "filler",
+      "title": "Encounter",
+      "aired": "2009-01-15"
+    },
+    {
+      "ep": 93,
+      "type": "filler",
+      "title": "Connecting Hearts",
+      "aired": "2009-01-22"
+    },
+    {
+      "ep": 94,
+      "type": "filler",
+      "title": "A Night of Rain",
+      "aired": "2009-01-29"
+    },
+    {
+      "ep": 95,
+      "type": "filler",
+      "title": "The Two Charms",
+      "aired": "2009-02-05"
+    },
+    {
+      "ep": 96,
+      "type": "filler",
+      "title": "The Unseeing Enemy",
+      "aired": "2009-02-12"
+    },
+    {
+      "ep": 97,
+      "type": "filler",
+      "title": "The Labyrinth of Distorted Reflection",
+      "aired": "2009-02-19"
+    },
+    {
+      "ep": 98,
+      "type": "filler",
+      "title": "The Target Appears",
+      "aired": "2009-02-26"
+    },
+    {
+      "ep": 99,
+      "type": "filler",
+      "title": "The Rampaging Tailed Beast",
+      "aired": "2009-03-05"
+    },
+    {
+      "ep": 100,
+      "type": "filler",
+      "title": "Inside the Mist",
+      "aired": "2009-03-12"
+    },
+    {
+      "ep": 101,
+      "type": "filler",
+      "title": "Everyone's Feelings",
+      "aired": "2009-03-26"
+    },
+    {
+      "ep": 102,
+      "type": "filler",
+      "title": "Regroup!",
+      "aired": "2009-03-26"
+    },
+    {
+      "ep": 103,
+      "type": "filler",
+      "title": "The Four-Corner Sealing Barrier",
+      "aired": "2009-04-09"
+    },
+    {
+      "ep": 104,
+      "type": "filler",
+      "title": "Breaking the Crystal Style",
+      "aired": "2009-04-09"
+    },
+    {
+      "ep": 105,
+      "type": "filler",
+      "title": "The Battle Over the Barrier",
+      "aired": "2009-04-16"
+    },
+    {
+      "ep": 106,
+      "type": "filler",
+      "title": "Red Camellia",
+      "aired": "2009-04-23"
+    },
+    {
+      "ep": 107,
+      "type": "filler",
+      "title": "Strange Bedfellows",
+      "aired": "2009-04-30"
+    },
+    {
+      "ep": 108,
+      "type": "filler",
+      "title": "Guidepost of the Camellia",
+      "aired": "2009-05-07"
+    },
+    {
+      "ep": 109,
+      "type": "filler",
+      "title": "Cursed Seal Counterattack",
+      "aired": "2009-05-14"
+    },
+    {
+      "ep": 110,
+      "type": "filler",
+      "title": "Memory of Guilt",
+      "aired": "2009-05-21"
+    },
+    {
+      "ep": 111,
+      "type": "filler",
+      "title": "Shattered Promise",
+      "aired": "2009-05-28"
+    },
+    {
+      "ep": 112,
+      "type": "filler",
+      "title": "A Place to Return To",
+      "aired": "2009-06-04"
+    },
+    {
+      "ep": 113,
+      "type": "mixed_canon_filler",
+      "title": "The Serpent's Pupil",
+      "aired": "2009-06-11"
+    },
+    {
+      "ep": 114,
+      "type": "manga_canon",
+      "title": "Eye of a Hawk",
+      "aired": "2009-06-18"
+    },
+    {
+      "ep": 115,
+      "type": "mixed_canon_filler",
+      "title": "Zabuza's Blade",
+      "aired": "2009-06-25"
+    },
+    {
+      "ep": 116,
+      "type": "manga_canon",
+      "title": "Guardian of the Iron Wall",
+      "aired": "2009-07-02"
+    },
+    {
+      "ep": 117,
+      "type": "manga_canon",
+      "title": "Jugo of the Northern Hideout",
+      "aired": "2009-07-09"
+    },
+    {
+      "ep": 118,
+      "type": "manga_canon",
+      "title": "Formation!",
+      "aired": "2009-07-23"
+    },
+    {
+      "ep": 119,
+      "type": "manga_canon",
+      "title": "Kakashi Chronicles: A Boy's Life on the Battlefield, Part 1",
+      "aired": "2009-07-30"
+    },
+    {
+      "ep": 120,
+      "type": "manga_canon",
+      "title": "Kakashi Chronicles: A Boy's Life on the Battlefield, Part 2",
+      "aired": "2009-07-30"
+    },
+    {
+      "ep": 121,
+      "type": "manga_canon",
+      "title": "Assemble",
+      "aired": "2009-08-06"
+    },
+    {
+      "ep": 122,
+      "type": "manga_canon",
+      "title": "The Hunt",
+      "aired": "2009-08-13"
+    },
+    {
+      "ep": 123,
+      "type": "manga_canon",
+      "title": "Clash!",
+      "aired": "2009-08-20"
+    },
+    {
+      "ep": 124,
+      "type": "manga_canon",
+      "title": "Art",
+      "aired": "2009-08-27"
+    },
+    {
+      "ep": 125,
+      "type": "manga_canon",
+      "title": "Disappearance",
+      "aired": "2009-09-03"
+    },
+    {
+      "ep": 126,
+      "type": "manga_canon",
+      "title": "Twilight",
+      "aired": "2009-09-10"
+    },
+    {
+      "ep": 127,
+      "type": "mixed_canon_filler",
+      "title": "Tales of a Gutsy Ninja ~Jiraiya Ninja Scroll~ Part 1",
+      "aired": "2009-09-24"
+    },
+    {
+      "ep": 128,
+      "type": "mixed_canon_filler",
+      "title": "Tales of a Gutsy Ninja ~Jiraiya Ninja Scroll~ Part 2",
+      "aired": "2009-09-24"
+    },
+    {
+      "ep": 129,
+      "type": "manga_canon",
+      "title": "Infiltrate! The Village Hidden in the Rain",
+      "aired": "2009-10-08"
+    },
+    {
+      "ep": 130,
+      "type": "manga_canon",
+      "title": "The Man Who Became God",
+      "aired": "2009-10-08"
+    },
+    {
+      "ep": 131,
+      "type": "manga_canon",
+      "title": "Honored Sage Mode!",
+      "aired": "2009-10-15"
+    },
+    {
+      "ep": 132,
+      "type": "manga_canon",
+      "title": "In Attendance, the Six Paths of Pain",
+      "aired": "2009-10-22"
+    },
+    {
+      "ep": 133,
+      "type": "manga_canon",
+      "title": "The Tale of Jiraiya the Gallant",
+      "aired": "2009-10-29"
+    },
+    {
+      "ep": 134,
+      "type": "manga_canon",
+      "title": "Banquet Invitation",
+      "aired": "2009-11-05"
+    },
+    {
+      "ep": 135,
+      "type": "manga_canon",
+      "title": "The Longest Moment...",
+      "aired": "2009-11-19"
+    },
+    {
+      "ep": 136,
+      "type": "manga_canon",
+      "title": "The Light & Dark of the Mangekyo Sharingan",
+      "aired": "2009-11-19"
+    },
+    {
+      "ep": 137,
+      "type": "manga_canon",
+      "title": "Amaterasu!",
+      "aired": "2009-11-26"
+    },
+    {
+      "ep": 138,
+      "type": "manga_canon",
+      "title": "The End",
+      "aired": "2009-12-03"
+    },
+    {
+      "ep": 139,
+      "type": "manga_canon",
+      "title": "The Mystery of Tobi",
+      "aired": "2009-12-10"
+    },
+    {
+      "ep": 140,
+      "type": "manga_canon",
+      "title": "Fate",
+      "aired": "2009-12-17"
+    },
+    {
+      "ep": 141,
+      "type": "manga_canon",
+      "title": "Truth",
+      "aired": "2009-12-24"
+    },
+    {
+      "ep": 142,
+      "type": "manga_canon",
+      "title": "Battle of Unraikyo",
+      "aired": "2010-01-07"
+    },
+    {
+      "ep": 143,
+      "type": "manga_canon",
+      "title": "The Eight Tails Vs. Sasuke",
+      "aired": "2010-01-14"
+    },
+    {
+      "ep": 144,
+      "type": "filler",
+      "title": "Wanderer",
+      "aired": "2010-01-21"
+    },
+    {
+      "ep": 145,
+      "type": "filler",
+      "title": "Successor of the Forbidden Jutsu",
+      "aired": "2010-01-28"
+    },
+    {
+      "ep": 146,
+      "type": "filler",
+      "title": "The Successor's Wish",
+      "aired": "2010-02-04"
+    },
+    {
+      "ep": 147,
+      "type": "filler",
+      "title": "Rogue Ninja's Past",
+      "aired": "2010-02-11"
+    },
+    {
+      "ep": 148,
+      "type": "filler",
+      "title": "Heir to Darkness",
+      "aired": "2010-02-18"
+    },
+    {
+      "ep": 149,
+      "type": "filler",
+      "title": "Separation",
+      "aired": "2010-02-25"
+    },
+    {
+      "ep": 150,
+      "type": "filler",
+      "title": "The Forbidden Jutsu Released",
+      "aired": "2010-03-04"
+    },
+    {
+      "ep": 151,
+      "type": "filler",
+      "title": "Master and Student",
+      "aired": "2010-03-11"
+    },
+    {
+      "ep": 152,
+      "type": "manga_canon",
+      "title": "Somber News",
+      "aired": "2010-03-25"
+    },
+    {
+      "ep": 153,
+      "type": "manga_canon",
+      "title": "Following the Master's Shadow",
+      "aired": "2010-03-25"
+    },
+    {
+      "ep": 154,
+      "type": "manga_canon",
+      "title": "Decryption",
+      "aired": "2010-04-08"
+    },
+    {
+      "ep": 155,
+      "type": "manga_canon",
+      "title": "The First Challenge",
+      "aired": "2010-04-08"
+    },
+    {
+      "ep": 156,
+      "type": "manga_canon",
+      "title": "Surpassing the Master",
+      "aired": "2010-04-15"
+    },
+    {
+      "ep": 157,
+      "type": "manga_canon",
+      "title": "Assault On the Leaf Village!",
+      "aired": "2010-04-22"
+    },
+    {
+      "ep": 158,
+      "type": "manga_canon",
+      "title": "Power to Believe",
+      "aired": "2010-04-29"
+    },
+    {
+      "ep": 159,
+      "type": "manga_canon",
+      "title": "Pain Vs. Kakashi",
+      "aired": "2010-05-06"
+    },
+    {
+      "ep": 160,
+      "type": "manga_canon",
+      "title": "Mystery of Pain",
+      "aired": "2010-05-13"
+    },
+    {
+      "ep": 161,
+      "type": "manga_canon",
+      "title": "Surname Is Sarutobi! Given Name, Konohamaru!",
+      "aired": "2010-05-20"
+    },
+    {
+      "ep": 162,
+      "type": "manga_canon",
+      "title": "Pain to the World",
+      "aired": "2010-05-27"
+    },
+    {
+      "ep": 163,
+      "type": "manga_canon",
+      "title": "Explosion! Sage Mode",
+      "aired": "2010-06-03"
+    },
+    {
+      "ep": 164,
+      "type": "manga_canon",
+      "title": "Danger! Sage Mode Limit Reached",
+      "aired": "2010-06-10"
+    },
+    {
+      "ep": 165,
+      "type": "manga_canon",
+      "title": "Nine Tails, Captured!",
+      "aired": "2010-06-17"
+    },
+    {
+      "ep": 166,
+      "type": "manga_canon",
+      "title": "Confessions",
+      "aired": "2010-06-24"
+    },
+    {
+      "ep": 167,
+      "type": "manga_canon",
+      "title": "Planetary Devastation",
+      "aired": "2010-07-01"
+    },
+    {
+      "ep": 168,
+      "type": "manga_canon",
+      "title": "Fourth Hokage",
+      "aired": "2010-07-15"
+    },
+    {
+      "ep": 169,
+      "type": "manga_canon",
+      "title": "The Two Students",
+      "aired": "2010-07-22"
+    },
+    {
+      "ep": 170,
+      "type": "filler",
+      "title": "Big Adventure! The Quest for the Fourth Hokage's Legacy, Part 1",
+      "aired": "2010-07-29"
+    },
+    {
+      "ep": 171,
+      "type": "filler",
+      "title": "Big Adventure! The Quest for the Fourth Hokage's Legacy, Part 2",
+      "aired": "2010-07-29"
+    },
+    {
+      "ep": 172,
+      "type": "manga_canon",
+      "title": "Meeting",
+      "aired": "2010-08-05"
+    },
+    {
+      "ep": 173,
+      "type": "manga_canon",
+      "title": "Origin of Pain",
+      "aired": "2010-08-12"
+    },
+    {
+      "ep": 174,
+      "type": "manga_canon",
+      "title": "Tale of Naruto Uzumaki",
+      "aired": "2010-08-19"
+    },
+    {
+      "ep": 175,
+      "type": "manga_canon",
+      "title": "Hero of the Hidden Leaf",
+      "aired": "2010-08-26"
+    },
+    {
+      "ep": 176,
+      "type": "filler",
+      "title": "Rookie Instructor Iruka",
+      "aired": "2010-09-02"
+    },
+    {
+      "ep": 177,
+      "type": "filler",
+      "title": "Iruka's Ordeal",
+      "aired": "2010-09-09"
+    },
+    {
+      "ep": 178,
+      "type": "filler",
+      "title": "Iruka's Decision",
+      "aired": "2010-09-16"
+    },
+    {
+      "ep": 179,
+      "type": "filler",
+      "title": "Kakashi Hatake, the Jonin in Charge",
+      "aired": "2010-09-30"
+    },
+    {
+      "ep": 180,
+      "type": "filler",
+      "title": "Inari's Courage Put to the Test",
+      "aired": "2010-10-07"
+    },
+    {
+      "ep": 181,
+      "type": "filler",
+      "title": "Naruto's School of Revenge",
+      "aired": "2010-10-14"
+    },
+    {
+      "ep": 182,
+      "type": "filler",
+      "title": "Gaara's Bond",
+      "aired": "2010-10-21"
+    },
+    {
+      "ep": 183,
+      "type": "filler",
+      "title": "Naruto: Outbreak",
+      "aired": "2010-10-28"
+    },
+    {
+      "ep": 184,
+      "type": "filler",
+      "title": "Deploy! Team Tenten",
+      "aired": "2010-11-04"
+    },
+    {
+      "ep": 185,
+      "type": "filler",
+      "title": "Animal District",
+      "aired": "2010-11-11"
+    },
+    {
+      "ep": 186,
+      "type": "filler",
+      "title": "Ah, the Medicine of Youth",
+      "aired": "2010-11-18"
+    },
+    {
+      "ep": 187,
+      "type": "filler",
+      "title": "Gutsy Master and Student: The Training",
+      "aired": "2010-11-25"
+    },
+    {
+      "ep": 188,
+      "type": "filler",
+      "title": "Record of the Gutsy Ninja Master and Student",
+      "aired": "2010-11-25"
+    },
+    {
+      "ep": 189,
+      "type": "filler",
+      "title": "Sasuke's Paw Encyclopedia",
+      "aired": "2010-12-02"
+    },
+    {
+      "ep": 190,
+      "type": "filler",
+      "title": "Naruto and the Old Soldier",
+      "aired": "2010-12-09"
+    },
+    {
+      "ep": 191,
+      "type": "filler",
+      "title": "Kakashi Love Song",
+      "aired": "2010-12-16"
+    },
+    {
+      "ep": 192,
+      "type": "filler",
+      "title": "Neji Chronicles",
+      "aired": "2010-12-23"
+    },
+    {
+      "ep": 193,
+      "type": "filler",
+      "title": "The Man Who Died Twice",
+      "aired": "2011-01-06"
+    },
+    {
+      "ep": 194,
+      "type": "filler",
+      "title": "The Worst Three-Legged Race",
+      "aired": "2011-01-13"
+    },
+    {
+      "ep": 195,
+      "type": "filler",
+      "title": "Team 10's Teamwork",
+      "aired": "2011-01-20"
+    },
+    {
+      "ep": 196,
+      "type": "filler",
+      "title": "Drive Towards Darkness",
+      "aired": "2011-01-27"
+    },
+    {
+      "ep": 197,
+      "type": "manga_canon",
+      "title": "The Sixth Hokage Danzo",
+      "aired": "2011-02-10"
+    },
+    {
+      "ep": 198,
+      "type": "manga_canon",
+      "title": "Five Kage Summit's Eve",
+      "aired": "2011-02-10"
+    },
+    {
+      "ep": 199,
+      "type": "manga_canon",
+      "title": "Enter the Five Kage!",
+      "aired": "2011-02-17"
+    },
+    {
+      "ep": 200,
+      "type": "manga_canon",
+      "title": "Naruto's Plea",
+      "aired": "2011-02-24"
+    },
+    {
+      "ep": 201,
+      "type": "manga_canon",
+      "title": "Painful Decision",
+      "aired": "2011-03-03"
+    },
+    {
+      "ep": 202,
+      "type": "manga_canon",
+      "title": "Racing Lightning",
+      "aired": "2011-03-10"
+    },
+    {
+      "ep": 203,
+      "type": "manga_canon",
+      "title": "Sasuke's Ninja Way",
+      "aired": "2011-03-17"
+    },
+    {
+      "ep": 204,
+      "type": "manga_canon",
+      "title": "Power of the Five Kage",
+      "aired": "2011-03-24"
+    },
+    {
+      "ep": 205,
+      "type": "manga_canon",
+      "title": "Declaration of War",
+      "aired": "2011-03-31"
+    },
+    {
+      "ep": 206,
+      "type": "manga_canon",
+      "title": "Sakura's Feelings",
+      "aired": "2011-04-07"
+    },
+    {
+      "ep": 207,
+      "type": "manga_canon",
+      "title": "The Tailed Beast vs. The Tailless Tailed Beast",
+      "aired": "2011-04-14"
+    },
+    {
+      "ep": 208,
+      "type": "manga_canon",
+      "title": "As One's Friend",
+      "aired": "2011-04-21"
+    },
+    {
+      "ep": 209,
+      "type": "manga_canon",
+      "title": "Danzo's Right Arm",
+      "aired": "2011-04-28"
+    },
+    {
+      "ep": 210,
+      "type": "manga_canon",
+      "title": "The Forbidden Visual Jutsu",
+      "aired": "2011-05-05"
+    },
+    {
+      "ep": 211,
+      "type": "manga_canon",
+      "title": "Danzo Shimura",
+      "aired": "2011-05-12"
+    },
+    {
+      "ep": 212,
+      "type": "manga_canon",
+      "title": "Sakura's Resolve",
+      "aired": "2011-05-19"
+    },
+    {
+      "ep": 213,
+      "type": "mixed_canon_filler",
+      "title": "Lost Bonds",
+      "aired": "2011-05-26"
+    },
+    {
+      "ep": 214,
+      "type": "manga_canon",
+      "title": "The Burden",
+      "aired": "2011-06-02"
+    },
+    {
+      "ep": 215,
+      "type": "manga_canon",
+      "title": "Two Fates",
+      "aired": "2011-06-09"
+    },
+    {
+      "ep": 216,
+      "type": "manga_canon",
+      "title": "High-Level Shinobi",
+      "aired": "2011-06-16"
+    },
+    {
+      "ep": 217,
+      "type": "manga_canon",
+      "title": "The Infiltrator",
+      "aired": "2011-06-23"
+    },
+    {
+      "ep": 218,
+      "type": "manga_canon",
+      "title": "The Five Great Nations Mobilize",
+      "aired": "2011-06-30"
+    },
+    {
+      "ep": 219,
+      "type": "manga_canon",
+      "title": "Kakashi Hatake, The Hokage",
+      "aired": "2011-07-07"
+    },
+    {
+      "ep": 220,
+      "type": "manga_canon",
+      "title": "Prophecy of the Great Lord Elder",
+      "aired": "2011-07-21"
+    },
+    {
+      "ep": 221,
+      "type": "manga_canon",
+      "title": "Storage",
+      "aired": "2011-07-28"
+    },
+    {
+      "ep": 222,
+      "type": "manga_canon",
+      "title": "The Five Kage's Decision",
+      "aired": "2011-07-28"
+    },
+    {
+      "ep": 223,
+      "type": "filler",
+      "title": "The Young Man and the Sea",
+      "aired": "2011-08-04"
+    },
+    {
+      "ep": 224,
+      "type": "filler",
+      "title": "The Ninja of Benisu",
+      "aired": "2011-08-11"
+    },
+    {
+      "ep": 225,
+      "type": "filler",
+      "title": "The Cursed Ghost Ship",
+      "aired": "2011-08-18"
+    },
+    {
+      "ep": 226,
+      "type": "filler",
+      "title": "Battleship Island",
+      "aired": "2011-08-25"
+    },
+    {
+      "ep": 227,
+      "type": "filler",
+      "title": "The Forgotten Island",
+      "aired": "2011-09-01"
+    },
+    {
+      "ep": 228,
+      "type": "filler",
+      "title": "Fight! Rock Lee!",
+      "aired": "2011-09-08"
+    },
+    {
+      "ep": 229,
+      "type": "filler",
+      "title": "Eat or Die! Mushrooms from Hell",
+      "aired": "2011-09-22"
+    },
+    {
+      "ep": 230,
+      "type": "filler",
+      "title": "Revenge of the Shadow Clones",
+      "aired": "2011-09-29"
+    },
+    {
+      "ep": 231,
+      "type": "filler",
+      "title": "The Closed Route",
+      "aired": "2011-10-06"
+    },
+    {
+      "ep": 232,
+      "type": "filler",
+      "title": "The Girls Get-Together",
+      "aired": "2011-10-13"
+    },
+    {
+      "ep": 233,
+      "type": "filler",
+      "title": "Naruto's Imposter",
+      "aired": "2011-10-20"
+    },
+    {
+      "ep": 234,
+      "type": "filler",
+      "title": "Naruto's Favorite Student",
+      "aired": "2011-10-27"
+    },
+    {
+      "ep": 235,
+      "type": "filler",
+      "title": "The Kunoichi of Nadeshiko Village",
+      "aired": "2011-11-03"
+    },
+    {
+      "ep": 236,
+      "type": "filler",
+      "title": "Friends You Can Count On",
+      "aired": "2011-11-10"
+    },
+    {
+      "ep": 237,
+      "type": "filler",
+      "title": "Ah, My Hero Lady Tsunade!",
+      "aired": "2011-11-24"
+    },
+    {
+      "ep": 238,
+      "type": "filler",
+      "title": "Sai's Day Off",
+      "aired": "2011-12-01"
+    },
+    {
+      "ep": 239,
+      "type": "filler",
+      "title": "The Legendary Ino-Shika-Cho Trio",
+      "aired": "2011-12-08"
+    },
+    {
+      "ep": 240,
+      "type": "filler",
+      "title": "Kiba's Determination",
+      "aired": "2011-12-15"
+    },
+    {
+      "ep": 241,
+      "type": "filler",
+      "title": "Kakashi, My Eternal Rival!",
+      "aired": "2011-12-22"
+    },
+    {
+      "ep": 242,
+      "type": "filler",
+      "title": "Naruto's Vow",
+      "aired": "2011-12-28"
+    },
+    {
+      "ep": 243,
+      "type": "manga_canon",
+      "title": "Land Ahoy! Is This the Island of Paradise?",
+      "aired": "2012-01-05"
+    },
+    {
+      "ep": 244,
+      "type": "manga_canon",
+      "title": "Killer Bee and Motoi",
+      "aired": "2012-01-12"
+    },
+    {
+      "ep": 245,
+      "type": "manga_canon",
+      "title": "The Next Challenge! Naruto vs. The Nine Tails!!",
+      "aired": "2012-01-19"
+    },
+    {
+      "ep": 246,
+      "type": "manga_canon",
+      "title": "The Orange Spark",
+      "aired": "2012-01-26"
+    },
+    {
+      "ep": 247,
+      "type": "manga_canon",
+      "title": "Target: Nine Tails",
+      "aired": "2012-02-02"
+    },
+    {
+      "ep": 248,
+      "type": "manga_canon",
+      "title": "The Fourth Hokage's Death Match",
+      "aired": "2012-02-09"
+    },
+    {
+      "ep": 249,
+      "type": "manga_canon",
+      "title": "Thank You",
+      "aired": "2012-02-09"
+    },
+    {
+      "ep": 250,
+      "type": "manga_canon",
+      "title": "Battle in Paradise! the Odd Beast vs. the Monster!",
+      "aired": "2012-02-16"
+    },
+    {
+      "ep": 251,
+      "type": "manga_canon",
+      "title": "The Man Named Kisame",
+      "aired": "2012-02-23"
+    },
+    {
+      "ep": 252,
+      "type": "manga_canon",
+      "title": "The Angelic Herald of Death",
+      "aired": "2012-03-01"
+    },
+    {
+      "ep": 253,
+      "type": "manga_canon",
+      "title": "The Bridge to Peace",
+      "aired": "2012-03-08"
+    },
+    {
+      "ep": 254,
+      "type": "mixed_canon_filler",
+      "title": "The Super Secret S-Rank Mission",
+      "aired": "2012-03-15"
+    },
+    {
+      "ep": 255,
+      "type": "manga_canon",
+      "title": "The Artist Returns",
+      "aired": "2012-03-22"
+    },
+    {
+      "ep": 256,
+      "type": "manga_canon",
+      "title": "Assemble! Allied Shinobi Forces!",
+      "aired": "2012-03-29"
+    },
+    {
+      "ep": 257,
+      "type": "filler",
+      "title": "Meeting",
+      "aired": "2012-04-05"
+    },
+    {
+      "ep": 258,
+      "type": "filler",
+      "title": "Rivals",
+      "aired": "2012-04-12"
+    },
+    {
+      "ep": 259,
+      "type": "filler",
+      "title": "Rift",
+      "aired": "2012-04-19"
+    },
+    {
+      "ep": 260,
+      "type": "filler",
+      "title": "Parting",
+      "aired": "2012-04-26"
+    },
+    {
+      "ep": 261,
+      "type": "manga_canon",
+      "title": "For My Friend",
+      "aired": "2012-05-03"
+    },
+    {
+      "ep": 262,
+      "type": "manga_canon",
+      "title": "War Begins!",
+      "aired": "2012-05-10"
+    },
+    {
+      "ep": 263,
+      "type": "manga_canon",
+      "title": "Sai and Shin",
+      "aired": "2012-05-17"
+    },
+    {
+      "ep": 264,
+      "type": "manga_canon",
+      "title": "Secrets of the Reanimation Jutsu",
+      "aired": "2012-05-24"
+    },
+    {
+      "ep": 265,
+      "type": "manga_canon",
+      "title": "An Old Nemesis Returns",
+      "aired": "2012-05-31"
+    },
+    {
+      "ep": 266,
+      "type": "manga_canon",
+      "title": "The First and Last Opponent",
+      "aired": "2012-06-07"
+    },
+    {
+      "ep": 267,
+      "type": "manga_canon",
+      "title": "The Brilliant Military Advisor of the Hidden Leaf",
+      "aired": "2012-06-21"
+    },
+    {
+      "ep": 268,
+      "type": "manga_canon",
+      "title": "Battleground!",
+      "aired": "2012-06-28"
+    },
+    {
+      "ep": 269,
+      "type": "manga_canon",
+      "title": "Forbidden Words",
+      "aired": "2012-07-05"
+    },
+    {
+      "ep": 270,
+      "type": "manga_canon",
+      "title": "Golden Bonds",
+      "aired": "2012-07-19"
+    },
+    {
+      "ep": 271,
+      "type": "filler",
+      "title": "Road to Sakura",
+      "aired": "2012-07-26"
+    },
+    {
+      "ep": 272,
+      "type": "manga_canon",
+      "title": "Mifune vs. Hanzo",
+      "aired": "2012-08-02"
+    },
+    {
+      "ep": 273,
+      "type": "manga_canon",
+      "title": "True Kindness",
+      "aired": "2012-08-09"
+    },
+    {
+      "ep": 274,
+      "type": "manga_canon",
+      "title": "The Complete Ino-Shika-Cho Formation!",
+      "aired": "2012-08-09"
+    },
+    {
+      "ep": 275,
+      "type": "manga_canon",
+      "title": "A Message from the Heart",
+      "aired": "2012-08-16"
+    },
+    {
+      "ep": 276,
+      "type": "manga_canon",
+      "title": "Attack of the Gedo Statue",
+      "aired": "2012-08-23"
+    },
+    {
+      "ep": 277,
+      "type": "manga_canon",
+      "title": "Unison Sign",
+      "aired": "2012-08-30"
+    },
+    {
+      "ep": 278,
+      "type": "manga_canon",
+      "title": "Medic Ninja in Danger",
+      "aired": "2012-09-06"
+    },
+    {
+      "ep": 279,
+      "type": "filler",
+      "title": "White Zetsu's Trap",
+      "aired": "2012-09-13"
+    },
+    {
+      "ep": 280,
+      "type": "filler",
+      "title": "Aesthetics of an Artist",
+      "aired": "2012-09-20"
+    },
+    {
+      "ep": 281,
+      "type": "filler",
+      "title": "The Allied Mom Force!",
+      "aired": "2012-09-27"
+    },
+    {
+      "ep": 282,
+      "type": "manga_canon",
+      "title": "The Secret Origin of the Ultimate Tag Team!",
+      "aired": "2012-10-04"
+    },
+    {
+      "ep": 283,
+      "type": "manga_canon",
+      "title": "Two Suns",
+      "aired": "2012-10-11"
+    },
+    {
+      "ep": 284,
+      "type": "filler",
+      "title": "Helmet Splitter: Jinin Akebino!",
+      "aired": "2012-10-18"
+    },
+    {
+      "ep": 285,
+      "type": "filler",
+      "title": "User of the Scorch Style: Pakura of the Sand!",
+      "aired": "2012-10-25"
+    },
+    {
+      "ep": 286,
+      "type": "filler",
+      "title": "Things You Can't Get Back",
+      "aired": "2012-11-01"
+    },
+    {
+      "ep": 287,
+      "type": "filler",
+      "title": "One Worth Betting On",
+      "aired": "2012-11-01"
+    },
+    {
+      "ep": 288,
+      "type": "filler",
+      "title": "Danger: Jinpachi and Kushimaru!",
+      "aired": "2012-11-08"
+    },
+    {
+      "ep": 289,
+      "type": "filler",
+      "title": "The Lightning Blade: Ameyuri Ringo!",
+      "aired": "2012-11-15"
+    },
+    {
+      "ep": 290,
+      "type": "filler",
+      "title": "Power: Episode 1",
+      "aired": "2012-11-22"
+    },
+    {
+      "ep": 291,
+      "type": "filler",
+      "title": "Power: Episode 2",
+      "aired": "2012-11-29"
+    },
+    {
+      "ep": 292,
+      "type": "filler",
+      "title": "Power: Episode 3",
+      "aired": "2012-12-06"
+    },
+    {
+      "ep": 293,
+      "type": "filler",
+      "title": "Power: Episode 4",
+      "aired": "2012-12-13"
+    },
+    {
+      "ep": 294,
+      "type": "filler",
+      "title": "Power: Episode 5",
+      "aired": "2012-12-20"
+    },
+    {
+      "ep": 295,
+      "type": "filler",
+      "title": "Power: Episode Final",
+      "aired": "2013-01-10"
+    },
+    {
+      "ep": 296,
+      "type": "mixed_canon_filler",
+      "title": "Naruto Enters the Battle",
+      "aired": "2013-01-17"
+    },
+    {
+      "ep": 297,
+      "type": "manga_canon",
+      "title": "A Father's Hope, a Mother's Love",
+      "aired": "2013-01-24"
+    },
+    {
+      "ep": 298,
+      "type": "manga_canon",
+      "title": "Contact! Naruto vs. Itachi",
+      "aired": "2013-01-31"
+    },
+    {
+      "ep": 299,
+      "type": "manga_canon",
+      "title": "The Acknowledged One",
+      "aired": "2013-02-07"
+    },
+    {
+      "ep": 300,
+      "type": "manga_canon",
+      "title": "The Mizukage, the Giant Clam, and the Mirage",
+      "aired": "2013-02-14"
+    },
+    {
+      "ep": 301,
+      "type": "manga_canon",
+      "title": "Paradox",
+      "aired": "2013-02-21"
+    },
+    {
+      "ep": 302,
+      "type": "manga_canon",
+      "title": "Terror! the Steam Imp",
+      "aired": "2013-02-28"
+    },
+    {
+      "ep": 303,
+      "type": "filler",
+      "title": "Ghosts from the Past",
+      "aired": "2013-03-07"
+    },
+    {
+      "ep": 304,
+      "type": "filler",
+      "title": "The Underworld Transfer Jutsu",
+      "aired": "2013-03-14"
+    },
+    {
+      "ep": 305,
+      "type": "filler",
+      "title": "The Vengeful",
+      "aired": "2013-03-21"
+    },
+    {
+      "ep": 306,
+      "type": "filler",
+      "title": "The Heart's Eye",
+      "aired": "2013-03-28"
+    },
+    {
+      "ep": 307,
+      "type": "filler",
+      "title": "Fade Into the Moonlight",
+      "aired": "2013-04-04"
+    },
+    {
+      "ep": 308,
+      "type": "filler",
+      "title": "Crescent Moon Night",
+      "aired": "2013-04-11"
+    },
+    {
+      "ep": 309,
+      "type": "filler",
+      "title": "The A-Rank Mission: Food Fight!",
+      "aired": "2013-04-18"
+    },
+    {
+      "ep": 310,
+      "type": "filler",
+      "title": "The Fallen Castle",
+      "aired": "2013-04-25"
+    },
+    {
+      "ep": 311,
+      "type": "filler",
+      "title": "Prologue of Road to Ninja",
+      "aired": "2013-05-02"
+    },
+    {
+      "ep": 312,
+      "type": "filler",
+      "title": "The Old Master and the Dragon's Eye",
+      "aired": "2013-05-09"
+    },
+    {
+      "ep": 313,
+      "type": "filler",
+      "title": "Rain Followed by Snow, with Some Lightning",
+      "aired": "2013-05-16"
+    },
+    {
+      "ep": 314,
+      "type": "filler",
+      "title": "The Sad Sun Shower",
+      "aired": "2013-05-23"
+    },
+    {
+      "ep": 315,
+      "type": "filler",
+      "title": "Lingering Snow",
+      "aired": "2013-05-30"
+    },
+    {
+      "ep": 316,
+      "type": "filler",
+      "title": "The Reanimated Allied Forces",
+      "aired": "2013-06-06"
+    },
+    {
+      "ep": 317,
+      "type": "filler",
+      "title": "Shino vs. Torune",
+      "aired": "2013-06-13"
+    },
+    {
+      "ep": 318,
+      "type": "filler",
+      "title": "A Hole in the Heart: the Other Jinchuriki",
+      "aired": "2013-06-20"
+    },
+    {
+      "ep": 319,
+      "type": "filler",
+      "title": "The Soul Living Inside the Puppet",
+      "aired": "2013-06-27"
+    },
+    {
+      "ep": 320,
+      "type": "filler",
+      "title": "Run, Omoi!",
+      "aired": "2013-07-04"
+    },
+    {
+      "ep": 321,
+      "type": "manga_canon",
+      "title": "Reinforcements Arrive",
+      "aired": "2013-07-18"
+    },
+    {
+      "ep": 322,
+      "type": "manga_canon",
+      "title": "Madara Uchiha",
+      "aired": "2013-07-25"
+    },
+    {
+      "ep": 323,
+      "type": "manga_canon",
+      "title": "The Five Kage Assemble",
+      "aired": "2013-08-01"
+    },
+    {
+      "ep": 324,
+      "type": "mixed_canon_filler",
+      "title": "The Unbreakable Mask and the Shattered Bubble",
+      "aired": "2013-08-08"
+    },
+    {
+      "ep": 325,
+      "type": "manga_canon",
+      "title": "Jinchuriki vs. Jinchuriki!",
+      "aired": "2013-08-15"
+    },
+    {
+      "ep": 326,
+      "type": "manga_canon",
+      "title": "Four Tails, the King of Sage Monkeys",
+      "aired": "2013-08-22"
+    },
+    {
+      "ep": 327,
+      "type": "mixed_canon_filler",
+      "title": "Nine Tails",
+      "aired": "2013-08-29"
+    },
+    {
+      "ep": 328,
+      "type": "mixed_canon_filler",
+      "title": "Kurama",
+      "aired": "2013-08-29"
+    },
+    {
+      "ep": 329,
+      "type": "manga_canon",
+      "title": "Two-Man Team",
+      "aired": "2013-09-05"
+    },
+    {
+      "ep": 330,
+      "type": "mixed_canon_filler",
+      "title": "Promise of Victory",
+      "aired": "2013-09-12"
+    },
+    {
+      "ep": 331,
+      "type": "mixed_canon_filler",
+      "title": "Eyes That See in the Dark",
+      "aired": "2013-09-19"
+    },
+    {
+      "ep": 332,
+      "type": "manga_canon",
+      "title": "The Will of Stone",
+      "aired": "2013-09-26"
+    },
+    {
+      "ep": 333,
+      "type": "manga_canon",
+      "title": "The Risks of the Reanimation Jutsu",
+      "aired": "2013-10-03"
+    },
+    {
+      "ep": 334,
+      "type": "manga_canon",
+      "title": "Sibling Tag Team",
+      "aired": "2013-10-10"
+    },
+    {
+      "ep": 335,
+      "type": "manga_canon",
+      "title": "To Each Their Own Leaf",
+      "aired": "2013-10-24"
+    },
+    {
+      "ep": 336,
+      "type": "manga_canon",
+      "title": "Kabuto Yakushi",
+      "aired": "2013-10-31"
+    },
+    {
+      "ep": 337,
+      "type": "manga_canon",
+      "title": "The Izanami Activated",
+      "aired": "2013-11-07"
+    },
+    {
+      "ep": 338,
+      "type": "mixed_canon_filler",
+      "title": "Izanagi and Izanami",
+      "aired": "2013-11-14"
+    },
+    {
+      "ep": 339,
+      "type": "manga_canon",
+      "title": "I Will Love You Always",
+      "aired": "2013-11-21"
+    },
+    {
+      "ep": 340,
+      "type": "manga_canon",
+      "title": "Reanimation Jutsu, Release!",
+      "aired": "2013-11-28"
+    },
+    {
+      "ep": 341,
+      "type": "manga_canon",
+      "title": "Orochimaru's Return",
+      "aired": "2013-12-05"
+    },
+    {
+      "ep": 342,
+      "type": "manga_canon",
+      "title": "Secret of the Transportation Technique",
+      "aired": "2013-12-12"
+    },
+    {
+      "ep": 343,
+      "type": "manga_canon",
+      "title": "Who Are You?",
+      "aired": "2013-12-19"
+    },
+    {
+      "ep": 344,
+      "type": "manga_canon",
+      "title": "Obito and Madara",
+      "aired": "2014-01-09"
+    },
+    {
+      "ep": 345,
+      "type": "manga_canon",
+      "title": "I'm in Hell",
+      "aired": "2014-01-16"
+    },
+    {
+      "ep": 346,
+      "type": "mixed_canon_filler",
+      "title": "World of Dreams",
+      "aired": "2014-01-23"
+    },
+    {
+      "ep": 347,
+      "type": "filler",
+      "title": "Creeping Shadow",
+      "aired": "2014-01-23"
+    },
+    {
+      "ep": 348,
+      "type": "filler",
+      "title": "The New Akatsuki",
+      "aired": "2014-01-30"
+    },
+    {
+      "ep": 349,
+      "type": "filler",
+      "title": "Kakashi: Shadow of the ANBU Black Ops – A Mask That Hides the Heart",
+      "aired": "2014-02-06"
+    },
+    {
+      "ep": 350,
+      "type": "filler",
+      "title": "Kakashi: Shadow of the ANBU Black Ops – Minato's Death",
+      "aired": "2014-02-13"
+    },
+    {
+      "ep": 351,
+      "type": "filler",
+      "title": "Kakashi: Shadow of the ANBU Black Ops – Hashirama's Cells",
+      "aired": "2014-02-20"
+    },
+    {
+      "ep": 352,
+      "type": "filler",
+      "title": "Kakashi: Shadow of the ANBU Black Ops – The Rogue Ninja Orochimaru",
+      "aired": "2014-02-27"
+    },
+    {
+      "ep": 353,
+      "type": "filler",
+      "title": "Kakashi: Shadow of the ANBU Black Ops – Orochimaru's Test Subjects",
+      "aired": "2014-03-06"
+    },
+    {
+      "ep": 354,
+      "type": "filler",
+      "title": "Kakashi: Shadow of the ANBU Black Ops – Their Own Paths",
+      "aired": "2014-03-06"
+    },
+    {
+      "ep": 355,
+      "type": "filler",
+      "title": "Kakashi: Shadow of the ANBU Black Ops – The Targeted Sharingan",
+      "aired": "2014-03-13"
+    },
+    {
+      "ep": 356,
+      "type": "filler",
+      "title": "Kakashi: Shadow of the ANBU Black Ops – A Shinobi of the Leaf",
+      "aired": "2014-03-20"
+    },
+    {
+      "ep": 357,
+      "type": "filler",
+      "title": "Kakashi: Shadow of the ANBU Black Ops – An Uchiha ANBU",
+      "aired": "2014-04-03"
+    },
+    {
+      "ep": 358,
+      "type": "filler",
+      "title": "Kakashi: Shadow of the ANBU Black Ops – Coup D'État",
+      "aired": "2014-04-10"
+    },
+    {
+      "ep": 359,
+      "type": "filler",
+      "title": "Kakashi: Shadow of the ANBU Black Ops – The Night of the Tragedy",
+      "aired": "2014-04-17"
+    },
+    {
+      "ep": 360,
+      "type": "filler",
+      "title": "Kakashi: Shadow of the ANBU Black Ops – Jonin Leader",
+      "aired": "2014-04-24"
+    },
+    {
+      "ep": 361,
+      "type": "filler",
+      "title": "Kakashi: Shadow of the ANBU Black Ops – Squad Seven",
+      "aired": "2014-05-08"
+    },
+    {
+      "ep": 362,
+      "type": "mixed_canon_filler",
+      "title": "Kakashi's Resolve",
+      "aired": "2014-05-15"
+    },
+    {
+      "ep": 363,
+      "type": "manga_canon",
+      "title": "The Allied Shinobi Forces Jutsu",
+      "aired": "2014-05-22"
+    },
+    {
+      "ep": 364,
+      "type": "manga_canon",
+      "title": "The Ties That Bind",
+      "aired": "2014-06-05"
+    },
+    {
+      "ep": 365,
+      "type": "manga_canon",
+      "title": "Those Who Dance in the Shadows",
+      "aired": "2014-06-12"
+    },
+    {
+      "ep": 366,
+      "type": "manga_canon",
+      "title": "The All-Knowing",
+      "aired": "2014-06-19"
+    },
+    {
+      "ep": 367,
+      "type": "manga_canon",
+      "title": "Hashirama and Madara",
+      "aired": "2014-07-03"
+    },
+    {
+      "ep": 368,
+      "type": "manga_canon",
+      "title": "Era of Warring States",
+      "aired": "2014-07-10"
+    },
+    {
+      "ep": 369,
+      "type": "manga_canon",
+      "title": "My True Dream",
+      "aired": "2014-07-24"
+    },
+    {
+      "ep": 370,
+      "type": "manga_canon",
+      "title": "Sasuke's Answer",
+      "aired": "2014-07-31"
+    },
+    {
+      "ep": 371,
+      "type": "manga_canon",
+      "title": "Hole",
+      "aired": "2014-08-07"
+    },
+    {
+      "ep": 372,
+      "type": "manga_canon",
+      "title": "Something to Fill the Hole",
+      "aired": "2014-08-14"
+    },
+    {
+      "ep": 373,
+      "type": "manga_canon",
+      "title": "Team 7, Assemble!",
+      "aired": "2014-08-21"
+    },
+    {
+      "ep": 374,
+      "type": "manga_canon",
+      "title": "The New Three-Way Deadlock",
+      "aired": "2014-08-28"
+    },
+    {
+      "ep": 375,
+      "type": "manga_canon",
+      "title": "Kakashi vs. Obito",
+      "aired": "2014-09-04"
+    },
+    {
+      "ep": 376,
+      "type": "filler",
+      "title": "The Directive to Take the Nine Tails",
+      "aired": "2014-09-11"
+    },
+    {
+      "ep": 377,
+      "type": "filler",
+      "title": "Naruto vs. Mecha Naruto",
+      "aired": "2014-09-11"
+    },
+    {
+      "ep": 378,
+      "type": "manga_canon",
+      "title": "The Ten Tails' Jinchuriki",
+      "aired": "2014-09-18"
+    },
+    {
+      "ep": 379,
+      "type": "manga_canon",
+      "title": "An Opening",
+      "aired": "2014-09-25"
+    },
+    {
+      "ep": 380,
+      "type": "manga_canon",
+      "title": "The Day Naruto Was Born",
+      "aired": "2014-10-02"
+    },
+    {
+      "ep": 381,
+      "type": "manga_canon",
+      "title": "The Divine Tree",
+      "aired": "2014-10-09"
+    },
+    {
+      "ep": 382,
+      "type": "manga_canon",
+      "title": "A Shinobi's Dream",
+      "aired": "2014-10-16"
+    },
+    {
+      "ep": 383,
+      "type": "manga_canon",
+      "title": "Pursuing Hope",
+      "aired": "2014-10-23"
+    },
+    {
+      "ep": 384,
+      "type": "manga_canon",
+      "title": "A Heart Filled With Comrades",
+      "aired": "2014-10-30"
+    },
+    {
+      "ep": 385,
+      "type": "mixed_canon_filler",
+      "title": "Obito Uchiha",
+      "aired": "2014-11-06"
+    },
+    {
+      "ep": 386,
+      "type": "mixed_canon_filler",
+      "title": "I'm Always Watching",
+      "aired": "2014-11-13"
+    },
+    {
+      "ep": 387,
+      "type": "manga_canon",
+      "title": "The Promise That Was Kept",
+      "aired": "2014-11-20"
+    },
+    {
+      "ep": 388,
+      "type": "filler",
+      "title": "My First Friend",
+      "aired": "2014-11-27"
+    },
+    {
+      "ep": 389,
+      "type": "filler",
+      "title": "The Adored Elder Sister",
+      "aired": "2014-12-04"
+    },
+    {
+      "ep": 390,
+      "type": "filler",
+      "title": "Hanabi's Decision",
+      "aired": "2014-12-04"
+    },
+    {
+      "ep": 391,
+      "type": "manga_canon",
+      "title": "Madara Uchiha Arises",
+      "aired": "2014-12-11"
+    },
+    {
+      "ep": 392,
+      "type": "manga_canon",
+      "title": "The Hidden Heart",
+      "aired": "2014-12-18"
+    },
+    {
+      "ep": 393,
+      "type": "manga_canon",
+      "title": "A True Ending",
+      "aired": "2014-12-25"
+    },
+    {
+      "ep": 394,
+      "type": "filler",
+      "title": "The New Chunin Exams",
+      "aired": "2015-01-08"
+    },
+    {
+      "ep": 395,
+      "type": "filler",
+      "title": "The Chunin Exams Begin!",
+      "aired": "2015-01-15"
+    },
+    {
+      "ep": 396,
+      "type": "filler",
+      "title": "The Three Questions",
+      "aired": "2015-01-22"
+    },
+    {
+      "ep": 397,
+      "type": "filler",
+      "title": "One Worthy As A Leader",
+      "aired": "2015-01-29"
+    },
+    {
+      "ep": 398,
+      "type": "filler",
+      "title": "The Night Before the Second Exam",
+      "aired": "2015-02-05"
+    },
+    {
+      "ep": 399,
+      "type": "filler",
+      "title": "Demon Desert Survival",
+      "aired": "2015-02-12"
+    },
+    {
+      "ep": 400,
+      "type": "filler",
+      "title": "As a Taijutsu User",
+      "aired": "2015-02-19"
+    },
+    {
+      "ep": 401,
+      "type": "filler",
+      "title": "The Ultimate",
+      "aired": "2015-02-26"
+    },
+    {
+      "ep": 402,
+      "type": "filler",
+      "title": "Escape vs. Pursuit",
+      "aired": "2015-03-05"
+    },
+    {
+      "ep": 403,
+      "type": "filler",
+      "title": "Unwavering Gutsiness",
+      "aired": "2015-03-12"
+    },
+    {
+      "ep": 404,
+      "type": "filler",
+      "title": "Tenten's Troubles",
+      "aired": "2015-03-19"
+    },
+    {
+      "ep": 405,
+      "type": "filler",
+      "title": "The Imprisoned Pair",
+      "aired": "2015-03-26"
+    },
+    {
+      "ep": 406,
+      "type": "filler",
+      "title": "The Place Where I Belong",
+      "aired": "2015-04-02"
+    },
+    {
+      "ep": 407,
+      "type": "filler",
+      "title": "The Yamanaka Clan: Secret Ninjutsu",
+      "aired": "2015-04-09"
+    },
+    {
+      "ep": 408,
+      "type": "filler",
+      "title": "The Cursed Puppet",
+      "aired": "2015-04-16"
+    },
+    {
+      "ep": 409,
+      "type": "filler",
+      "title": "Their Backs",
+      "aired": "2015-04-23"
+    },
+    {
+      "ep": 410,
+      "type": "filler",
+      "title": "The Hidden Plot Set Into Motion",
+      "aired": "2015-04-30"
+    },
+    {
+      "ep": 411,
+      "type": "filler",
+      "title": "The Targeted Tailed Beast",
+      "aired": "2015-05-07"
+    },
+    {
+      "ep": 412,
+      "type": "filler",
+      "title": "Neji’s Judgement",
+      "aired": "2015-05-14"
+    },
+    {
+      "ep": 413,
+      "type": "filler",
+      "title": "Hopes Entrusted to the Future",
+      "aired": "2015-05-21"
+    },
+    {
+      "ep": 414,
+      "type": "manga_canon",
+      "title": "On the Brink of Death",
+      "aired": "2015-05-28"
+    },
+    {
+      "ep": 415,
+      "type": "mixed_canon_filler",
+      "title": "The Two Mangekyo",
+      "aired": "2015-06-04"
+    },
+    {
+      "ep": 416,
+      "type": "filler",
+      "title": "The Formation of Team Minato",
+      "aired": "2015-06-11"
+    },
+    {
+      "ep": 417,
+      "type": "filler",
+      "title": "You’ll Be My Backup",
+      "aired": "2015-06-25"
+    },
+    {
+      "ep": 418,
+      "type": "manga_canon",
+      "title": "The Blue Beast vs Six Paths Madara",
+      "aired": "2015-07-02"
+    },
+    {
+      "ep": 419,
+      "type": "mixed_canon_filler",
+      "title": "Papa's Youth",
+      "aired": "2015-07-09"
+    },
+    {
+      "ep": 420,
+      "type": "manga_canon",
+      "title": "The Eight Inner Gates Formation",
+      "aired": "2015-07-23"
+    },
+    {
+      "ep": 421,
+      "type": "manga_canon",
+      "title": "The Sage of the Six Paths",
+      "aired": "2015-07-30"
+    },
+    {
+      "ep": 422,
+      "type": "filler",
+      "title": "The One Who Will Inherit",
+      "aired": "2015-08-06"
+    },
+    {
+      "ep": 423,
+      "type": "filler",
+      "title": "Naruto's Rival",
+      "aired": "2015-08-06"
+    },
+    {
+      "ep": 424,
+      "type": "manga_canon",
+      "title": "To Rise Up",
+      "aired": "2015-08-13"
+    },
+    {
+      "ep": 425,
+      "type": "manga_canon",
+      "title": "The Infinite Dream",
+      "aired": "2015-08-20"
+    },
+    {
+      "ep": 426,
+      "type": "mixed_canon_filler",
+      "title": "The Infinite Tsukuyomi",
+      "aired": "2015-08-27"
+    },
+    {
+      "ep": 427,
+      "type": "filler",
+      "title": "To the Dream World",
+      "aired": "2015-09-03"
+    },
+    {
+      "ep": 428,
+      "type": "filler",
+      "title": "Where Tenten Belongs",
+      "aired": "2015-09-03"
+    },
+    {
+      "ep": 429,
+      "type": "filler",
+      "title": "Killer Bee Rappuden, Part 1",
+      "aired": "2015-09-10"
+    },
+    {
+      "ep": 430,
+      "type": "filler",
+      "title": "Killer Bee Rappuden, Part 2",
+      "aired": "2015-09-17"
+    },
+    {
+      "ep": 431,
+      "type": "filler",
+      "title": "To See That Smile, Just One More Time",
+      "aired": "2015-09-24"
+    },
+    {
+      "ep": 432,
+      "type": "filler",
+      "title": "The Loser Ninja",
+      "aired": "2015-10-01"
+    },
+    {
+      "ep": 433,
+      "type": "filler",
+      "title": "The Search Mission",
+      "aired": "2015-10-08"
+    },
+    {
+      "ep": 434,
+      "type": "filler",
+      "title": "Team Jiraiya",
+      "aired": "2015-10-15"
+    },
+    {
+      "ep": 435,
+      "type": "filler",
+      "title": "Order of Priority",
+      "aired": "2015-10-22"
+    },
+    {
+      "ep": 436,
+      "type": "filler",
+      "title": "The Masked Man",
+      "aired": "2015-11-05"
+    },
+    {
+      "ep": 437,
+      "type": "filler",
+      "title": "The Sealed Power",
+      "aired": "2015-11-12"
+    },
+    {
+      "ep": 438,
+      "type": "filler",
+      "title": "The Rules or a Comrade",
+      "aired": "2015-11-19"
+    },
+    {
+      "ep": 439,
+      "type": "filler",
+      "title": "The Child of Prophecy",
+      "aired": "2015-11-26"
+    },
+    {
+      "ep": 440,
+      "type": "filler",
+      "title": "The Caged Bird",
+      "aired": "2015-12-03"
+    },
+    {
+      "ep": 441,
+      "type": "filler",
+      "title": "Returning Home",
+      "aired": "2015-12-10"
+    },
+    {
+      "ep": 442,
+      "type": "filler",
+      "title": "The Mutual Path",
+      "aired": "2015-12-17"
+    },
+    {
+      "ep": 443,
+      "type": "filler",
+      "title": "The Difference in Power",
+      "aired": "2015-12-24"
+    },
+    {
+      "ep": 444,
+      "type": "filler",
+      "title": "Leaving the Village",
+      "aired": "2016-01-14"
+    },
+    {
+      "ep": 445,
+      "type": "filler",
+      "title": "Pursuers",
+      "aired": "2016-01-21"
+    },
+    {
+      "ep": 446,
+      "type": "filler",
+      "title": "Collision",
+      "aired": "2016-01-28"
+    },
+    {
+      "ep": 447,
+      "type": "filler",
+      "title": "Another Moon",
+      "aired": "2016-02-04"
+    },
+    {
+      "ep": 448,
+      "type": "filler",
+      "title": "Comrade",
+      "aired": "2016-02-11"
+    },
+    {
+      "ep": 449,
+      "type": "filler",
+      "title": "The Shinobi Unite",
+      "aired": "2016-02-18"
+    },
+    {
+      "ep": 450,
+      "type": "filler",
+      "title": "Rival",
+      "aired": "2016-02-25"
+    },
+    {
+      "ep": 451,
+      "type": "mixed_canon_filler",
+      "title": "Itachi's Story - Light and Darkness: Birth and Death",
+      "aired": "2016-03-03"
+    },
+    {
+      "ep": 452,
+      "type": "mixed_canon_filler",
+      "title": "Itachi's Story - Light and Darkness: The Genius",
+      "aired": "2016-03-10"
+    },
+    {
+      "ep": 453,
+      "type": "mixed_canon_filler",
+      "title": "Itachi's Story - Light and Darkness: The Pain of Living",
+      "aired": "2016-03-17"
+    },
+    {
+      "ep": 454,
+      "type": "mixed_canon_filler",
+      "title": "Itachi's Story - Light and Darkness: Shisui's Request",
+      "aired": "2016-03-24"
+    },
+    {
+      "ep": 455,
+      "type": "mixed_canon_filler",
+      "title": "Itachi's Story - Light and Darkness: Moonlit Night",
+      "aired": "2016-04-07"
+    },
+    {
+      "ep": 456,
+      "type": "mixed_canon_filler",
+      "title": "Itachi's Story - Light and Darkness: The Darkness of the Akatsuki",
+      "aired": "2016-04-14"
+    },
+    {
+      "ep": 457,
+      "type": "mixed_canon_filler",
+      "title": "Itachi's Story - Light and Darkness: Partner",
+      "aired": "2016-04-21"
+    },
+    {
+      "ep": 458,
+      "type": "mixed_canon_filler",
+      "title": "Itachi's Story - Light and Darkness: Truth",
+      "aired": "2016-04-28"
+    },
+    {
+      "ep": 459,
+      "type": "manga_canon",
+      "title": "She of the Beginning",
+      "aired": "2016-05-05"
+    },
+    {
+      "ep": 460,
+      "type": "mixed_canon_filler",
+      "title": "Kaguya Otsutsuki",
+      "aired": "2016-05-12"
+    },
+    {
+      "ep": 461,
+      "type": "mixed_canon_filler",
+      "title": "Hagoromo and Hamura",
+      "aired": "2016-05-19"
+    },
+    {
+      "ep": 462,
+      "type": "mixed_canon_filler",
+      "title": "A Fabricated Past",
+      "aired": "2016-05-26"
+    },
+    {
+      "ep": 463,
+      "type": "manga_canon",
+      "title": "The No. 1 Most Unpredictable Ninja",
+      "aired": "2016-06-02"
+    },
+    {
+      "ep": 464,
+      "type": "filler",
+      "title": "Ninshū: The Ninja Creed",
+      "aired": "2016-06-09"
+    },
+    {
+      "ep": 465,
+      "type": "filler",
+      "title": "Ashura and Indra",
+      "aired": "2016-06-16"
+    },
+    {
+      "ep": 466,
+      "type": "filler",
+      "title": "The Tumultuous Journey",
+      "aired": "2016-06-30"
+    },
+    {
+      "ep": 467,
+      "type": "filler",
+      "title": "Ashura's Decision",
+      "aired": "2016-07-07"
+    },
+    {
+      "ep": 468,
+      "type": "filler",
+      "title": "The Successor",
+      "aired": "2016-07-21"
+    },
+    {
+      "ep": 469,
+      "type": "mixed_canon_filler",
+      "title": "A Special Mission",
+      "aired": "2016-07-28"
+    },
+    {
+      "ep": 470,
+      "type": "manga_canon",
+      "title": "Connecting Thoughts",
+      "aired": "2016-08-04"
+    },
+    {
+      "ep": 471,
+      "type": "mixed_canon_filler",
+      "title": "The Two of Them...Always",
+      "aired": "2016-08-11"
+    },
+    {
+      "ep": 472,
+      "type": "mixed_canon_filler",
+      "title": "You Better...",
+      "aired": "2016-08-18"
+    },
+    {
+      "ep": 473,
+      "type": "manga_canon",
+      "title": "The Sharingan Revived",
+      "aired": "2016-08-25"
+    },
+    {
+      "ep": 474,
+      "type": "manga_canon",
+      "title": "Congratulations",
+      "aired": "2016-09-01"
+    },
+    {
+      "ep": 475,
+      "type": "manga_canon",
+      "title": "The Final Valley",
+      "aired": "2016-09-08"
+    },
+    {
+      "ep": 476,
+      "type": "manga_canon",
+      "title": "The Final Battle",
+      "aired": "2016-09-29"
+    },
+    {
+      "ep": 477,
+      "type": "manga_canon",
+      "title": "Naruto and Sasuke",
+      "aired": "2016-09-29"
+    },
+    {
+      "ep": 478,
+      "type": "mixed_canon_filler",
+      "title": "The Unison Sign",
+      "aired": "2016-10-06"
+    },
+    {
+      "ep": 479,
+      "type": "mixed_canon_filler",
+      "title": "Naruto Uzumaki!!",
+      "aired": "2016-10-13"
+    },
+    {
+      "ep": 480,
+      "type": "filler",
+      "title": "Naruto and Hinata",
+      "aired": "2016-10-20"
+    },
+    {
+      "ep": 481,
+      "type": "filler",
+      "title": "Sasuke and Sakura",
+      "aired": "2016-10-27"
+    },
+    {
+      "ep": 482,
+      "type": "filler",
+      "title": "Gaara and Shikamaru",
+      "aired": "2016-11-03"
+    },
+    {
+      "ep": 483,
+      "type": "filler",
+      "title": "Jiraiya and Kakashi",
+      "aired": "2016-11-10"
+    },
+    {
+      "ep": 484,
+      "type": "manga_canon",
+      "title": "Sasuke’s Story: Sunrise, Part 1: The Exploding Human",
+      "aired": "2016-12-01"
+    },
+    {
+      "ep": 485,
+      "type": "manga_canon",
+      "title": "Sasuke’s Story: Sunrise, Part 2: Coliseum",
+      "aired": "2016-12-08"
+    },
+    {
+      "ep": 486,
+      "type": "manga_canon",
+      "title": "Sasuke’s Story: Sunrise, Part 3: Fuushin",
+      "aired": "2016-12-15"
+    },
+    {
+      "ep": 487,
+      "type": "manga_canon",
+      "title": "Sasuke’s Story: Sunrise, Part 4: The Ketsuryugan",
+      "aired": "2016-12-22"
+    },
+    {
+      "ep": 488,
+      "type": "manga_canon",
+      "title": "Sasuke’s Story: Sunrise, Part 5: The Last One",
+      "aired": "2017-01-05"
+    },
+    {
+      "ep": 489,
+      "type": "manga_canon",
+      "title": "Shikamaru’s Story, A Cloud Drifting in the Silent Dark, Part 1: The State of Affairs",
+      "aired": "2017-01-12"
+    },
+    {
+      "ep": 490,
+      "type": "manga_canon",
+      "title": "Shikamaru’s Story, A Cloud Drifting in the Silent Dark, Part 2: Dark Clouds",
+      "aired": "2017-01-19"
+    },
+    {
+      "ep": 491,
+      "type": "manga_canon",
+      "title": "Shikamaru’s Story, A Cloud Drifting in the Silent Dark, Part 3: Recklessness",
+      "aired": "2017-01-26"
+    },
+    {
+      "ep": 492,
+      "type": "manga_canon",
+      "title": "Shikamaru’s Story, A Cloud Drifting in the Silent Dark, Part 4: Cloud of Suspicion",
+      "aired": "2017-02-02"
+    },
+    {
+      "ep": 493,
+      "type": "manga_canon",
+      "title": "Shikamaru’s Story, A Cloud Drifting in the Silent Dark, Part 5: Dawn",
+      "aired": "2017-02-09"
+    },
+    {
+      "ep": 494,
+      "type": "manga_canon",
+      "title": "Hidden Leaf Story, The Perfect Day for a Wedding, Part 1: Naruto’s Wedding",
+      "aired": "2017-02-16"
+    },
+    {
+      "ep": 495,
+      "type": "manga_canon",
+      "title": "Hidden Leaf Story, The Perfect Day for a Wedding, Part 2: A Full-Powered Wedding Gift",
+      "aired": "2017-02-16"
+    },
+    {
+      "ep": 496,
+      "type": "manga_canon",
+      "title": "Hidden Leaf Story, The Perfect Day for a Wedding, Part 3: Steam and Food Pills",
+      "aired": "2017-02-23"
+    },
+    {
+      "ep": 497,
+      "type": "manga_canon",
+      "title": "Hidden Leaf Story, The Perfect Day for a Wedding, Part 4: The Kazekage’s Wedding Gift",
+      "aired": "2017-03-02"
+    },
+    {
+      "ep": 498,
+      "type": "manga_canon",
+      "title": "Hidden Leaf Story, The Perfect Day for a Wedding, Part 5: The Last Mission",
+      "aired": "2017-03-09"
+    },
+    {
+      "ep": 499,
+      "type": "manga_canon",
+      "title": "Hidden Leaf Story, The Perfect Day for a Wedding, Part 6: The Outcome of the Secret Mission",
+      "aired": "2017-03-16"
+    },
+    {
+      "ep": 500,
+      "type": "manga_canon",
+      "title": "Hidden Leaf Story, The Perfect Day for a Wedding, Part 7: The Message",
+      "aired": "2017-03-23"
+    }
+  ]
+}

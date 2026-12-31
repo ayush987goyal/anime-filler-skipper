@@ -1,0 +1,7162 @@
+{
+  "slug": "one-piece",
+  "title": "One Piece",
+  "sourceUrl": "https://www.animefillerlist.com/shows/one-piece",
+  "updatedAt": "2026-12-31T09:43:34.428Z",
+  "episodeCount": 1168,
+  "fillerCount": 94,
+  "fillerRanges": [
+    [
+      54,
+      60
+    ],
+    [
+      98,
+      99
+    ],
+    [
+      102,
+      102
+    ],
+    [
+      131,
+      143
+    ],
+    [
+      196,
+      206
+    ],
+    [
+      220,
+      225
+    ],
+    [
+      279,
+      283
+    ],
+    [
+      291,
+      292
+    ],
+    [
+      303,
+      303
+    ],
+    [
+      317,
+      319
+    ],
+    [
+      326,
+      336
+    ],
+    [
+      382,
+      384
+    ],
+    [
+      406,
+      407
+    ],
+    [
+      426,
+      429
+    ],
+    [
+      457,
+      458
+    ],
+    [
+      492,
+      492
+    ],
+    [
+      542,
+      542
+    ],
+    [
+      575,
+      578
+    ],
+    [
+      590,
+      590
+    ],
+    [
+      626,
+      627
+    ],
+    [
+      747,
+      750
+    ],
+    [
+      780,
+      782
+    ],
+    [
+      895,
+      896
+    ],
+    [
+      907,
+      907
+    ],
+    [
+      1029,
+      1030
+    ]
+  ],
+  "animeCanonRanges": [
+    [
+      50,
+      51
+    ],
+    [
+      93,
+      93
+    ],
+    [
+      213,
+      216
+    ],
+    [
+      418,
+      420
+    ],
+    [
+      453,
+      456
+    ],
+    [
+      497,
+      499
+    ],
+    [
+      506,
+      506
+    ],
+    [
+      737,
+      737
+    ],
+    [
+      775,
+      775
+    ],
+    [
+      1084,
+      1084
+    ]
+  ],
+  "episodes": [
+    {
+      "ep": 1,
+      "type": "manga_canon",
+      "title": "I'm Luffy! The Man Who's Gonna Be King of the Pirates!",
+      "aired": "1999-10-20"
+    },
+    {
+      "ep": 2,
+      "type": "manga_canon",
+      "title": "Enter the Great Swordsman! Pirate Hunter Roronoa Zoro!",
+      "aired": "1999-11-17"
+    },
+    {
+      "ep": 3,
+      "type": "manga_canon",
+      "title": "Morgan vs. Luffy! Who's the Mysterious Pretty Girl?",
+      "aired": "1999-11-24"
+    },
+    {
+      "ep": 4,
+      "type": "manga_canon",
+      "title": "Luffy's Past! Enter Red-Haired Shanks!",
+      "aired": "1999-12-08"
+    },
+    {
+      "ep": 5,
+      "type": "manga_canon",
+      "title": "A Terrifying Mysterious Power! Captain Buggy, the Clown Pirate!",
+      "aired": "1999-12-15"
+    },
+    {
+      "ep": 6,
+      "type": "manga_canon",
+      "title": "Desperate Situation! Beast Tamer Mohji vs. Luffy!",
+      "aired": "1999-12-29"
+    },
+    {
+      "ep": 7,
+      "type": "manga_canon",
+      "title": "Epic Showdown! Swordsman Zoro vs. Acrobat Cabaji!",
+      "aired": "1999-12-29"
+    },
+    {
+      "ep": 8,
+      "type": "manga_canon",
+      "title": "Who Is the Victor? Devil Fruit Power Showdown!",
+      "aired": "1999-12-29"
+    },
+    {
+      "ep": 9,
+      "type": "manga_canon",
+      "title": "The Honorable Liar? Captain Usopp!",
+      "aired": "2000-01-12"
+    },
+    {
+      "ep": 10,
+      "type": "manga_canon",
+      "title": "The Weirdest Guy Ever! Jango the Hypnotist!",
+      "aired": "2000-01-19"
+    },
+    {
+      "ep": 11,
+      "type": "manga_canon",
+      "title": "Expose the Plot! Pirate Butler, Captain Kuro!",
+      "aired": "2000-01-26"
+    },
+    {
+      "ep": 12,
+      "type": "manga_canon",
+      "title": "Clash With the Black Cat Pirates! The Great Battle on the Slope!",
+      "aired": "2000-02-02"
+    },
+    {
+      "ep": 13,
+      "type": "manga_canon",
+      "title": "The Terrifying Duo! Meowban Brothers vs. Zoro!",
+      "aired": "2000-02-09"
+    },
+    {
+      "ep": 14,
+      "type": "manga_canon",
+      "title": "Luffy Back in Action! Miss Kaya's Desperate Resistance!",
+      "aired": "2000-02-16"
+    },
+    {
+      "ep": 15,
+      "type": "manga_canon",
+      "title": "Beat Kuro! Usopp the Man's Tearful Resolve!",
+      "aired": "2000-02-23"
+    },
+    {
+      "ep": 16,
+      "type": "manga_canon",
+      "title": "Protect Kaya! The Usopp Pirates' Great Efforts!",
+      "aired": "2000-03-01"
+    },
+    {
+      "ep": 17,
+      "type": "manga_canon",
+      "title": "Anger Explosion! Kuro vs. Luffy! How It Ends!",
+      "aired": "2000-03-08"
+    },
+    {
+      "ep": 18,
+      "type": "manga_canon",
+      "title": "You're the Weird Creature! Gaimon and His Strange Friends!",
+      "aired": "2000-03-15"
+    },
+    {
+      "ep": 19,
+      "type": "manga_canon",
+      "title": "The Three-Sword Style's Past! Zoro and Kuina's Vow!",
+      "aired": "2000-03-22"
+    },
+    {
+      "ep": 20,
+      "type": "manga_canon",
+      "title": "Famous Cook! Sanji of the Sea Restaurant!",
+      "aired": "2000-04-12"
+    },
+    {
+      "ep": 21,
+      "type": "manga_canon",
+      "title": "Unwelcome Customer! Sanji's Food and Ghin's Debt!",
+      "aired": "2000-04-12"
+    },
+    {
+      "ep": 22,
+      "type": "manga_canon",
+      "title": "The Strongest Pirate Fleet! Commodore Don Krieg!",
+      "aired": "2000-04-26"
+    },
+    {
+      "ep": 23,
+      "type": "manga_canon",
+      "title": "Protect Baratie! The Great Pirate, Red Foot Zeff!",
+      "aired": "2000-05-03"
+    },
+    {
+      "ep": 24,
+      "type": "manga_canon",
+      "title": "Hawk-Eye Mihawk! The Great Swordsman Zoro Falls at Sea!",
+      "aired": "2000-05-10"
+    },
+    {
+      "ep": 25,
+      "type": "manga_canon",
+      "title": "The Deadly Foot Technique Bursts Forth! Sanji vs. the Invincible Pearl!",
+      "aired": "2000-05-17"
+    },
+    {
+      "ep": 26,
+      "type": "manga_canon",
+      "title": "Zeff and Sanji's Dream! The Illusory All Blue!",
+      "aired": "2000-05-24"
+    },
+    {
+      "ep": 27,
+      "type": "manga_canon",
+      "title": "Cool-Headed, Cold-Hearted Demon! Pirate Fleet Chief Commander Ghin!",
+      "aired": "2000-05-31"
+    },
+    {
+      "ep": 28,
+      "type": "manga_canon",
+      "title": "I Won't Die! Fierce Battle, Luffy vs. Krieg!",
+      "aired": "2000-06-07"
+    },
+    {
+      "ep": 29,
+      "type": "manga_canon",
+      "title": "The Conclusion of the Deadly Battle! A Spear of Blind Determination!",
+      "aired": "2000-06-21"
+    },
+    {
+      "ep": 30,
+      "type": "manga_canon",
+      "title": "Set Sail! The Seafaring Cook Sets off With Luffy!",
+      "aired": "2000-06-28"
+    },
+    {
+      "ep": 31,
+      "type": "manga_canon",
+      "title": "The Worst Man in the Eastern Seas! Fish-Man Pirate Arlong!",
+      "aired": "2000-07-12"
+    },
+    {
+      "ep": 32,
+      "type": "manga_canon",
+      "title": "Witch of Cocoyashi Village! Arlong's Female Leader!",
+      "aired": "2000-07-19"
+    },
+    {
+      "ep": 33,
+      "type": "manga_canon",
+      "title": "Usopp Dead?! When Is Luffy Going To Make Landfall?!",
+      "aired": "2000-07-19"
+    },
+    {
+      "ep": 34,
+      "type": "manga_canon",
+      "title": "Everyone's Gathered! Usopp Speaks the Truth About Nami!",
+      "aired": "2000-07-26"
+    },
+    {
+      "ep": 35,
+      "type": "manga_canon",
+      "title": "Untold Past! Female Warrior Bellemere!",
+      "aired": "2000-08-02"
+    },
+    {
+      "ep": 36,
+      "type": "manga_canon",
+      "title": "Survive! Mother Bellemere and Nami's Bond!",
+      "aired": "2000-08-09"
+    },
+    {
+      "ep": 37,
+      "type": "manga_canon",
+      "title": "Luffy Rises! Result of the Broken Promise!",
+      "aired": "2000-08-16"
+    },
+    {
+      "ep": 38,
+      "type": "manga_canon",
+      "title": "Luffy in Big Trouble! Fish-Men vs. the Luffy Pirates!",
+      "aired": "2000-08-23"
+    },
+    {
+      "ep": 39,
+      "type": "manga_canon",
+      "title": "Luffy Submerged! Zoro vs. Hatchan the Octopus!",
+      "aired": "2000-08-30"
+    },
+    {
+      "ep": 40,
+      "type": "manga_canon",
+      "title": "Proud Warriors! Sanji and Usopp's Fierce Battles!",
+      "aired": "2000-09-06"
+    },
+    {
+      "ep": 41,
+      "type": "manga_canon",
+      "title": "Luffy at Full Power! Nami's Determination and the Straw Hat!",
+      "aired": "2000-09-13"
+    },
+    {
+      "ep": 42,
+      "type": "manga_canon",
+      "title": "Explosion! Fish-Man Arlong's Fierce Assault From the Sea!",
+      "aired": "2000-09-27"
+    },
+    {
+      "ep": 43,
+      "type": "manga_canon",
+      "title": "End of the Fish-Man Empire! Nami's My Friend!",
+      "aired": "2000-09-27"
+    },
+    {
+      "ep": 44,
+      "type": "manga_canon",
+      "title": "Setting Out With a Smile! Farewell, Hometown Cocoyashi Village!",
+      "aired": "2000-10-11"
+    },
+    {
+      "ep": 45,
+      "type": "mixed_canon_filler",
+      "title": "Bounty! Straw Hat Luffy Becomes Known to the World!",
+      "aired": "2000-10-25"
+    },
+    {
+      "ep": 46,
+      "type": "mixed_canon_filler",
+      "title": "Chase Straw Hat! Little Buggy's Big Adventure!",
+      "aired": "2000-11-01"
+    },
+    {
+      "ep": 47,
+      "type": "mixed_canon_filler",
+      "title": "The Wait Is Over! The Return of Captain Buggy!",
+      "aired": "2000-11-08"
+    },
+    {
+      "ep": 48,
+      "type": "manga_canon",
+      "title": "The Town of the Beginning and the End! Landfall at Loguetown!",
+      "aired": "2000-11-22"
+    },
+    {
+      "ep": 49,
+      "type": "manga_canon",
+      "title": "Kitetsu III and Yubashiri! Zoro's New Swords and the Woman Sergeant Major!",
+      "aired": "2000-11-22"
+    },
+    {
+      "ep": 50,
+      "type": "anime_canon",
+      "title": "Usopp vs. Daddy the Parent! Showdown at High!",
+      "aired": "2000-11-29"
+    },
+    {
+      "ep": 51,
+      "type": "anime_canon",
+      "title": "Fiery Cooking Battle? Sanji vs. the Beautiful Chef!",
+      "aired": "2000-12-06"
+    },
+    {
+      "ep": 52,
+      "type": "manga_canon",
+      "title": "Buggy’s Revenge! The Man Who Smiles on the Execution Platform!",
+      "aired": "2000-12-13"
+    },
+    {
+      "ep": 53,
+      "type": "manga_canon",
+      "title": "The Legend Has Started! Head for the Grand Line!",
+      "aired": "2001-01-10"
+    },
+    {
+      "ep": 54,
+      "type": "filler",
+      "title": "Precursor to a New Adventure! Apis, a Mysterious Girl!",
+      "aired": "2001-01-17"
+    },
+    {
+      "ep": 55,
+      "type": "filler",
+      "title": "Miraculous Creature! Apis' Secret and the Legendary Island!",
+      "aired": "2001-01-24"
+    },
+    {
+      "ep": 56,
+      "type": "filler",
+      "title": "Eric Attacks! Great Escape From Warship Island!",
+      "aired": "2001-01-31"
+    },
+    {
+      "ep": 57,
+      "type": "filler",
+      "title": "A Solitary Island in the Distant Sea! The Legendary Lost Island!",
+      "aired": "2001-02-07"
+    },
+    {
+      "ep": 58,
+      "type": "filler",
+      "title": "Showdown in the Ruins! Tense Zoro vs. Eric!",
+      "aired": "2001-02-21"
+    },
+    {
+      "ep": 59,
+      "type": "filler",
+      "title": "Luffy, Completely Surrounded! Commodore Nelson's Secret Strategy!",
+      "aired": "2001-02-21"
+    },
+    {
+      "ep": 60,
+      "type": "filler",
+      "title": "Through the Sky They Soar! The 1000 Year Legend Lives Again!",
+      "aired": "2001-02-28"
+    },
+    {
+      "ep": 61,
+      "type": "mixed_canon_filler",
+      "title": "An Angry Showdown! Cross the Red Line!",
+      "aired": "2001-03-07"
+    },
+    {
+      "ep": 62,
+      "type": "manga_canon",
+      "title": "The First Line of Defense? The Giant Whale Laboon Appears!",
+      "aired": "2001-03-21"
+    },
+    {
+      "ep": 63,
+      "type": "manga_canon",
+      "title": "A Promise Between Men! Luffy and the Whale Vow to Meet Again!",
+      "aired": "2001-03-21"
+    },
+    {
+      "ep": 64,
+      "type": "manga_canon",
+      "title": "A Town That Welcomes Pirates? Setting Foot on Whisky Peak!",
+      "aired": "2001-04-15"
+    },
+    {
+      "ep": 65,
+      "type": "manga_canon",
+      "title": "Explosion! The Three Swords Style! Zoro vs. Baroque Works!",
+      "aired": "2001-04-15"
+    },
+    {
+      "ep": 66,
+      "type": "manga_canon",
+      "title": "All Out Battle! Luffy vs. Zoro, Mysterious Grand Duel!",
+      "aired": "2001-04-22"
+    },
+    {
+      "ep": 67,
+      "type": "manga_canon",
+      "title": "Deliver Princess Vivi! The Luffy Pirates Set Sail!",
+      "aired": "2001-04-29"
+    },
+    {
+      "ep": 68,
+      "type": "mixed_canon_filler",
+      "title": "Try Hard, Coby! Coby and Helmeppo’s Struggles in the Marines!",
+      "aired": "2001-05-13"
+    },
+    {
+      "ep": 69,
+      "type": "mixed_canon_filler",
+      "title": "Coby and Helmeppo's Resolve! Vice-Admiral Garp’s Parental Affection",
+      "aired": "2001-05-20"
+    },
+    {
+      "ep": 70,
+      "type": "manga_canon",
+      "title": "An Ancient Island! The Shadow Hiding in Little Garden!",
+      "aired": "2001-05-27"
+    },
+    {
+      "ep": 71,
+      "type": "manga_canon",
+      "title": "Huge Duel! The Giants Dorry and Broggy!",
+      "aired": "2001-06-03"
+    },
+    {
+      "ep": 72,
+      "type": "manga_canon",
+      "title": "Luffy Gets Angry! A Dirty Trick Violates the Sacred Duel!",
+      "aired": "2001-06-17"
+    },
+    {
+      "ep": 73,
+      "type": "manga_canon",
+      "title": "Broggy’s Bitter Tears of Victory! The Conclusion of Elbaf!",
+      "aired": "2001-06-24"
+    },
+    {
+      "ep": 74,
+      "type": "manga_canon",
+      "title": "The Devilish Candle! Tears of Regret and Tears of Anger!",
+      "aired": "2001-07-15"
+    },
+    {
+      "ep": 75,
+      "type": "manga_canon",
+      "title": "A Hex on Luffy! Colors Trap!",
+      "aired": "2001-08-12"
+    },
+    {
+      "ep": 76,
+      "type": "manga_canon",
+      "title": "Time to Fight Back! Usopp's Quick Thinking and Fire Star!",
+      "aired": "2001-08-19"
+    },
+    {
+      "ep": 77,
+      "type": "manga_canon",
+      "title": "Farewell Giant Island! Head for Alabasta!",
+      "aired": "2001-08-19"
+    },
+    {
+      "ep": 78,
+      "type": "manga_canon",
+      "title": "Nami’s Sick? Beyond the Snow Falling on the Sea!",
+      "aired": "2001-08-26"
+    },
+    {
+      "ep": 79,
+      "type": "manga_canon",
+      "title": "A Raid! The Tin Tyrant and Tin Plate Wapol!",
+      "aired": "2001-09-02"
+    },
+    {
+      "ep": 80,
+      "type": "manga_canon",
+      "title": "An Island Without Doctors? Adventure in a Nameless Land!",
+      "aired": "2001-09-09"
+    },
+    {
+      "ep": 81,
+      "type": "manga_canon",
+      "title": "Are You Happy? The Doctor Called Witch!",
+      "aired": "2001-09-16"
+    },
+    {
+      "ep": 82,
+      "type": "manga_canon",
+      "title": "Dalton’s Resolve! Wapol’s Corps Lands on the Island!",
+      "aired": "2001-10-07"
+    },
+    {
+      "ep": 83,
+      "type": "manga_canon",
+      "title": "The Island Where Snow Lives! Climb the Drum Rockies!",
+      "aired": "2001-10-07"
+    },
+    {
+      "ep": 84,
+      "type": "manga_canon",
+      "title": "Blue-Nosed Reindeer! Chopper’s Secret!",
+      "aired": "2001-10-21"
+    },
+    {
+      "ep": 85,
+      "type": "manga_canon",
+      "title": "An Outcast's Dream! Hiriluk the Quack!",
+      "aired": "2001-10-28"
+    },
+    {
+      "ep": 86,
+      "type": "manga_canon",
+      "title": "Hiriluk’s Cherry Blossoms and the Will That Gets Carried On!",
+      "aired": "2001-11-04"
+    },
+    {
+      "ep": 87,
+      "type": "manga_canon",
+      "title": "Fight Wapol's Crew! The Power of the Munch-Munch Fruit!",
+      "aired": "2001-11-11"
+    },
+    {
+      "ep": 88,
+      "type": "manga_canon",
+      "title": "Zoan-Type Devil Fruit! Chopper’s Seven-Form Transformation!",
+      "aired": "2001-11-18"
+    },
+    {
+      "ep": 89,
+      "type": "manga_canon",
+      "title": "When the Kingdom’s Rule Ends! The Flag of Faith Flies Forever!",
+      "aired": "2001-11-25"
+    },
+    {
+      "ep": 90,
+      "type": "manga_canon",
+      "title": "Hiriluk's Cherry Blossoms! Miracle in the Drum Rockies!",
+      "aired": "2001-12-02"
+    },
+    {
+      "ep": 91,
+      "type": "manga_canon",
+      "title": "Goodbye Drum Island! I’m Going Out to Sea!",
+      "aired": "2001-12-09"
+    },
+    {
+      "ep": 92,
+      "type": "manga_canon",
+      "title": "Alabasta's Hero and a Ballerina on the Ship!",
+      "aired": "2001-12-09"
+    },
+    {
+      "ep": 93,
+      "type": "anime_canon",
+      "title": "Off to the Desert Kingdom! The Rain-Summoning Powder and the Rebel Army!",
+      "aired": "2001-12-16"
+    },
+    {
+      "ep": 94,
+      "type": "manga_canon",
+      "title": "The Heroes' Reunion! His Name Is Fire Fist Ace!",
+      "aired": "2001-12-23"
+    },
+    {
+      "ep": 95,
+      "type": "manga_canon",
+      "title": "Ace and Luffy! Hot Emotions and Brotherly Bonds!",
+      "aired": "2002-01-06"
+    },
+    {
+      "ep": 96,
+      "type": "manga_canon",
+      "title": "Erumalu, the City of Green and the Kung Fu Dugongs!",
+      "aired": "2002-01-13"
+    },
+    {
+      "ep": 97,
+      "type": "manga_canon",
+      "title": "Adventure in the Country of Sand! The Monsters That Live in the Scorching Land!",
+      "aired": "2002-01-20"
+    },
+    {
+      "ep": 98,
+      "type": "filler",
+      "title": "Enter the Desert Pirates! The Men Who Live Freely!",
+      "aired": "2002-01-27"
+    },
+    {
+      "ep": 99,
+      "type": "filler",
+      "title": "False Fortitude! Camu, Rebel Soldier at Heart!",
+      "aired": "2002-02-03"
+    },
+    {
+      "ep": 100,
+      "type": "manga_canon",
+      "title": "Rebel Warrior Koza! The Dream Vowed to Vivi!",
+      "aired": "2002-02-10"
+    },
+    {
+      "ep": 101,
+      "type": "mixed_canon_filler",
+      "title": "Showdown in a Heat Haze! Ace vs. the Gallant Scorpion!",
+      "aired": "2002-02-17"
+    },
+    {
+      "ep": 102,
+      "type": "filler",
+      "title": "Ruins and Lost Ways! Vivi, Her Friends and the Country's Form!",
+      "aired": "2002-02-24"
+    },
+    {
+      "ep": 103,
+      "type": "manga_canon",
+      "title": "Spiders Café at 8 O’Clock! The Enemy Leaders Gather!",
+      "aired": "2002-03-03"
+    },
+    {
+      "ep": 104,
+      "type": "manga_canon",
+      "title": "Luffy vs. Vivi! The Tearful Vow To Put Friends on the Line!",
+      "aired": "2002-03-10"
+    },
+    {
+      "ep": 105,
+      "type": "manga_canon",
+      "title": "The Battlefront of Alabasta! Rainbase, the City of Dreams!",
+      "aired": "2002-03-17"
+    },
+    {
+      "ep": 106,
+      "type": "manga_canon",
+      "title": "The Trap of Certain Defeat! Storming Raindinners!",
+      "aired": "2002-03-24"
+    },
+    {
+      "ep": 107,
+      "type": "manga_canon",
+      "title": "Operation Utopia Commences! The Swell of Rebellion Stirs!",
+      "aired": "2002-04-14"
+    },
+    {
+      "ep": 108,
+      "type": "manga_canon",
+      "title": "The Terrifying Banana Gators and Mr. Prince!",
+      "aired": "2002-04-21"
+    },
+    {
+      "ep": 109,
+      "type": "manga_canon",
+      "title": "The Key to a Great Comeback Escape! The Wax-Wax Ball!",
+      "aired": "2002-04-28"
+    },
+    {
+      "ep": 110,
+      "type": "manga_canon",
+      "title": "Merciless Mortal Combat! Luffy vs. Crocodile!",
+      "aired": "2002-05-05"
+    },
+    {
+      "ep": 111,
+      "type": "manga_canon",
+      "title": "Dash for a Miracle! Alabasta Animal Land!",
+      "aired": "2002-05-12"
+    },
+    {
+      "ep": 112,
+      "type": "manga_canon",
+      "title": "Rebel Army vs. Royal Army! Showdown at Alubarna!",
+      "aired": "2002-05-19"
+    },
+    {
+      "ep": 113,
+      "type": "manga_canon",
+      "title": "Alubarna Grieves! The Fierce Captain Karoo!",
+      "aired": "2002-06-02"
+    },
+    {
+      "ep": 114,
+      "type": "manga_canon",
+      "title": "Sworn on a Friend's Dream! The Battle of Molehill, Block 4!",
+      "aired": "2002-06-09"
+    },
+    {
+      "ep": 115,
+      "type": "manga_canon",
+      "title": "Big Opening Day Today! The Copy-Copy Montage!",
+      "aired": "2002-06-16"
+    },
+    {
+      "ep": 116,
+      "type": "manga_canon",
+      "title": "Transformed Into Nami! Bon Clay’s Rapid-Fire Ballet Kenpo!",
+      "aired": "2002-06-23"
+    },
+    {
+      "ep": 117,
+      "type": "manga_canon",
+      "title": "Nami's Cyclone Advisory! Clima Takt Burst!",
+      "aired": "2002-06-30"
+    },
+    {
+      "ep": 118,
+      "type": "manga_canon",
+      "title": "Secret Passed Down in the Royal Family! The Ancient Weapon Pluton!",
+      "aired": "2002-07-14"
+    },
+    {
+      "ep": 119,
+      "type": "manga_canon",
+      "title": "Secret of Powerful Swordplay! Ability To Cut Steel and the Rhythm Things Have!",
+      "aired": "2002-07-21"
+    },
+    {
+      "ep": 120,
+      "type": "manga_canon",
+      "title": "The Battle Is Over! Koza Raises the White Flag!",
+      "aired": "2002-08-04"
+    },
+    {
+      "ep": 121,
+      "type": "manga_canon",
+      "title": "Where Vivi's Voice Gets Heard! The Hero Descends!",
+      "aired": "2002-08-11"
+    },
+    {
+      "ep": 122,
+      "type": "manga_canon",
+      "title": "Sand Croc and Water Luffy! The Second Round of the Duel!",
+      "aired": "2002-08-18"
+    },
+    {
+      "ep": 123,
+      "type": "manga_canon",
+      "title": "That Looks Croc-ish! Luffy, Run to the Royal Tomb!",
+      "aired": "2002-08-25"
+    },
+    {
+      "ep": 124,
+      "type": "manga_canon",
+      "title": "The Nightmare Draws Near! This Is the Sand-Sand Clan's Secret Base!",
+      "aired": "2002-09-01"
+    },
+    {
+      "ep": 125,
+      "type": "manga_canon",
+      "title": "Magnificent Wings! My Name Is Pell, Guardian Deity of the Country!",
+      "aired": "2002-09-08"
+    },
+    {
+      "ep": 126,
+      "type": "manga_canon",
+      "title": "I Will Surpass You! Rain Falls in Alabasta!",
+      "aired": "2002-09-15"
+    },
+    {
+      "ep": 127,
+      "type": "manga_canon",
+      "title": "A Farewell to Arms! Pirates and Different Ideas of Justice!",
+      "aired": "2002-10-06"
+    },
+    {
+      "ep": 128,
+      "type": "manga_canon",
+      "title": "The Pirates’ Banquet and Operation Escape From Alabasta!",
+      "aired": "2002-10-06"
+    },
+    {
+      "ep": 129,
+      "type": "manga_canon",
+      "title": "It All Started on That Day! Vivi Tells the Story of Her Adventure!",
+      "aired": "2002-10-20"
+    },
+    {
+      "ep": 130,
+      "type": "manga_canon",
+      "title": "Scent of Danger! The Seventh Member Is Nico Robin!",
+      "aired": "2002-10-27"
+    },
+    {
+      "ep": 131,
+      "type": "filler",
+      "title": "The First Patient! The Untold Story of the Rumble Ball!",
+      "aired": "2002-11-03"
+    },
+    {
+      "ep": 132,
+      "type": "filler",
+      "title": "Uprising of the Navigator! For the Unyielding Dream!",
+      "aired": "2002-11-10"
+    },
+    {
+      "ep": 133,
+      "type": "filler",
+      "title": "A Recipe Handed Down! Sanji, the Iron Man of Curry!",
+      "aired": "2002-11-17"
+    },
+    {
+      "ep": 134,
+      "type": "filler",
+      "title": "I Will Make It Bloom! Usopp the Man and the Eight-Foot Shell!",
+      "aired": "2002-11-24"
+    },
+    {
+      "ep": 135,
+      "type": "filler",
+      "title": "The Fabled Pirate Hunter! Zoro, the Wandering Swordsman!",
+      "aired": "2002-12-01"
+    },
+    {
+      "ep": 136,
+      "type": "filler",
+      "title": "Zenny of the Island of Goats and the Pirate Ship in the Mountains!",
+      "aired": "2002-12-08"
+    },
+    {
+      "ep": 137,
+      "type": "filler",
+      "title": "How's Tricks? The Designs of Zenny the Moneylender!",
+      "aired": "2002-12-15"
+    },
+    {
+      "ep": 138,
+      "type": "filler",
+      "title": "Whereabouts of the Island Treasure! Attack of the Zenny Pirates!",
+      "aired": "2002-12-22"
+    },
+    {
+      "ep": 139,
+      "type": "filler",
+      "title": "Legend of the Rainbow Mist! Old Man Henzo of the Luluka Island!",
+      "aired": "2003-01-05"
+    },
+    {
+      "ep": 140,
+      "type": "filler",
+      "title": "Residents of the Land of Eternity! The Pumpkin Pirates!",
+      "aired": "2003-01-12"
+    },
+    {
+      "ep": 141,
+      "type": "filler",
+      "title": "Thoughts of Home! The Pirate Graveyard of No Escape!",
+      "aired": "2003-01-19"
+    },
+    {
+      "ep": 142,
+      "type": "filler",
+      "title": "An Inevitable Melee! Wetton's Schemes and the Rainbow Tower!",
+      "aired": "2003-01-26"
+    },
+    {
+      "ep": 143,
+      "type": "filler",
+      "title": "And so, the Legend Begins! To the Other Side of the Rainbow!",
+      "aired": "2003-02-02"
+    },
+    {
+      "ep": 144,
+      "type": "manga_canon",
+      "title": "Caught Log! The King of Salvagers, Masira!",
+      "aired": "2003-02-09"
+    },
+    {
+      "ep": 145,
+      "type": "manga_canon",
+      "title": "Monsters Appear! Don't Mess With the Whitebeard Pirates!",
+      "aired": "2003-02-16"
+    },
+    {
+      "ep": 146,
+      "type": "manga_canon",
+      "title": "Quit Dreaming! Mock Town, the Town of Ridicule!",
+      "aired": "2003-02-23"
+    },
+    {
+      "ep": 147,
+      "type": "manga_canon",
+      "title": "Distinguished Pirates! A Man Who Talks of Dreams and the King of Undersea Search!",
+      "aired": "2003-03-09"
+    },
+    {
+      "ep": 148,
+      "type": "manga_canon",
+      "title": "Legendary Family! Noland the Liar!",
+      "aired": "2003-03-16"
+    },
+    {
+      "ep": 149,
+      "type": "manga_canon",
+      "title": "Steer for the Clouds! Capture the South Bird!",
+      "aired": "2003-03-23"
+    },
+    {
+      "ep": 150,
+      "type": "manga_canon",
+      "title": "Dreams Don't Come True?! Bellamy vs. the Saruyama Alliance",
+      "aired": "2003-04-13"
+    },
+    {
+      "ep": 151,
+      "type": "manga_canon",
+      "title": "100 Million Man! World's Greatest Power and Pirate Blackbeard",
+      "aired": "2003-04-20"
+    },
+    {
+      "ep": 152,
+      "type": "manga_canon",
+      "title": "Take to the Sky! Ride the Knock-up Stream!",
+      "aired": "2003-04-27"
+    },
+    {
+      "ep": 153,
+      "type": "manga_canon",
+      "title": "Sail the White Sea! The Sky Knight and the Gate in the Clouds!",
+      "aired": "2003-05-04"
+    },
+    {
+      "ep": 154,
+      "type": "manga_canon",
+      "title": "Godland, Skypiea! Angels on a Beach of Clouds",
+      "aired": "2003-05-11"
+    },
+    {
+      "ep": 155,
+      "type": "manga_canon",
+      "title": "The Forbidden Sacred Ground! The Island Where God Lives and Heaven's Judgment!",
+      "aired": "2003-05-18"
+    },
+    {
+      "ep": 156,
+      "type": "manga_canon",
+      "title": "Already Criminals?! Skypiea's Upholder of the Law!",
+      "aired": "2003-06-08"
+    },
+    {
+      "ep": 157,
+      "type": "manga_canon",
+      "title": "Is Escape Possible?!? God's Challenge Is Set in Motion!",
+      "aired": "2003-06-15"
+    },
+    {
+      "ep": 158,
+      "type": "manga_canon",
+      "title": "A Trap on Lovely Street! The Almighty Eneru!",
+      "aired": "2003-06-22"
+    },
+    {
+      "ep": 159,
+      "type": "manga_canon",
+      "title": "Onward Crow! To the Sacrificial Altar!",
+      "aired": "2003-07-06"
+    },
+    {
+      "ep": 160,
+      "type": "manga_canon",
+      "title": "10% Survival Rate! Satori, the Mantra Master!",
+      "aired": "2003-07-13"
+    },
+    {
+      "ep": 161,
+      "type": "manga_canon",
+      "title": "The Ordeal of Spheres! Desperate Struggle in the Lost Forest!",
+      "aired": "2003-07-20"
+    },
+    {
+      "ep": 162,
+      "type": "manga_canon",
+      "title": "Chopper in Danger! Former God vs. Priest Shura!",
+      "aired": "2003-08-03"
+    },
+    {
+      "ep": 163,
+      "type": "manga_canon",
+      "title": "Profound Mystery! Ordeal of String and Ordeal of Love?!?",
+      "aired": "2003-08-10"
+    },
+    {
+      "ep": 164,
+      "type": "manga_canon",
+      "title": "Light the Fire of Shandora! Wyper the Warrior!",
+      "aired": "2003-08-17"
+    },
+    {
+      "ep": 165,
+      "type": "manga_canon",
+      "title": "Jaya, City of Gold in the Sky! Head for God's Shrine!",
+      "aired": "2003-08-24"
+    },
+    {
+      "ep": 166,
+      "type": "manga_canon",
+      "title": "Festival on the Night Before Gold Hunting! Feelings for \"Vearth!\"",
+      "aired": "2003-09-07"
+    },
+    {
+      "ep": 167,
+      "type": "manga_canon",
+      "title": "Enter God Eneru! Farewell to the Survivors!",
+      "aired": "2003-09-21"
+    },
+    {
+      "ep": 168,
+      "type": "manga_canon",
+      "title": "A Giant Snake Bares Its Fangs! The Survival Game Begins!",
+      "aired": "2003-10-12"
+    },
+    {
+      "ep": 169,
+      "type": "manga_canon",
+      "title": "The Deadly Reject! War Demon Wyper's Resolve",
+      "aired": "2003-10-19"
+    },
+    {
+      "ep": 170,
+      "type": "manga_canon",
+      "title": "Fierce Mid-Air Battle! Pirate Zoro vs. Warrior Braham",
+      "aired": "2003-10-19"
+    },
+    {
+      "ep": 171,
+      "type": "manga_canon",
+      "title": "The Roaring Burn Bazooka!! Pirate Luffy vs. War Demon Wyper!",
+      "aired": "2003-10-26"
+    },
+    {
+      "ep": 172,
+      "type": "manga_canon",
+      "title": "The Ordeal of Swamp! Chopper vs. Priest Gedatsu!",
+      "aired": "2003-11-02"
+    },
+    {
+      "ep": 173,
+      "type": "manga_canon",
+      "title": "Unbeatable Powers! Eneru's True Form Is Revealed!",
+      "aired": "2003-11-09"
+    },
+    {
+      "ep": 174,
+      "type": "manga_canon",
+      "title": "A Mystical City! The Grand Ruins of Shandora!",
+      "aired": "2003-11-16"
+    },
+    {
+      "ep": 175,
+      "type": "manga_canon",
+      "title": "0% Survival Rate! Chopper vs Ohm, the Sword Wielding Priest",
+      "aired": "2003-12-21"
+    },
+    {
+      "ep": 176,
+      "type": "manga_canon",
+      "title": "Climb Giant Jack! Deadly Combat in the Upper Ruins!",
+      "aired": "2004-01-11"
+    },
+    {
+      "ep": 177,
+      "type": "manga_canon",
+      "title": "The Ordeal of Iron! White Barbed Death Match!",
+      "aired": "2004-01-18"
+    },
+    {
+      "ep": 178,
+      "type": "manga_canon",
+      "title": "Bursting Slash! Zoro vs. Ohm!",
+      "aired": "2004-01-25"
+    },
+    {
+      "ep": 179,
+      "type": "manga_canon",
+      "title": "Collapsing Upper Ruins! The Quintet for the Finale!",
+      "aired": "2004-02-01"
+    },
+    {
+      "ep": 180,
+      "type": "manga_canon",
+      "title": "Showdown in the Ancient Ruins! Sky God Eneru's Goal!",
+      "aired": "2004-02-08"
+    },
+    {
+      "ep": 181,
+      "type": "manga_canon",
+      "title": "Ambition Towards the Endless Vearth! The Ark Maxim!",
+      "aired": "2004-02-15"
+    },
+    {
+      "ep": 182,
+      "type": "manga_canon",
+      "title": "They Finally Clash! Pirate Luffy vs. God Eneru!",
+      "aired": "2004-02-22"
+    },
+    {
+      "ep": 183,
+      "type": "manga_canon",
+      "title": "Maxim Surfaces! Deathpiea Is Activated!",
+      "aired": "2004-02-29"
+    },
+    {
+      "ep": 184,
+      "type": "manga_canon",
+      "title": "Luffy Falls! Eneru's Judgment and Nami's Wish!",
+      "aired": "2004-03-07"
+    },
+    {
+      "ep": 185,
+      "type": "manga_canon",
+      "title": "The Two Awaken! On the Front Lines of the Burning Love Rescue!",
+      "aired": "2004-03-14"
+    },
+    {
+      "ep": 186,
+      "type": "manga_canon",
+      "title": "Capriccio for Despair! The Impending Doom of Sky Island!",
+      "aired": "2004-03-21"
+    },
+    {
+      "ep": 187,
+      "type": "manga_canon",
+      "title": "Led by a Bell's Sound! Tale of the Great Warrior and the Explorer!",
+      "aired": "2004-03-28"
+    },
+    {
+      "ep": 188,
+      "type": "manga_canon",
+      "title": "Free From the Spell! The Great Warrior Sheds Tears!",
+      "aired": "2004-03-28"
+    },
+    {
+      "ep": 189,
+      "type": "manga_canon",
+      "title": "Eternal Friends! The Vowed Bell Echoes Across the Mighty Seas!",
+      "aired": "2004-04-04"
+    },
+    {
+      "ep": 190,
+      "type": "manga_canon",
+      "title": "Angel Island, Obliterated! The Horror of the Raigo's Advent!!",
+      "aired": "2004-04-25"
+    },
+    {
+      "ep": 191,
+      "type": "manga_canon",
+      "title": "Knock Over Giant Jack! Last Hope for Escape!",
+      "aired": "2004-05-02"
+    },
+    {
+      "ep": 192,
+      "type": "manga_canon",
+      "title": "Miracle on Skypiea! The Love Song Heard in the Clouds!",
+      "aired": "2004-05-09"
+    },
+    {
+      "ep": 193,
+      "type": "manga_canon",
+      "title": "The Battle Ends! Proud Fantasia Echoes Far!",
+      "aired": "2004-05-23"
+    },
+    {
+      "ep": 194,
+      "type": "manga_canon",
+      "title": "I Made It Here! The Yarn the Poneglyphs Spin!",
+      "aired": "2004-06-06"
+    },
+    {
+      "ep": 195,
+      "type": "manga_canon",
+      "title": "Off to the Blue Sea!! A Heartfelt Finale!!",
+      "aired": "2004-06-13"
+    },
+    {
+      "ep": 196,
+      "type": "filler",
+      "title": "A State of Emergency Is Issued! A Notorious Pirate Ship Has Infiltrated!",
+      "aired": "2004-06-20"
+    },
+    {
+      "ep": 197,
+      "type": "filler",
+      "title": "Sanji the Cook! Proving His Merit at the Marine Dining Hall!",
+      "aired": "2004-07-04"
+    },
+    {
+      "ep": 198,
+      "type": "filler",
+      "title": "Captured Zoro! Chopper's Emergency Operations!",
+      "aired": "2004-07-11"
+    },
+    {
+      "ep": 199,
+      "type": "filler",
+      "title": "The Marine's Dragnet Closes In! The Second Member Captured!",
+      "aired": "2004-07-18"
+    },
+    {
+      "ep": 200,
+      "type": "filler",
+      "title": "Luffy and Sanji's Daring Rescue Mission!",
+      "aired": "2004-08-08"
+    },
+    {
+      "ep": 201,
+      "type": "filler",
+      "title": "Enter the Hot-Blooded Special Forces! Battle on the Bridge!",
+      "aired": "2004-09-05"
+    },
+    {
+      "ep": 202,
+      "type": "filler",
+      "title": "Breaking Through the Siege! The Going Merry Is Recovered!",
+      "aired": "2004-09-19"
+    },
+    {
+      "ep": 203,
+      "type": "filler",
+      "title": "The Pirate Ship Disappears! Fortress Battle, Round #2!",
+      "aired": "2004-09-26"
+    },
+    {
+      "ep": 204,
+      "type": "filler",
+      "title": "The Gold and Waver Recovery Operations!",
+      "aired": "2004-10-03"
+    },
+    {
+      "ep": 205,
+      "type": "filler",
+      "title": "The One Fell Swoop Plan! Jonathan's Surefire Secret Tactic!",
+      "aired": "2004-10-03"
+    },
+    {
+      "ep": 206,
+      "type": "filler",
+      "title": "Farewell, Marine Fortress! The Last Battle for Escape!",
+      "aired": "2004-10-10"
+    },
+    {
+      "ep": 207,
+      "type": "manga_canon",
+      "title": "Great Adventure in Long Ring Long Land!",
+      "aired": "2004-10-31"
+    },
+    {
+      "ep": 208,
+      "type": "manga_canon",
+      "title": "A Davy Back With the Foxy Pirates!",
+      "aired": "2004-11-07"
+    },
+    {
+      "ep": 209,
+      "type": "manga_canon",
+      "title": "Round 1! One Lap of the Donut Race!",
+      "aired": "2004-11-14"
+    },
+    {
+      "ep": 210,
+      "type": "manga_canon",
+      "title": "Silver Fox Foxy! The Merciless Interference!",
+      "aired": "2004-11-21"
+    },
+    {
+      "ep": 211,
+      "type": "manga_canon",
+      "title": "Round 2! Shoot It Into the Groggy Ring!",
+      "aired": "2004-11-28"
+    },
+    {
+      "ep": 212,
+      "type": "manga_canon",
+      "title": "A Barrage of Red Cards in Groggy Ring!",
+      "aired": "2004-12-05"
+    },
+    {
+      "ep": 213,
+      "type": "anime_canon",
+      "title": "Round 3! The Round-and-Round Roller Race!",
+      "aired": "2004-12-12"
+    },
+    {
+      "ep": 214,
+      "type": "anime_canon",
+      "title": "A Seriously Heated Race! Into the Final Round!",
+      "aired": "2004-12-19"
+    },
+    {
+      "ep": 215,
+      "type": "anime_canon",
+      "title": "Screaming-Hot Bombardment! Pirate Dodgeball!",
+      "aired": "2005-01-09"
+    },
+    {
+      "ep": 216,
+      "type": "anime_canon",
+      "title": "Showdown on the Cliff! Red Light, Green Light!",
+      "aired": "2005-01-09"
+    },
+    {
+      "ep": 217,
+      "type": "manga_canon",
+      "title": "The Captains Square Off! The Final Combat Round!",
+      "aired": "2005-01-16"
+    },
+    {
+      "ep": 218,
+      "type": "manga_canon",
+      "title": "Full-Blast Slow-Slow Onslaught vs. Invulnerable Luffy!",
+      "aired": "2005-01-23"
+    },
+    {
+      "ep": 219,
+      "type": "manga_canon",
+      "title": "Epic, Heated Combat! The Fateful Final Conclusion!",
+      "aired": "2005-01-30"
+    },
+    {
+      "ep": 220,
+      "type": "filler",
+      "title": "Was It Lost? Stolen? Who Are You?",
+      "aired": "2005-02-06"
+    },
+    {
+      "ep": 221,
+      "type": "filler",
+      "title": "A Mysterious Boy With a Horn and Robin's Deduction!",
+      "aired": "2005-02-13"
+    },
+    {
+      "ep": 222,
+      "type": "filler",
+      "title": "Now, Let's Get Back Our Memories! The Pirate Crew Lands on the Island!",
+      "aired": "2005-02-20"
+    },
+    {
+      "ep": 223,
+      "type": "filler",
+      "title": "Zoro Bares His Fangs! A Savage Animal Stands in the Way!",
+      "aired": "2005-02-27"
+    },
+    {
+      "ep": 224,
+      "type": "filler",
+      "title": "The Last Counterattack by the Memory Thief Who Reveals His True Colors!",
+      "aired": "2005-03-06"
+    },
+    {
+      "ep": 225,
+      "type": "filler",
+      "title": "Proud Man! Silver Fox Foxy!",
+      "aired": "2005-03-13"
+    },
+    {
+      "ep": 226,
+      "type": "mixed_canon_filler",
+      "title": "The Guy Who’s the Closest To Invincible? And the Most Dangerous Man!",
+      "aired": "2005-03-20"
+    },
+    {
+      "ep": 227,
+      "type": "manga_canon",
+      "title": "Navy Headquarters Admiral Aokiji! The Ferocity of an Ultimate Powerhouse!",
+      "aired": "2005-03-27"
+    },
+    {
+      "ep": 228,
+      "type": "manga_canon",
+      "title": "Duel Between Rubber and Ice! Luffy vs. Aokiji!",
+      "aired": "2005-03-27"
+    },
+    {
+      "ep": 229,
+      "type": "manga_canon",
+      "title": "The Dashing Sea Train and the City of Water: Water Seven!",
+      "aired": "2005-04-17"
+    },
+    {
+      "ep": 230,
+      "type": "manga_canon",
+      "title": "Adventure in the City on the Water! Head to the Mammoth Shipbuilding Plant!",
+      "aired": "2005-04-24"
+    },
+    {
+      "ep": 231,
+      "type": "manga_canon",
+      "title": "The Franky Family and Iceburg!",
+      "aired": "2005-05-01"
+    },
+    {
+      "ep": 232,
+      "type": "manga_canon",
+      "title": "Galley-La Company! A Grand Sight: Dock #1!",
+      "aired": "2005-05-15"
+    },
+    {
+      "ep": 233,
+      "type": "manga_canon",
+      "title": "Pirate Abduction Incident! A Pirate Ship That Can Only Await Her End!",
+      "aired": "2005-05-22"
+    },
+    {
+      "ep": 234,
+      "type": "manga_canon",
+      "title": "Rescuing Our Friend! Raid on the Franky House!",
+      "aired": "2005-06-05"
+    },
+    {
+      "ep": 235,
+      "type": "manga_canon",
+      "title": "Big Fight Under the Moon! The Pirate Flag Flutters With Sorrow!",
+      "aired": "2005-06-12"
+    },
+    {
+      "ep": 236,
+      "type": "manga_canon",
+      "title": "Luffy vs. Usopp! Collision of Two Men's Pride!",
+      "aired": "2005-06-19"
+    },
+    {
+      "ep": 237,
+      "type": "manga_canon",
+      "title": "Severe Shock Hits the City of Water! Iceburg Targeted!",
+      "aired": "2005-07-03"
+    },
+    {
+      "ep": 238,
+      "type": "manga_canon",
+      "title": "Gum-Gum Human vs. Fire-Breathing Cyborg!",
+      "aired": "2005-07-10"
+    },
+    {
+      "ep": 239,
+      "type": "manga_canon",
+      "title": "The Straw Hat Pirates Are the Culprits? The Protectors of the City of Water!",
+      "aired": "2005-07-31"
+    },
+    {
+      "ep": 240,
+      "type": "manga_canon",
+      "title": "Eternal Farewell? Nico Robin: The Woman Who Draws Darkness!",
+      "aired": "2005-08-07"
+    },
+    {
+      "ep": 241,
+      "type": "manga_canon",
+      "title": "Capture Robin! The Determination of the Straw Hats!",
+      "aired": "2005-08-14"
+    },
+    {
+      "ep": 242,
+      "type": "manga_canon",
+      "title": "Cannon Fire Is the Signal! CP9 Goes Into Action!",
+      "aired": "2005-08-21"
+    },
+    {
+      "ep": 243,
+      "type": "manga_canon",
+      "title": "CP9 Takes Off Their Masks! Their Shocking True Faces!",
+      "aired": "2005-09-04"
+    },
+    {
+      "ep": 244,
+      "type": "manga_canon",
+      "title": "Secret Bond! Iceburg and Franky!",
+      "aired": "2005-09-11"
+    },
+    {
+      "ep": 245,
+      "type": "manga_canon",
+      "title": "Come Back, Robin! Showdown With CP9!",
+      "aired": "2005-09-18"
+    },
+    {
+      "ep": 246,
+      "type": "manga_canon",
+      "title": "The Straw Hat Pirates Annihilated? The Menace of the Leopard Model!",
+      "aired": "2005-10-23"
+    },
+    {
+      "ep": 247,
+      "type": "manga_canon",
+      "title": "The Man Who Is Loved Even by His Ship! Usopp's Tears!",
+      "aired": "2005-10-30"
+    },
+    {
+      "ep": 248,
+      "type": "manga_canon",
+      "title": "Franky's Past! The Day the Sea Train First Ran",
+      "aired": "2005-11-06"
+    },
+    {
+      "ep": 249,
+      "type": "manga_canon",
+      "title": "Spandam's Scheme! The Day the Sea Train Shook",
+      "aired": "2005-11-13"
+    },
+    {
+      "ep": 250,
+      "type": "manga_canon",
+      "title": "The End of the Legendary Man! The Day the Sea Train Cried!",
+      "aired": "2005-11-27"
+    },
+    {
+      "ep": 251,
+      "type": "manga_canon",
+      "title": "The Truth Behind Her Betrayal! Robin’s Sorrowful Decision!",
+      "aired": "2005-11-27"
+    },
+    {
+      "ep": 252,
+      "type": "manga_canon",
+      "title": "The Steam Whistle Forces Friends Apart! The Sea Train Starts To Run",
+      "aired": "2005-12-04"
+    },
+    {
+      "ep": 253,
+      "type": "manga_canon",
+      "title": "Sanji Barges In! Sea Train Battle in the Storm!",
+      "aired": "2005-12-11"
+    },
+    {
+      "ep": 254,
+      "type": "manga_canon",
+      "title": "Nami's Soul Cries Out! Straw Hat Luffy Makes a Comeback!",
+      "aired": "2006-01-22"
+    },
+    {
+      "ep": 255,
+      "type": "manga_canon",
+      "title": "Another Sea Train? Rocketman Charges Forth!",
+      "aired": "2006-01-29"
+    },
+    {
+      "ep": 256,
+      "type": "manga_canon",
+      "title": "Rescue Our Friends! A Bond Among Foes Sworn With Fists!",
+      "aired": "2006-02-05"
+    },
+    {
+      "ep": 257,
+      "type": "manga_canon",
+      "title": "Smash the Wave! Luffy and Zoro Use the Strongest Combo!",
+      "aired": "2006-02-26"
+    },
+    {
+      "ep": 258,
+      "type": "manga_canon",
+      "title": "A Mysterious Man Appears?! His Name Is Sniperking!",
+      "aired": "2006-03-05"
+    },
+    {
+      "ep": 259,
+      "type": "manga_canon",
+      "title": "Showdown Between Cooks! Sanji vs. Ramen Kenpo",
+      "aired": "2006-03-12"
+    },
+    {
+      "ep": 260,
+      "type": "manga_canon",
+      "title": "Rooftop Duel! Franky vs. Nero",
+      "aired": "2006-03-19"
+    },
+    {
+      "ep": 261,
+      "type": "manga_canon",
+      "title": "Clash! Demon-Slasher Zoro vs. Ship-Slasher T-Bone!",
+      "aired": "2006-04-02"
+    },
+    {
+      "ep": 262,
+      "type": "manga_canon",
+      "title": "Scramble Over Robin! A Cunning Plan by Sniperking!!",
+      "aired": "2006-04-16"
+    },
+    {
+      "ep": 263,
+      "type": "manga_canon",
+      "title": "The Judicial Island! Full View of Enies Lobby!",
+      "aired": "2006-04-30"
+    },
+    {
+      "ep": 264,
+      "type": "manga_canon",
+      "title": "Landing Operations Start! Charge in, Straw Hats!",
+      "aired": "2006-05-21"
+    },
+    {
+      "ep": 265,
+      "type": "manga_canon",
+      "title": "Luffy Cuts Through! Big Showdown on the Judicial Island!",
+      "aired": "2006-06-04"
+    },
+    {
+      "ep": 266,
+      "type": "manga_canon",
+      "title": "Battle Against Giants! Open the Second Gate!",
+      "aired": "2006-06-11"
+    },
+    {
+      "ep": 267,
+      "type": "manga_canon",
+      "title": "Find a Way Out! Rocketman Takes Flight!",
+      "aired": "2006-06-18"
+    },
+    {
+      "ep": 268,
+      "type": "manga_canon",
+      "title": "Catch up With Luffy! The Straw Hats' All-Out Battle",
+      "aired": "2006-06-25"
+    },
+    {
+      "ep": 269,
+      "type": "manga_canon",
+      "title": "Robin Betrayed! The Motive of the World Government!",
+      "aired": "2006-06-25"
+    },
+    {
+      "ep": 270,
+      "type": "manga_canon",
+      "title": "Give Robin Back! Luffy vs. Blueno!",
+      "aired": "2006-07-02"
+    },
+    {
+      "ep": 271,
+      "type": "manga_canon",
+      "title": "Don’t Stop! Hoist the Counterattack Signal!",
+      "aired": "2006-07-09"
+    },
+    {
+      "ep": 272,
+      "type": "manga_canon",
+      "title": "Almost to Luffy! Gather at the Courthouse Plaza!",
+      "aired": "2006-07-23"
+    },
+    {
+      "ep": 273,
+      "type": "manga_canon",
+      "title": "Everything Is To Protect My Friends! Second Gear Activated!",
+      "aired": "2006-07-30"
+    },
+    {
+      "ep": 274,
+      "type": "manga_canon",
+      "title": "Give Us Your Answer, Robin! The Straw Hats' Outcry!",
+      "aired": "2006-08-06"
+    },
+    {
+      "ep": 275,
+      "type": "manga_canon",
+      "title": "Robin's Past! The Girl Was Called a Devil!",
+      "aired": "2006-08-13"
+    },
+    {
+      "ep": 276,
+      "type": "manga_canon",
+      "title": "Fated Mother and Daughter! The Mother's Name Is Olvia!",
+      "aired": "2006-09-10"
+    },
+    {
+      "ep": 277,
+      "type": "manga_canon",
+      "title": "The Tragedy of Ohara! The Terror of the Buster Call!",
+      "aired": "2006-09-24"
+    },
+    {
+      "ep": 278,
+      "type": "manga_canon",
+      "title": "Say You Want To Live! We Are Your Friends!!",
+      "aired": "2006-09-24"
+    },
+    {
+      "ep": 279,
+      "type": "filler",
+      "title": "Jump Towards the Falls! Luffy’s Feelings!",
+      "aired": "2006-10-01"
+    },
+    {
+      "ep": 280,
+      "type": "filler",
+      "title": "The Ways of Men! Zoro's Techniques, Usopp's Dream!",
+      "aired": "2006-10-08"
+    },
+    {
+      "ep": 281,
+      "type": "filler",
+      "title": "A Bond of Friendship Woven by Tears! Nami's World Map!",
+      "aired": "2006-10-15"
+    },
+    {
+      "ep": 282,
+      "type": "filler",
+      "title": "Parting Builds a Man's Character! Sanji and Chopper!",
+      "aired": "2006-10-22"
+    },
+    {
+      "ep": 283,
+      "type": "filler",
+      "title": "Everything Is for Her Friends! Robin in the Darkness!",
+      "aired": "2006-10-29"
+    },
+    {
+      "ep": 284,
+      "type": "manga_canon",
+      "title": "I'm Not Gonna Hand Over the Blueprints! Franky's Decision!",
+      "aired": "2006-11-05"
+    },
+    {
+      "ep": 285,
+      "type": "manga_canon",
+      "title": "Obtain the Five Keys! The Straw Hat Pirates vs. CP9!",
+      "aired": "2006-11-12"
+    },
+    {
+      "ep": 286,
+      "type": "manga_canon",
+      "title": "Devil Fruit Powers! Kaku and Jabra Transform!",
+      "aired": "2006-11-19"
+    },
+    {
+      "ep": 287,
+      "type": "manga_canon",
+      "title": "I Won't Kick Even if It Costs Me My Life! Sanji's Chivalry!",
+      "aired": "2006-11-26"
+    },
+    {
+      "ep": 288,
+      "type": "manga_canon",
+      "title": "Fukurou's Miscalculation! My Cola Is the Water of Life!",
+      "aired": "2006-12-03"
+    },
+    {
+      "ep": 289,
+      "type": "manga_canon",
+      "title": "Zoro Busts Out a New Technique! The Sword's Name Is Sniperking?",
+      "aired": "2006-12-10"
+    },
+    {
+      "ep": 290,
+      "type": "manga_canon",
+      "title": "Uncontrollable! Chopper's Forbidden Rumble!",
+      "aired": "2006-12-17"
+    },
+    {
+      "ep": 291,
+      "type": "filler",
+      "title": "Boss Luffy Returns! Is It a Dream or Reality? Lottery Ruckus!",
+      "aired": "2006-12-24"
+    },
+    {
+      "ep": 292,
+      "type": "filler",
+      "title": "A Big Rice Cake Tossing Race at the Castle! Red Nose's Plot!",
+      "aired": "2007-01-07"
+    },
+    {
+      "ep": 293,
+      "type": "manga_canon",
+      "title": "Bubble Master Kalifa! The Soap Trap Closes in on Nami!",
+      "aired": "2007-01-14"
+    },
+    {
+      "ep": 294,
+      "type": "manga_canon",
+      "title": "Resounding Bad News! The Buster Call Invoked!",
+      "aired": "2007-01-21"
+    },
+    {
+      "ep": 295,
+      "type": "manga_canon",
+      "title": "Five Namis? Nami Strikes Back With Mirages!",
+      "aired": "2007-01-28"
+    },
+    {
+      "ep": 296,
+      "type": "manga_canon",
+      "title": "Nami's Decision! Fire at the Out-of-Control Chopper!",
+      "aired": "2007-02-04"
+    },
+    {
+      "ep": 297,
+      "type": "manga_canon",
+      "title": "Hunter Sanji Makes an Entrance? Elegy for a Lying Wolf!",
+      "aired": "2007-02-11"
+    },
+    {
+      "ep": 298,
+      "type": "manga_canon",
+      "title": "Fiery Kicks! Sanji's Full Course of Foot Techniques!",
+      "aired": "2007-02-25"
+    },
+    {
+      "ep": 299,
+      "type": "manga_canon",
+      "title": "Fierce Sword Attacks! Zoro vs. Kaku, Powerful Sword Fighting Showdown!",
+      "aired": "2007-03-04"
+    },
+    {
+      "ep": 300,
+      "type": "manga_canon",
+      "title": "Demon God Zoro! An Incarnation of Asura Born From Fighting Spirit!",
+      "aired": "2007-03-11"
+    },
+    {
+      "ep": 301,
+      "type": "manga_canon",
+      "title": "Spandam Frightened! The Hero on the Tower of Law!",
+      "aired": "2007-03-18"
+    },
+    {
+      "ep": 302,
+      "type": "manga_canon",
+      "title": "Robin Freed! Luffy vs. Lucci, Showdown Between Leaders!",
+      "aired": "2007-03-25"
+    },
+    {
+      "ep": 303,
+      "type": "filler",
+      "title": "Boss Luffy Is the Culprit? Track Down the Missing Great Cherry Tree!",
+      "aired": "2007-04-01"
+    },
+    {
+      "ep": 304,
+      "type": "manga_canon",
+      "title": "I Can't Protect Anyone Unless I Win! Third Gear Activated!",
+      "aired": "2007-04-08"
+    },
+    {
+      "ep": 305,
+      "type": "manga_canon",
+      "title": "Shivering Past! Dark Justice and Rob Lucci!",
+      "aired": "2007-04-15"
+    },
+    {
+      "ep": 306,
+      "type": "manga_canon",
+      "title": "A Mysterious Mermaid Appears? As Consciousness Fades Away...",
+      "aired": "2007-04-22"
+    },
+    {
+      "ep": 307,
+      "type": "manga_canon",
+      "title": "Cannon Fire Sinks the Island! Franky's Lamentation!",
+      "aired": "2007-04-29"
+    },
+    {
+      "ep": 308,
+      "type": "manga_canon",
+      "title": "Wait for Luffy! Mortal Combat on the Bridge of Hesitation!",
+      "aired": "2007-05-06"
+    },
+    {
+      "ep": 309,
+      "type": "manga_canon",
+      "title": "Fists Full of Emotion! Luffy Unleashes Gatling With All His Might!",
+      "aired": "2007-05-13"
+    },
+    {
+      "ep": 310,
+      "type": "manga_canon",
+      "title": "From the Sea, a Friend Arrives! The Straw Hats Share the Strongest Bond!",
+      "aired": "2007-05-20"
+    },
+    {
+      "ep": 311,
+      "type": "manga_canon",
+      "title": "Everyone Makes a Great Escape! The Road to Victory Is for the Pirates!",
+      "aired": "2007-05-27"
+    },
+    {
+      "ep": 312,
+      "type": "manga_canon",
+      "title": "Thank You, Merry! Snow Falls Over the Parting Sea!",
+      "aired": "2007-06-03"
+    },
+    {
+      "ep": 313,
+      "type": "manga_canon",
+      "title": "Peace Interrupted! A Navy Vice Admiral With a Fist of Love!",
+      "aired": "2007-06-10"
+    },
+    {
+      "ep": 314,
+      "type": "manga_canon",
+      "title": "The Strongest Family? Luffy's Father Revealed!",
+      "aired": "2007-06-17"
+    },
+    {
+      "ep": 315,
+      "type": "manga_canon",
+      "title": "Its Name Is the New World! The Fate of the Grand Line!",
+      "aired": "2007-06-24"
+    },
+    {
+      "ep": 316,
+      "type": "manga_canon",
+      "title": "Shanks Makes a Move! The Linchpin to the Reckless Era!",
+      "aired": "2007-07-01"
+    },
+    {
+      "ep": 317,
+      "type": "filler",
+      "title": "The Girl in Search of Her Yagara! Great Search in the City of Water!",
+      "aired": "2007-07-08"
+    },
+    {
+      "ep": 318,
+      "type": "filler",
+      "title": "Mothers Are Strong! Zoro's Hectic Household Chores!",
+      "aired": "2007-07-15"
+    },
+    {
+      "ep": 319,
+      "type": "filler",
+      "title": "Sanji's Shock! Mysterious Old Man and His Super Yummy Cooking!",
+      "aired": "2007-07-22"
+    },
+    {
+      "ep": 320,
+      "type": "manga_canon",
+      "title": "Everyone Finally Has a Bounty! A Pirate Group Worth Over 600 Million!",
+      "aired": "2007-08-19"
+    },
+    {
+      "ep": 321,
+      "type": "manga_canon",
+      "title": "The King of Animals That Overlooks the Sea! The Dream Ship Magnificently Completed!",
+      "aired": "2007-08-26"
+    },
+    {
+      "ep": 322,
+      "type": "manga_canon",
+      "title": "Goodbye My Dear Underlings! Franky Departs!",
+      "aired": "2007-09-02"
+    },
+    {
+      "ep": 323,
+      "type": "manga_canon",
+      "title": "Departing the City of Water! Usopp Mans up and Brings Closure to the Duel!",
+      "aired": "2007-09-09"
+    },
+    {
+      "ep": 324,
+      "type": "manga_canon",
+      "title": "Wanted Posters Make It Around the World! Celebrations in Their Hometowns as the Ship Moves Forward!",
+      "aired": "2007-09-16"
+    },
+    {
+      "ep": 325,
+      "type": "manga_canon",
+      "title": "The Most Heinous Power! Blackbeard’s Darkness Attacks Ace!",
+      "aired": "2007-09-23"
+    },
+    {
+      "ep": 326,
+      "type": "filler",
+      "title": "The Mysterious Band of Pirates! Sunny and the Dangerous Trap!",
+      "aired": "2007-10-14"
+    },
+    {
+      "ep": 327,
+      "type": "filler",
+      "title": "Sunny in a Pinch! Roar, Secret Superspeed Mecha!",
+      "aired": "2007-10-21"
+    },
+    {
+      "ep": 328,
+      "type": "filler",
+      "title": "The Dream Sinking in the New World! The Disillusioned Pirate, Puzzle!",
+      "aired": "2007-10-28"
+    },
+    {
+      "ep": 329,
+      "type": "filler",
+      "title": "The Assassins Attack! The Great Battle on Ice Begins!",
+      "aired": "2007-11-04"
+    },
+    {
+      "ep": 330,
+      "type": "filler",
+      "title": "The Straw Hat’s Hard Battles! A Pirate Soul Risking It All for the Flag!",
+      "aired": "2007-11-11"
+    },
+    {
+      "ep": 331,
+      "type": "filler",
+      "title": "Hot Full Throttle! The Twin’s Magnetic Power Drawing Near!",
+      "aired": "2007-11-18"
+    },
+    {
+      "ep": 332,
+      "type": "filler",
+      "title": "Mansion of Great Chaos! The Enraged Don and the Captured Crew!",
+      "aired": "2007-11-25"
+    },
+    {
+      "ep": 333,
+      "type": "filler",
+      "title": "The Return of the Phoenix! The Dream of the Pirate Flag Sworn to a Friend!",
+      "aired": "2007-12-02"
+    },
+    {
+      "ep": 334,
+      "type": "filler",
+      "title": "The Red Hot Decisive Battle! Luffy vs. the Scorching Don!",
+      "aired": "2007-12-09"
+    },
+    {
+      "ep": 335,
+      "type": "filler",
+      "title": "Waiting in the New World! Farewell to the Brave Pirates!",
+      "aired": "2007-12-16"
+    },
+    {
+      "ep": 336,
+      "type": "filler",
+      "title": "Chopperman to the Rescue! Protect the TV Station by the Shore!",
+      "aired": "2007-12-23"
+    },
+    {
+      "ep": 337,
+      "type": "manga_canon",
+      "title": "Plunging Into the Devil’s Sea! The Mysterious Skeleton Floating in the Fog!",
+      "aired": "2008-01-06"
+    },
+    {
+      "ep": 338,
+      "type": "manga_canon",
+      "title": "The Joy of Seeing People! The Gentleman Skeleton's True Identity!",
+      "aired": "2008-01-13"
+    },
+    {
+      "ep": 339,
+      "type": "manga_canon",
+      "title": "One Unnatural Phenomenon After the Next! Disembarking on Thriller Bark!",
+      "aired": "2008-01-20"
+    },
+    {
+      "ep": 340,
+      "type": "manga_canon",
+      "title": "The Man Called a Genius! Hogback Makes His Appearance!",
+      "aired": "2008-01-27"
+    },
+    {
+      "ep": 341,
+      "type": "manga_canon",
+      "title": "Nami's in a Major Pinch! The Zombie Mansion and the Invisible Man!",
+      "aired": "2008-02-03"
+    },
+    {
+      "ep": 342,
+      "type": "manga_canon",
+      "title": "The Zombie's Secret! Hogback's Nightmarish Laboratory!",
+      "aired": "2008-02-10"
+    },
+    {
+      "ep": 343,
+      "type": "manga_canon",
+      "title": "His Name Is Moria! The Great Shadow-Seizing Pirate's Trap!",
+      "aired": "2008-02-17"
+    },
+    {
+      "ep": 344,
+      "type": "manga_canon",
+      "title": "Feast of the Zombie Song! The Night Raid's Bell Is the Sound of Darkness!",
+      "aired": "2008-02-24"
+    },
+    {
+      "ep": 345,
+      "type": "manga_canon",
+      "title": "A Bunch of Animals? Perona's Wonder Garden!",
+      "aired": "2008-03-02"
+    },
+    {
+      "ep": 346,
+      "type": "manga_canon",
+      "title": "The Vanishing Straw Hat Crew! A Mysterious Swordsman Appears!",
+      "aired": "2008-03-09"
+    },
+    {
+      "ep": 347,
+      "type": "manga_canon",
+      "title": "Chivalry Remains! The Traitorous Zombie Protects Nami",
+      "aired": "2008-03-16"
+    },
+    {
+      "ep": 348,
+      "type": "manga_canon",
+      "title": "Appearing From the Sky! That Man Is the Humming Swordsman!",
+      "aired": "2008-03-23"
+    },
+    {
+      "ep": 349,
+      "type": "manga_canon",
+      "title": "Luffy’s Emergency Situation! The Ultimate Shadow’s Destination!",
+      "aired": "2008-03-30"
+    },
+    {
+      "ep": 350,
+      "type": "manga_canon",
+      "title": "The Warrior Known as the \"Devil!!\" The Moment of Oars' Revival",
+      "aired": "2008-04-20"
+    },
+    {
+      "ep": 351,
+      "type": "manga_canon",
+      "title": "Awakening After 500 Years!! Oars Opens His Eyes!!",
+      "aired": "2008-04-27"
+    },
+    {
+      "ep": 352,
+      "type": "manga_canon",
+      "title": "A Belief Worth Begging To Live For!! Brook Defends His Afro",
+      "aired": "2008-05-04"
+    },
+    {
+      "ep": 353,
+      "type": "manga_canon",
+      "title": "A Man's Promise Never Dies!! To the Friend Waiting Under the Distant Sky",
+      "aired": "2008-05-11"
+    },
+    {
+      "ep": 354,
+      "type": "mixed_canon_filler",
+      "title": "I Swear To Go See Him!! Brook and the Cape of Promise!",
+      "aired": "2008-05-18"
+    },
+    {
+      "ep": 355,
+      "type": "manga_canon",
+      "title": "Food, Nami and Shadows!! Luffy’s Enraged Counterattack!",
+      "aired": "2008-05-25"
+    },
+    {
+      "ep": 356,
+      "type": "manga_canon",
+      "title": "Usopp’s the Strongest? Leave Anything Negative to Him!",
+      "aired": "2008-06-01"
+    },
+    {
+      "ep": 357,
+      "type": "manga_canon",
+      "title": "The General Zombies Are Down in a Flash!! Oars Feels Like an Adventure!!",
+      "aired": "2008-06-08"
+    },
+    {
+      "ep": 358,
+      "type": "manga_canon",
+      "title": "Blazing Knight Sanji!! Kick Down the Fake Wedding",
+      "aired": "2008-06-15"
+    },
+    {
+      "ep": 359,
+      "type": "manga_canon",
+      "title": "A Clear-Clear History? Sanji's Stolen Dream",
+      "aired": "2008-06-22"
+    },
+    {
+      "ep": 360,
+      "type": "manga_canon",
+      "title": "Save Me, Hero!! My Enemy Is the Immortal Princess",
+      "aired": "2008-06-29"
+    },
+    {
+      "ep": 361,
+      "type": "manga_canon",
+      "title": "Perona Is Terrified!! Usopp and Untruthful Share the Same \"U\"",
+      "aired": "2008-07-06"
+    },
+    {
+      "ep": 362,
+      "type": "manga_canon",
+      "title": "Slashes Dancing on the Roof!! Zoro vs. Ryuma's Showdown",
+      "aired": "2008-07-13"
+    },
+    {
+      "ep": 363,
+      "type": "manga_canon",
+      "title": "Chopper Is Furious!! Hogback's Evil Medical Practices",
+      "aired": "2008-07-20"
+    },
+    {
+      "ep": 364,
+      "type": "manga_canon",
+      "title": "Oars Roars! Come Out, Straw Hat Crew",
+      "aired": "2008-08-03"
+    },
+    {
+      "ep": 365,
+      "type": "manga_canon",
+      "title": "Luffy Is the Enemy! The Ulitmate Zombie vs. the Straw Hat Crew",
+      "aired": "2008-08-10"
+    },
+    {
+      "ep": 366,
+      "type": "manga_canon",
+      "title": "You're Going Down, Absalom!! Nami's Lightning Attack of Friendship!!",
+      "aired": "2008-08-17"
+    },
+    {
+      "ep": 367,
+      "type": "manga_canon",
+      "title": "Knock Him Down!! Special Attack: Straw Hat Docking?",
+      "aired": "2008-08-24"
+    },
+    {
+      "ep": 368,
+      "type": "manga_canon",
+      "title": "The Silent Assault!! The Mysterious Visitor, Tyrant Kuma",
+      "aired": "2008-08-31"
+    },
+    {
+      "ep": 369,
+      "type": "manga_canon",
+      "title": "Oars + Moria! The Most Heinous Combination of Brains and Brawn",
+      "aired": "2008-09-07"
+    },
+    {
+      "ep": 370,
+      "type": "manga_canon",
+      "title": "The Secret Plan to Turn the Tables! Nightmare Luffy Makes His Appearance",
+      "aired": "2008-09-14"
+    },
+    {
+      "ep": 371,
+      "type": "manga_canon",
+      "title": "The Straw Hat Crew Gets Wiped Out! The Shadow-Shadow's Powers in Full Swing",
+      "aired": "2008-09-21"
+    },
+    {
+      "ep": 372,
+      "type": "manga_canon",
+      "title": "The Incredible Battle Starts! Luffy vs. Luffy",
+      "aired": "2008-09-28"
+    },
+    {
+      "ep": 373,
+      "type": "manga_canon",
+      "title": "The End of the Battle Is Nigh! Pound in the Finishing Move",
+      "aired": "2008-10-05"
+    },
+    {
+      "ep": 374,
+      "type": "manga_canon",
+      "title": "Our Bodies Vanish! The Morning Sun Shines on the Nightmarish Island!",
+      "aired": "2008-10-12"
+    },
+    {
+      "ep": 375,
+      "type": "manga_canon",
+      "title": "Not Out of Danger Yet! Orders To Annihilate the Straw Hat Crew",
+      "aired": "2008-10-19"
+    },
+    {
+      "ep": 376,
+      "type": "manga_canon",
+      "title": "It Repels Everything! Kuma's Paw-Paw Power!",
+      "aired": "2008-11-09"
+    },
+    {
+      "ep": 377,
+      "type": "manga_canon",
+      "title": "The Pain of My Crewmates Is My Pain! Zoro's Desperate Fight!",
+      "aired": "2008-11-16"
+    },
+    {
+      "ep": 378,
+      "type": "manga_canon",
+      "title": "The Promise From a Distant Day! The Pirates' Song and a Small Whale!",
+      "aired": "2008-11-23"
+    },
+    {
+      "ep": 379,
+      "type": "manga_canon",
+      "title": "Brook's Past! A Sad Farewell With His Cheerful Comrade!",
+      "aired": "2008-11-30"
+    },
+    {
+      "ep": 380,
+      "type": "manga_canon",
+      "title": "Bink's Booze! The Song That Connects the Past With the Present!",
+      "aired": "2008-12-07"
+    },
+    {
+      "ep": 381,
+      "type": "manga_canon",
+      "title": "A New Crewmate! The Musician, Humming Brook!",
+      "aired": "2008-12-14"
+    },
+    {
+      "ep": 382,
+      "type": "filler",
+      "title": "The Slow-Slow Menace! \"Silver Fox\" Foxy Returns!",
+      "aired": "2008-12-21"
+    },
+    {
+      "ep": 383,
+      "type": "filler",
+      "title": "The Great Scramble for Treasure! Collapse! Spa Island!",
+      "aired": "2008-12-28"
+    },
+    {
+      "ep": 384,
+      "type": "filler",
+      "title": "Brook's Great Struggle! Is the Path To Becoming a True Comrade Rigorous?",
+      "aired": "2009-01-11"
+    },
+    {
+      "ep": 385,
+      "type": "manga_canon",
+      "title": "Arriving at Halfway Through the Grand Line! The Red Line",
+      "aired": "2009-01-18"
+    },
+    {
+      "ep": 386,
+      "type": "manga_canon",
+      "title": "Hatred of the Straw Hat Crew! Enter Iron Mask Duval",
+      "aired": "2009-01-25"
+    },
+    {
+      "ep": 387,
+      "type": "manga_canon",
+      "title": "The Fated Reunion! Save the Imprisoned Fish-Man",
+      "aired": "2009-02-01"
+    },
+    {
+      "ep": 388,
+      "type": "manga_canon",
+      "title": "Tragedy! The Truth of the Unmasked Duval",
+      "aired": "2009-02-08"
+    },
+    {
+      "ep": 389,
+      "type": "manga_canon",
+      "title": "Explosion! The Sunny's Super Secret Weapon: Gaon Cannon",
+      "aired": "2009-02-15"
+    },
+    {
+      "ep": 390,
+      "type": "manga_canon",
+      "title": "Landing to Get to Fish-Man Island! The Sabaody Archipelago",
+      "aired": "2009-02-22"
+    },
+    {
+      "ep": 391,
+      "type": "manga_canon",
+      "title": "Tyranny! The Rulers of Sabaody, the Celestial Dragons",
+      "aired": "2009-03-01"
+    },
+    {
+      "ep": 392,
+      "type": "manga_canon",
+      "title": "New Rivals Gather! The 11 Supernovas",
+      "aired": "2009-03-08"
+    },
+    {
+      "ep": 393,
+      "type": "manga_canon",
+      "title": "The Target Is Camie! The Looming Clutches of a Professional Kidnapper",
+      "aired": "2009-03-15"
+    },
+    {
+      "ep": 394,
+      "type": "manga_canon",
+      "title": "Rescue Camie! The Archipelago’s Lingering Dark History",
+      "aired": "2009-03-29"
+    },
+    {
+      "ep": 395,
+      "type": "manga_canon",
+      "title": "Time Limit! The Human Auction Begins",
+      "aired": "2009-04-05"
+    },
+    {
+      "ep": 396,
+      "type": "manga_canon",
+      "title": "The Fist Explodes! Destroy the Auction",
+      "aired": "2009-04-12"
+    },
+    {
+      "ep": 397,
+      "type": "manga_canon",
+      "title": "Major Panic! Desperate Struggle at the Auction House",
+      "aired": "2009-04-19"
+    },
+    {
+      "ep": 398,
+      "type": "manga_canon",
+      "title": "Admiral Kizaru Takes Action! Sabaody Archipelago Thrown Into Chaos",
+      "aired": "2009-04-26"
+    },
+    {
+      "ep": 399,
+      "type": "manga_canon",
+      "title": "Break Through the Siege! The Navy vs. the Three Captains",
+      "aired": "2009-05-03"
+    },
+    {
+      "ep": 400,
+      "type": "manga_canon",
+      "title": "Roger and Rayleigh! The King of the Pirates and His Right Hand Man",
+      "aired": "2009-05-10"
+    },
+    {
+      "ep": 401,
+      "type": "manga_canon",
+      "title": "No Escape!? Admiral Kizaru’s Light Speed Kick!!",
+      "aired": "2009-05-17"
+    },
+    {
+      "ep": 402,
+      "type": "manga_canon",
+      "title": "Overwhelming! The Navy’s Fighting Weapons, the Pacifistas",
+      "aired": "2009-05-24"
+    },
+    {
+      "ep": 403,
+      "type": "manga_canon",
+      "title": "An Even Stronger Enemy Appears! The Battle Axe-Carrying Sentomaru",
+      "aired": "2009-05-31"
+    },
+    {
+      "ep": 404,
+      "type": "manga_canon",
+      "title": "Admiral Kizaru's Fierce Assault! The Straw Hats Face Certain Death!",
+      "aired": "2009-06-07"
+    },
+    {
+      "ep": 405,
+      "type": "manga_canon",
+      "title": "Eliminated Friends! The Final Day of the Straw Hat Crew",
+      "aired": "2009-06-14"
+    },
+    {
+      "ep": 406,
+      "type": "filler",
+      "title": "Feudal Era Side Story! Boss Luffy Appears Again",
+      "aired": "2009-06-21"
+    },
+    {
+      "ep": 407,
+      "type": "filler",
+      "title": "Feudal Era Side Story! Defeat Thriller Company's Trap",
+      "aired": "2009-06-28"
+    },
+    {
+      "ep": 408,
+      "type": "manga_canon",
+      "title": "Landing! The All-Female Island, Amazon Lily",
+      "aired": "2009-07-05"
+    },
+    {
+      "ep": 409,
+      "type": "manga_canon",
+      "title": "Hurry Back to Your Friends! The Maiden Island Adventure",
+      "aired": "2009-07-12"
+    },
+    {
+      "ep": 410,
+      "type": "manga_canon",
+      "title": "Everyone Falls in Love! Pirate Empress Hancock",
+      "aired": "2009-07-19"
+    },
+    {
+      "ep": 411,
+      "type": "manga_canon",
+      "title": "The Secret Hidden on Their Backs! Luffy and the Snake Princess Meet",
+      "aired": "2009-08-02"
+    },
+    {
+      "ep": 412,
+      "type": "manga_canon",
+      "title": "Heartless Judgment! Margaret Is Turned to Stone!!",
+      "aired": "2009-08-09"
+    },
+    {
+      "ep": 413,
+      "type": "manga_canon",
+      "title": "A Difficult Fight for Luffy! The Snake Sisters' Haki Power!!",
+      "aired": "2009-08-16"
+    },
+    {
+      "ep": 414,
+      "type": "manga_canon",
+      "title": "All-Out Special Power Battle!! Gum-Gum vs. Snake-Snake",
+      "aired": "2009-08-23"
+    },
+    {
+      "ep": 415,
+      "type": "manga_canon",
+      "title": "Hancock's Confession! The Sisters' Abhorrent Past",
+      "aired": "2009-08-30"
+    },
+    {
+      "ep": 416,
+      "type": "manga_canon",
+      "title": "Saving Ace! The Next Stop: The Great Prison!",
+      "aired": "2009-09-06"
+    },
+    {
+      "ep": 417,
+      "type": "manga_canon",
+      "title": "Love Is a Hurricane! Hancock Madly in Love!",
+      "aired": "2009-09-13"
+    },
+    {
+      "ep": 418,
+      "type": "anime_canon",
+      "title": "The Friends' Whereabouts! The Science of Weather and the Mechanical Island!",
+      "aired": "2009-09-20"
+    },
+    {
+      "ep": 419,
+      "type": "anime_canon",
+      "title": "The Friends' Whereabouts! An Island of Giant Birds and a Pink Paradise!",
+      "aired": "2009-09-27"
+    },
+    {
+      "ep": 420,
+      "type": "anime_canon",
+      "title": "The Friends' Whereabouts! Bridging the Islands and Vicious Vegetations!",
+      "aired": "2009-10-04"
+    },
+    {
+      "ep": 421,
+      "type": "mixed_canon_filler",
+      "title": "The Friends' Whereabouts! A Negative Princess and the King of Demons!",
+      "aired": "2009-10-11"
+    },
+    {
+      "ep": 422,
+      "type": "manga_canon",
+      "title": "A Deadly Infiltration! The Underwater Prison Impel Down!",
+      "aired": "2009-10-18"
+    },
+    {
+      "ep": 423,
+      "type": "manga_canon",
+      "title": "A Reunion in Hell?! The Man Who Ate the Chop-Chop Fruit!",
+      "aired": "2009-10-25"
+    },
+    {
+      "ep": 424,
+      "type": "manga_canon",
+      "title": "Break Through the Crimson Hell! Buggy's Chaos-Inducing Plan!",
+      "aired": "2009-11-01"
+    },
+    {
+      "ep": 425,
+      "type": "manga_canon",
+      "title": "The Strongest Man in the Prison! Poison Man Magellan Appears!",
+      "aired": "2009-11-08"
+    },
+    {
+      "ep": 426,
+      "type": "filler",
+      "title": "A Special Presentation Related to the Movie! A Gold Lion's Ambition on the Move!",
+      "aired": "2009-11-15"
+    },
+    {
+      "ep": 427,
+      "type": "filler",
+      "title": "A Special Presentation Related to the Movie! Little East Blue in Danger!",
+      "aired": "2009-11-22"
+    },
+    {
+      "ep": 428,
+      "type": "filler",
+      "title": "A Special Presentation Related to the Movie! The Fierce Onslaught of the Amigo Pirates!",
+      "aired": "2009-11-29"
+    },
+    {
+      "ep": 429,
+      "type": "filler",
+      "title": "A Special Presentation Related to the Movie! Luffy vs. Largo - The Battle Is On!",
+      "aired": "2009-12-06"
+    },
+    {
+      "ep": 430,
+      "type": "manga_canon",
+      "title": "A Warlord in Prison! Jimbei the First Son of the Sea!",
+      "aired": "2009-12-13"
+    },
+    {
+      "ep": 431,
+      "type": "manga_canon",
+      "title": "Chief Jailer Saldeath's Trap! Level 3 - Starvation Hell!",
+      "aired": "2009-12-20"
+    },
+    {
+      "ep": 432,
+      "type": "manga_canon",
+      "title": "The Unleashed Swan! A Reunion With Bon Clay!",
+      "aired": "2009-12-27"
+    },
+    {
+      "ep": 433,
+      "type": "manga_canon",
+      "title": "Warden Magellan's Strategy! Straw Hat Entrapment Completed!",
+      "aired": "2010-01-10"
+    },
+    {
+      "ep": 434,
+      "type": "manga_canon",
+      "title": "All Forces Have Gathered! The Battle on Level 4 - The Burning Heat Hell!",
+      "aired": "2010-01-17"
+    },
+    {
+      "ep": 435,
+      "type": "manga_canon",
+      "title": "Mighty Magellan! Bon Clay Bugs Out!",
+      "aired": "2010-01-24"
+    },
+    {
+      "ep": 436,
+      "type": "manga_canon",
+      "title": "The Showdown Has Come! Luffy's Desperate Last Attack!",
+      "aired": "2010-01-31"
+    },
+    {
+      "ep": 437,
+      "type": "manga_canon",
+      "title": "For His Friend! Bon Clay Goes to the Deadly Rescue!",
+      "aired": "2010-02-07"
+    },
+    {
+      "ep": 438,
+      "type": "manga_canon",
+      "title": "A Paradise in Hell! Impel Down - Level 5.5!",
+      "aired": "2010-02-14"
+    },
+    {
+      "ep": 439,
+      "type": "manga_canon",
+      "title": "Luffy's Treatment Begins! Iva's Miraculous Power!",
+      "aired": "2010-02-21"
+    },
+    {
+      "ep": 440,
+      "type": "manga_canon",
+      "title": "Believe in Miracles! Bon Clay's Cries From the Heart!",
+      "aired": "2010-02-28"
+    },
+    {
+      "ep": 441,
+      "type": "manga_canon",
+      "title": "Luffy Back in Action! Iva Begins the Breakout Plan!!",
+      "aired": "2010-03-07"
+    },
+    {
+      "ep": 442,
+      "type": "manga_canon",
+      "title": "Ace's Convoy Begins! Battle on the Lowest Floor - Level 6!",
+      "aired": "2010-03-14"
+    },
+    {
+      "ep": 443,
+      "type": "manga_canon",
+      "title": "The Ultimate Team Has Formed! Shaking Impel Down!",
+      "aired": "2010-03-21"
+    },
+    {
+      "ep": 444,
+      "type": "manga_canon",
+      "title": "Even More Chaos! Here Comes Blackbeard Teach!",
+      "aired": "2010-03-28"
+    },
+    {
+      "ep": 445,
+      "type": "manga_canon",
+      "title": "The Dangerous Encounter! Blackbeard and Shiryu of the Rain!",
+      "aired": "2010-04-04"
+    },
+    {
+      "ep": 446,
+      "type": "manga_canon",
+      "title": "Refusal to Be Defeated! Serious Hannyabal",
+      "aired": "2010-04-11"
+    },
+    {
+      "ep": 447,
+      "type": "manga_canon",
+      "title": "Jet Pistol of Anger! Luffy vs. Blackbeard!",
+      "aired": "2010-04-18"
+    },
+    {
+      "ep": 448,
+      "type": "manga_canon",
+      "title": "Stop Magellan! Iva's Esoteric Technique Explodes!",
+      "aired": "2010-04-25"
+    },
+    {
+      "ep": 449,
+      "type": "manga_canon",
+      "title": "Magellan's Tricky Move! A Foiled Escaped Plan!",
+      "aired": "2010-05-02"
+    },
+    {
+      "ep": 450,
+      "type": "manga_canon",
+      "title": "The Escapee Team in Trouble! The Forbidden Move: Venom Demon!",
+      "aired": "2010-05-09"
+    },
+    {
+      "ep": 451,
+      "type": "manga_canon",
+      "title": "Come, Final Miracle! Break Through the Gate of Justice!",
+      "aired": "2010-05-16"
+    },
+    {
+      "ep": 452,
+      "type": "manga_canon",
+      "title": "To the Navy Headquarters! Off to Rescue Ace!",
+      "aired": "2010-05-23"
+    },
+    {
+      "ep": 453,
+      "type": "anime_canon",
+      "title": "The Friends' Whereabouts! The Weatheria Report and the Cyborg Animals!",
+      "aired": "2010-05-30"
+    },
+    {
+      "ep": 454,
+      "type": "anime_canon",
+      "title": "The Friends' Whereabouts! A Cheeper of Giant Birds and a Pink Showdown!",
+      "aired": "2010-06-06"
+    },
+    {
+      "ep": 455,
+      "type": "anime_canon",
+      "title": "The Friends' Whereabouts! Revolutionaries and the Gorging Forest's Trap!",
+      "aired": "2010-06-13"
+    },
+    {
+      "ep": 456,
+      "type": "anime_canon",
+      "title": "The Friends' Whereabouts! A Huge Tomb and the Panty Debt!",
+      "aired": "2010-06-20"
+    },
+    {
+      "ep": 457,
+      "type": "filler",
+      "title": "A Special Retrospective Before Marineford! The Vow of the Brotherhood!",
+      "aired": "2010-06-27"
+    },
+    {
+      "ep": 458,
+      "type": "filler",
+      "title": "A Special Retrospective Before Marineford! The Three Navy Admirals Come Together!",
+      "aired": "2010-07-11"
+    },
+    {
+      "ep": 459,
+      "type": "manga_canon",
+      "title": "Ticking Down to the Time of Battle! The Navy's Strongest Lineup in Position!",
+      "aired": "2010-07-18"
+    },
+    {
+      "ep": 460,
+      "type": "manga_canon",
+      "title": "A Vast Fleet Appears! Here Come the Whitebeard Pirates!",
+      "aired": "2010-08-01"
+    },
+    {
+      "ep": 461,
+      "type": "manga_canon",
+      "title": "The Beginning of the War! Ace and Whitebeard's Past!",
+      "aired": "2010-08-08"
+    },
+    {
+      "ep": 462,
+      "type": "manga_canon",
+      "title": "The Force That Could Destroy the World! The Power of the Tremor-Tremor Fruit!",
+      "aired": "2010-08-15"
+    },
+    {
+      "ep": 463,
+      "type": "manga_canon",
+      "title": "An All-Consuming Inferno!! Admiral Akainu's Power!",
+      "aired": "2010-08-22"
+    },
+    {
+      "ep": 464,
+      "type": "manga_canon",
+      "title": "A Descendant of the Beast! Little Oars Jr. - Full Speed Ahead!",
+      "aired": "2010-08-29"
+    },
+    {
+      "ep": 465,
+      "type": "manga_canon",
+      "title": "Justice for the Winners! Sengoku's Strategy in Action!",
+      "aired": "2010-09-05"
+    },
+    {
+      "ep": 466,
+      "type": "manga_canon",
+      "title": "Straw Hat Team Arrives! Tension Grows at the Battlefield",
+      "aired": "2010-09-12"
+    },
+    {
+      "ep": 467,
+      "type": "manga_canon",
+      "title": "Even If It Means Death! Luffy vs. the Navy, the Battle Starts!",
+      "aired": "2010-09-19"
+    },
+    {
+      "ep": 468,
+      "type": "manga_canon",
+      "title": "Hard Battles, One After Another! Devil Fruit Users vs. Devil Fruit Users!",
+      "aired": "2010-09-26"
+    },
+    {
+      "ep": 469,
+      "type": "manga_canon",
+      "title": "Kuma's Transformation! Iva's Blow of Anger!",
+      "aired": "2010-10-03"
+    },
+    {
+      "ep": 470,
+      "type": "manga_canon",
+      "title": "The Great Swordsman Mihawk! Luffy Comes Under the Attack of the Black Sword!",
+      "aired": "2010-10-10"
+    },
+    {
+      "ep": 471,
+      "type": "manga_canon",
+      "title": "The Extermination Strategy in Action! The Power of the Pacifistas!",
+      "aired": "2010-10-17"
+    },
+    {
+      "ep": 472,
+      "type": "manga_canon",
+      "title": "Akainu's Plot! Whitebeard Entrapped!",
+      "aired": "2010-10-24"
+    },
+    {
+      "ep": 473,
+      "type": "manga_canon",
+      "title": "The Encircling Walls Activated! The Whitebeard Pirates Backed Into a Corner!",
+      "aired": "2010-10-31"
+    },
+    {
+      "ep": 474,
+      "type": "manga_canon",
+      "title": "Execution Order Issued! Break Through the Encircling Walls!",
+      "aired": "2010-11-07"
+    },
+    {
+      "ep": 475,
+      "type": "manga_canon",
+      "title": "Moving Into the Final Phase! Whitebeard's Trump Card for Recovery!",
+      "aired": "2010-11-14"
+    },
+    {
+      "ep": 476,
+      "type": "manga_canon",
+      "title": "Luffy at the End of His Tether! An All-Out Battle at the Oris Plaza!",
+      "aired": "2010-11-21"
+    },
+    {
+      "ep": 477,
+      "type": "manga_canon",
+      "title": "The Power That Will Shorten One's Life! Energy Hormone, Redux!",
+      "aired": "2010-11-28"
+    },
+    {
+      "ep": 478,
+      "type": "manga_canon",
+      "title": "To Live up to a Promise! Luffy and Coby Collide!",
+      "aired": "2010-12-05"
+    },
+    {
+      "ep": 479,
+      "type": "manga_canon",
+      "title": "The Scaffold at Last! The Way to Ace Has Opened!",
+      "aired": "2010-12-12"
+    },
+    {
+      "ep": 480,
+      "type": "manga_canon",
+      "title": "Each on Different Paths! Luffy vs. Garp!",
+      "aired": "2010-12-19"
+    },
+    {
+      "ep": 481,
+      "type": "manga_canon",
+      "title": "Ace Rescued! Whitebeard's Final Order!",
+      "aired": "2010-12-26"
+    },
+    {
+      "ep": 482,
+      "type": "manga_canon",
+      "title": "The Power That Can Burn Even Fire! Akainu's Ruthless Pursuit!",
+      "aired": "2011-01-09"
+    },
+    {
+      "ep": 483,
+      "type": "manga_canon",
+      "title": "Looking for the Answer! Fire Fist Ace Dies on the Battlefield!",
+      "aired": "2011-01-16"
+    },
+    {
+      "ep": 484,
+      "type": "manga_canon",
+      "title": "The Navy Headquarters Falls! Whitebeard's Unspeakable Wrath!",
+      "aired": "2011-01-23"
+    },
+    {
+      "ep": 485,
+      "type": "manga_canon",
+      "title": "Ending the Matter! Whitebeard vs. the Blackbeard Pirates!",
+      "aired": "2011-01-30"
+    },
+    {
+      "ep": 486,
+      "type": "manga_canon",
+      "title": "The Show Begins! Blackbeard's Plot Is Revealed!",
+      "aired": "2011-02-06"
+    },
+    {
+      "ep": 487,
+      "type": "manga_canon",
+      "title": "The Insatiable Akainu! Lava Fists Pummel Luffy!",
+      "aired": "2011-02-13"
+    },
+    {
+      "ep": 488,
+      "type": "manga_canon",
+      "title": "The Desperate Scream! Courageous Moments That Will Change the Future",
+      "aired": "2011-02-20"
+    },
+    {
+      "ep": 489,
+      "type": "mixed_canon_filler",
+      "title": "Here Comes Shanks! The War of the Best Is Finally Over!",
+      "aired": "2011-03-06"
+    },
+    {
+      "ep": 490,
+      "type": "manga_canon",
+      "title": "Mighty Leaders Face Each Other Down! Heralding the \"New Era!\"",
+      "aired": "2011-03-20"
+    },
+    {
+      "ep": 491,
+      "type": "manga_canon",
+      "title": "Landing at the Maiden Island! The Harsh Reality Falls Upon Luffy!",
+      "aired": "2011-03-27"
+    },
+    {
+      "ep": 492,
+      "type": "filler",
+      "title": "The Strongest Tag-Team! Luffy and Toriko's Hard Struggle!",
+      "aired": "2011-04-03"
+    },
+    {
+      "ep": 493,
+      "type": "manga_canon",
+      "title": "Luffy and Ace! The Story of How the Brothers Met!",
+      "aired": "2011-04-10"
+    },
+    {
+      "ep": 494,
+      "type": "manga_canon",
+      "title": "Here Comes Sabo! The Boy at the Gray Terminal!",
+      "aired": "2011-04-17"
+    },
+    {
+      "ep": 495,
+      "type": "manga_canon",
+      "title": "I Won't Run! Ace's Desperate Rescue Operation!",
+      "aired": "2011-04-24"
+    },
+    {
+      "ep": 496,
+      "type": "manga_canon",
+      "title": "To the Sea Someday! The Pledge of the Three Brats!",
+      "aired": "2011-05-01"
+    },
+    {
+      "ep": 497,
+      "type": "anime_canon",
+      "title": "Leaving the Dadan Family for Good? The Kids' Hideout Has Been Built!",
+      "aired": "2011-05-08"
+    },
+    {
+      "ep": 498,
+      "type": "anime_canon",
+      "title": "Luffy Becoming an Apprentice?! A Man Who Fought Against the King of the Pirates!",
+      "aired": "2011-05-15"
+    },
+    {
+      "ep": 499,
+      "type": "anime_canon",
+      "title": "The Battle Against the Big Tiger! Who Is Going to Be Captain?!",
+      "aired": "2011-05-22"
+    },
+    {
+      "ep": 500,
+      "type": "manga_canon",
+      "title": "Freedom Taken Away! The Nobles' Plot Closing in on the Brothers!",
+      "aired": "2011-05-29"
+    },
+    {
+      "ep": 501,
+      "type": "manga_canon",
+      "title": "The Fire Has Been Set! The Gray Terminal in Crisis!",
+      "aired": "2011-06-05"
+    },
+    {
+      "ep": 502,
+      "type": "manga_canon",
+      "title": "Where Can Freedom Be Found? A Sad Departure of a Boy!",
+      "aired": "2011-06-12"
+    },
+    {
+      "ep": 503,
+      "type": "manga_canon",
+      "title": "Take Good Care of Him! A Letter From the Brother!",
+      "aired": "2011-06-19"
+    },
+    {
+      "ep": 504,
+      "type": "manga_canon",
+      "title": "To Live up to the Promise! Departures of Their Own!",
+      "aired": "2011-06-26"
+    },
+    {
+      "ep": 505,
+      "type": "manga_canon",
+      "title": "I Want to See Them! Luffy's Mournful Cry!",
+      "aired": "2011-07-03"
+    },
+    {
+      "ep": 506,
+      "type": "anime_canon",
+      "title": "Straw Hats in Shock! The Bad News Has Reached Them!",
+      "aired": "2011-07-10"
+    },
+    {
+      "ep": 507,
+      "type": "manga_canon",
+      "title": "Reunited With Dark King Rayleigh! Decision Time for Luffy!",
+      "aired": "2011-07-17"
+    },
+    {
+      "ep": 508,
+      "type": "manga_canon",
+      "title": "Back to Our Captain! A Jail Break at the Sky Island and the Incident on the Winter Island!",
+      "aired": "2011-07-31"
+    },
+    {
+      "ep": 509,
+      "type": "manga_canon",
+      "title": "Encounter! The Great Swordsman Mihawk! Zoro's Self-Willed Deadly Struggle!",
+      "aired": "2011-08-07"
+    },
+    {
+      "ep": 510,
+      "type": "manga_canon",
+      "title": "A Disaster for Sanji! The Queen's Return to the Kingdom!",
+      "aired": "2011-08-14"
+    },
+    {
+      "ep": 511,
+      "type": "manga_canon",
+      "title": "Unexpected Relanding! Luffy, to Marineford!",
+      "aired": "2011-08-21"
+    },
+    {
+      "ep": 512,
+      "type": "manga_canon",
+      "title": "With Hopes It Will Reach My Friends! Big News Spreading Fast!",
+      "aired": "2011-08-28"
+    },
+    {
+      "ep": 513,
+      "type": "manga_canon",
+      "title": "Pirates Get On the Move! Astounding New World!",
+      "aired": "2011-09-04"
+    },
+    {
+      "ep": 514,
+      "type": "manga_canon",
+      "title": "Living Through Hell! Sanji's Fight for His Manhood!",
+      "aired": "2011-09-11"
+    },
+    {
+      "ep": 515,
+      "type": "manga_canon",
+      "title": "I Will Get Much, Much Stronger! Zoro's Pledge to His Captain!",
+      "aired": "2011-09-18"
+    },
+    {
+      "ep": 516,
+      "type": "manga_canon",
+      "title": "Luffy's Training Begins! To the Place We Promised in 2 Years!",
+      "aired": "2011-09-25"
+    },
+    {
+      "ep": 517,
+      "type": "manga_canon",
+      "title": "The Beginning of the New Chapter! The Straw Hats Reunited!",
+      "aired": "2011-10-02"
+    },
+    {
+      "ep": 518,
+      "type": "manga_canon",
+      "title": "An Explosive Situation! Luffy vs. Fake Luffy!",
+      "aired": "2011-10-09"
+    },
+    {
+      "ep": 519,
+      "type": "manga_canon",
+      "title": "The Navy Has Set Out! The Straw Hats in Danger!",
+      "aired": "2011-10-16"
+    },
+    {
+      "ep": 520,
+      "type": "mixed_canon_filler",
+      "title": "Big Guns Assembled! The Danger of the Fake Straw Hats!",
+      "aired": "2011-10-23"
+    },
+    {
+      "ep": 521,
+      "type": "manga_canon",
+      "title": "The Battle Is On! Show Them What You Got From Training!",
+      "aired": "2011-10-30"
+    },
+    {
+      "ep": 522,
+      "type": "manga_canon",
+      "title": "Everyone Together! Luffy, Setting Out for the New World!",
+      "aired": "2011-11-06"
+    },
+    {
+      "ep": 523,
+      "type": "manga_canon",
+      "title": "A Surprising Fact! The Man Who Guarded the Sunny!",
+      "aired": "2011-11-13"
+    },
+    {
+      "ep": 524,
+      "type": "manga_canon",
+      "title": "Deadly Combat Under the Sea! The Demon of the Ocean Strikes!",
+      "aired": "2011-11-20"
+    },
+    {
+      "ep": 525,
+      "type": "manga_canon",
+      "title": "Lost in the Deep Sea! The Straw Hats Get Separated!",
+      "aired": "2011-11-27"
+    },
+    {
+      "ep": 526,
+      "type": "manga_canon",
+      "title": "Undersea Volcanic Eruption! Drifting to the Fish-Man Island!",
+      "aired": "2011-12-04"
+    },
+    {
+      "ep": 527,
+      "type": "manga_canon",
+      "title": "Landing at the Fish-Man Island! Beautiful Mermaids!",
+      "aired": "2011-12-11"
+    },
+    {
+      "ep": 528,
+      "type": "manga_canon",
+      "title": "Excitement Blow-Out! Sanji's Life Under Threat!",
+      "aired": "2011-12-18"
+    },
+    {
+      "ep": 529,
+      "type": "manga_canon",
+      "title": "The Fish-Man Island Will Be Annihilated?! Sharley's Prophecy!",
+      "aired": "2011-12-25"
+    },
+    {
+      "ep": 530,
+      "type": "manga_canon",
+      "title": "The King of the Fish-Man Island! Neptune, the God of the Sea!",
+      "aired": "2012-01-08"
+    },
+    {
+      "ep": 531,
+      "type": "manga_canon",
+      "title": "Ryugu Palace! Taken by the Shark That They Saved!",
+      "aired": "2012-01-15"
+    },
+    {
+      "ep": 532,
+      "type": "manga_canon",
+      "title": "A Coward and a Crybaby! The Princess in the Hard Shell Tower!",
+      "aired": "2012-01-22"
+    },
+    {
+      "ep": 533,
+      "type": "manga_canon",
+      "title": "It's an Emergency! The Ryugu Palace Is Occupied!",
+      "aired": "2012-01-29"
+    },
+    {
+      "ep": 534,
+      "type": "manga_canon",
+      "title": "The Ryugu Palace in Shock! The Kidnapping of Shirahoshi!",
+      "aired": "2012-02-05"
+    },
+    {
+      "ep": 535,
+      "type": "manga_canon",
+      "title": "Hordy's Onslaught! The Retaliatory Plan Set Into Motion!",
+      "aired": "2012-02-12"
+    },
+    {
+      "ep": 536,
+      "type": "manga_canon",
+      "title": "The Battle in the Ryugu Palace! Zoro vs. Hordy!",
+      "aired": "2012-02-19"
+    },
+    {
+      "ep": 537,
+      "type": "manga_canon",
+      "title": "Keep Shirahoshi Safe! Decken Close Behind!",
+      "aired": "2012-02-26"
+    },
+    {
+      "ep": 538,
+      "type": "manga_canon",
+      "title": "The Straw Hats Defeated?! Hordy Gains Control of the Ryugu Palace!",
+      "aired": "2012-03-04"
+    },
+    {
+      "ep": 539,
+      "type": "manga_canon",
+      "title": "The Haunting Ties! Nami and the Fish-Man Pirates!",
+      "aired": "2012-03-18"
+    },
+    {
+      "ep": 540,
+      "type": "manga_canon",
+      "title": "A Hero Who Freed the Slaves! An Adventurer Tiger!",
+      "aired": "2012-03-25"
+    },
+    {
+      "ep": 541,
+      "type": "manga_canon",
+      "title": "Kizaru Appears! A Trap to Catch Tiger!",
+      "aired": "2012-04-01"
+    },
+    {
+      "ep": 542,
+      "type": "filler",
+      "title": "A Team Is Formed! Save Chopper",
+      "aired": "2012-04-08"
+    },
+    {
+      "ep": 543,
+      "type": "manga_canon",
+      "title": "The Death of the Hero! A Shocking Truth of Tiger!",
+      "aired": "2012-04-15"
+    },
+    {
+      "ep": 544,
+      "type": "manga_canon",
+      "title": "The Sun Pirates Split! Jimbei vs. Arlong!",
+      "aired": "2012-04-22"
+    },
+    {
+      "ep": 545,
+      "type": "manga_canon",
+      "title": "Shaking Fish-Man Island! A Celestial Dragon Drifts In!",
+      "aired": "2012-04-29"
+    },
+    {
+      "ep": 546,
+      "type": "manga_canon",
+      "title": "A Sudden Tragedy! A Gunshot Shuts Down the Future!",
+      "aired": "2012-05-06"
+    },
+    {
+      "ep": 547,
+      "type": "manga_canon",
+      "title": "Back to the Present! Hordy Makes a Move!",
+      "aired": "2012-05-13"
+    },
+    {
+      "ep": 548,
+      "type": "manga_canon",
+      "title": "The Kingdom in Shock! An Order to Execute Neptune Issued!",
+      "aired": "2012-05-20"
+    },
+    {
+      "ep": 549,
+      "type": "manga_canon",
+      "title": "A Rift Opens Up! Luffy vs. Jimbei!",
+      "aired": "2012-05-27"
+    },
+    {
+      "ep": 550,
+      "type": "manga_canon",
+      "title": "Something Has Happened to Hordy! The True Power of the Evil Drug!",
+      "aired": "2012-06-03"
+    },
+    {
+      "ep": 551,
+      "type": "manga_canon",
+      "title": "The Battle Is On! At Conchcorde Plaza!",
+      "aired": "2012-06-10"
+    },
+    {
+      "ep": 552,
+      "type": "manga_canon",
+      "title": "Surprising Confession! The Truth Behind the Assassination of Otohime!",
+      "aired": "2012-06-17"
+    },
+    {
+      "ep": 553,
+      "type": "manga_canon",
+      "title": "Shirahoshi's Tears! Luffy Finally Shows Up!",
+      "aired": "2012-06-24"
+    },
+    {
+      "ep": 554,
+      "type": "manga_canon",
+      "title": "A Great Clash! The Straw Hat Crew vs. 100,000 Enemies",
+      "aired": "2012-07-01"
+    },
+    {
+      "ep": 555,
+      "type": "manga_canon",
+      "title": "Deadly Attacks One After Another! Zoro and Sanji Join the Battle!",
+      "aired": "2012-07-08"
+    },
+    {
+      "ep": 556,
+      "type": "manga_canon",
+      "title": "Unveiled! The Secret Weapons of the Sunny!",
+      "aired": "2012-07-15"
+    },
+    {
+      "ep": 557,
+      "type": "manga_canon",
+      "title": "Iron Pirate! Here Comes General Franky!",
+      "aired": "2012-07-29"
+    },
+    {
+      "ep": 558,
+      "type": "manga_canon",
+      "title": "The Noah Closing In! The Fish-Man Island Facing Destruction!",
+      "aired": "2012-08-05"
+    },
+    {
+      "ep": 559,
+      "type": "manga_canon",
+      "title": "Hurry Up, Luffy! Shirahoshi's Life in Jeopardy!",
+      "aired": "2012-08-12"
+    },
+    {
+      "ep": 560,
+      "type": "manga_canon",
+      "title": "The Fierce Fight Begins! Luffy vs. Hordy!",
+      "aired": "2012-08-19"
+    },
+    {
+      "ep": 561,
+      "type": "manga_canon",
+      "title": "A Massive Confused Fight! The Straw Hats vs. the New Fish-Man Pirates!",
+      "aired": "2012-08-26"
+    },
+    {
+      "ep": 562,
+      "type": "manga_canon",
+      "title": "Luffy Loses the Fight?! Hordy's Long Awaited Revenge!",
+      "aired": "2012-09-02"
+    },
+    {
+      "ep": 563,
+      "type": "manga_canon",
+      "title": "A Shocking Fact! The True Identity of Hordy!",
+      "aired": "2012-09-09"
+    },
+    {
+      "ep": 564,
+      "type": "manga_canon",
+      "title": "Back to Zero! Earnest Wishes for Luffy!",
+      "aired": "2012-09-16"
+    },
+    {
+      "ep": 565,
+      "type": "manga_canon",
+      "title": "Luffy's All-Out Attack! Red Hawk Blasts!",
+      "aired": "2012-09-23"
+    },
+    {
+      "ep": 566,
+      "type": "manga_canon",
+      "title": "Coming to an End! The Final Decisive Battle Against Hordy!",
+      "aired": "2012-09-30"
+    },
+    {
+      "ep": 567,
+      "type": "manga_canon",
+      "title": "Stop, Noah! Desperate Elephant Gatling!",
+      "aired": "2012-10-07"
+    },
+    {
+      "ep": 568,
+      "type": "manga_canon",
+      "title": "To the Future! The Path to the Sun!",
+      "aired": "2012-10-14"
+    },
+    {
+      "ep": 569,
+      "type": "manga_canon",
+      "title": "The Secret Revealed! The Truth About the Ancient Weapon!",
+      "aired": "2012-10-21"
+    },
+    {
+      "ep": 570,
+      "type": "manga_canon",
+      "title": "The Straw Hats Stunned! The New Fleet Admiral of the Navy!",
+      "aired": "2012-10-28"
+    },
+    {
+      "ep": 571,
+      "type": "manga_canon",
+      "title": "She Loves Sweets! Big Mom of the Four Emperors!",
+      "aired": "2012-11-04"
+    },
+    {
+      "ep": 572,
+      "type": "manga_canon",
+      "title": "Many Problems Lie Ahead! A Trap Awaiting in the New World!",
+      "aired": "2012-11-11"
+    },
+    {
+      "ep": 573,
+      "type": "manga_canon",
+      "title": "Finally Time to Go! Goodbye, Fish-Man Island!",
+      "aired": "2012-11-18"
+    },
+    {
+      "ep": 574,
+      "type": "mixed_canon_filler",
+      "title": "To the New World! Heading for the Ultimate Sea!",
+      "aired": "2012-11-25"
+    },
+    {
+      "ep": 575,
+      "type": "filler",
+      "title": "Z's Ambition! Lily the Little Giant!",
+      "aired": "2012-12-02"
+    },
+    {
+      "ep": 576,
+      "type": "filler",
+      "title": "Z's Ambition! A Dark and Powerful Army!",
+      "aired": "2012-12-09"
+    },
+    {
+      "ep": 577,
+      "type": "filler",
+      "title": "Z's Ambition! A Great and Desperate Escape Plan!",
+      "aired": "2012-12-16"
+    },
+    {
+      "ep": 578,
+      "type": "filler",
+      "title": "Z's Ambition! Luffy vs. Shuzo!",
+      "aired": "2012-12-23"
+    },
+    {
+      "ep": 579,
+      "type": "manga_canon",
+      "title": "Arriving! A Burning Island - Punk Hazard!",
+      "aired": "2013-01-06"
+    },
+    {
+      "ep": 580,
+      "type": "manga_canon",
+      "title": "A Battle in the Heat! Luffy vs. the Giant Dragon!",
+      "aired": "2013-01-13"
+    },
+    {
+      "ep": 581,
+      "type": "manga_canon",
+      "title": "The Straw Hats Stunned! Enter: A Samurai's Horrifying Severed Head!",
+      "aired": "2013-01-20"
+    },
+    {
+      "ep": 582,
+      "type": "manga_canon",
+      "title": "Startling! The Secret of the Island Is Finally Revealed!",
+      "aired": "2013-01-27"
+    },
+    {
+      "ep": 583,
+      "type": "manga_canon",
+      "title": "Save the Children! The Straw Hats Start to Fight!",
+      "aired": "2013-02-03"
+    },
+    {
+      "ep": 584,
+      "type": "manga_canon",
+      "title": "A Swordplay Showdown! Brook vs. the Mysterious Torso Samurai!",
+      "aired": "2013-02-10"
+    },
+    {
+      "ep": 585,
+      "type": "manga_canon",
+      "title": "The Warlord! Trafalgar Law!",
+      "aired": "2013-02-17"
+    },
+    {
+      "ep": 586,
+      "type": "manga_canon",
+      "title": "In a Real Pinch! Luffy Sinks Into the Ice-Cold Lake!",
+      "aired": "2013-03-03"
+    },
+    {
+      "ep": 587,
+      "type": "manga_canon",
+      "title": "A Collision! Law vs. Vice Admiral Smoker!",
+      "aired": "2013-03-17"
+    },
+    {
+      "ep": 588,
+      "type": "manga_canon",
+      "title": "Meeting Again After Two Years! Luffy and Law!",
+      "aired": "2013-03-24"
+    },
+    {
+      "ep": 589,
+      "type": "manga_canon",
+      "title": "The Worst in the World! A Scientist of Terror - Caesar!",
+      "aired": "2013-03-31"
+    },
+    {
+      "ep": 590,
+      "type": "filler",
+      "title": "History's Strongest Collaboration vs. Glutton of the Sea",
+      "aired": "2013-04-07"
+    },
+    {
+      "ep": 591,
+      "type": "manga_canon",
+      "title": "Chopper's Fury! The Master's Inhumane Experiment!",
+      "aired": "2013-04-14"
+    },
+    {
+      "ep": 592,
+      "type": "manga_canon",
+      "title": "To Annihilate the Straw Hats! Legendary Assassins Descend!",
+      "aired": "2013-04-21"
+    },
+    {
+      "ep": 593,
+      "type": "manga_canon",
+      "title": "Save Nami! Luffy's Fight on the Snow-Capped Mountains!",
+      "aired": "2013-04-28"
+    },
+    {
+      "ep": 594,
+      "type": "manga_canon",
+      "title": "Formed! Luffy and Law's Pirate Alliance!",
+      "aired": "2013-05-05"
+    },
+    {
+      "ep": 595,
+      "type": "manga_canon",
+      "title": "Capture M! The Pirate Alliance's Operation Launches!",
+      "aired": "2013-05-12"
+    },
+    {
+      "ep": 596,
+      "type": "manga_canon",
+      "title": "On the Verge of Annihilation! A Deadly Monster Comes Flying In!",
+      "aired": "2013-05-19"
+    },
+    {
+      "ep": 597,
+      "type": "manga_canon",
+      "title": "An Intense Battle! Caesar Exercises His True Power!",
+      "aired": "2013-05-26"
+    },
+    {
+      "ep": 598,
+      "type": "manga_canon",
+      "title": "A Samurai Who Can Cut Fire! Foxfire Kin'emon!",
+      "aired": "2013-06-02"
+    },
+    {
+      "ep": 599,
+      "type": "manga_canon",
+      "title": "Shocking! The True Identity of the Mystery Man Vergo!",
+      "aired": "2013-06-09"
+    },
+    {
+      "ep": 600,
+      "type": "manga_canon",
+      "title": "Save the Children! The Master's Evil Hands Close In!",
+      "aired": "2013-06-16"
+    },
+    {
+      "ep": 601,
+      "type": "manga_canon",
+      "title": "Shaking up the New World! Caesar's Horrendous Experiment!",
+      "aired": "2013-06-23"
+    },
+    {
+      "ep": 602,
+      "type": "manga_canon",
+      "title": "The Deadliest Weapon of Mass Destruction in History! Shinokuni!",
+      "aired": "2013-06-30"
+    },
+    {
+      "ep": 603,
+      "type": "manga_canon",
+      "title": "Launching the Counter Attack! Luffy and Law's Great Escape!",
+      "aired": "2013-07-07"
+    },
+    {
+      "ep": 604,
+      "type": "manga_canon",
+      "title": "Get to Building R! The Pirate Alliance's Great Advance!",
+      "aired": "2013-07-14"
+    },
+    {
+      "ep": 605,
+      "type": "manga_canon",
+      "title": "Tashigi's Tears! G-5's Desperate Breakthrough Plan!",
+      "aired": "2013-07-21"
+    },
+    {
+      "ep": 606,
+      "type": "manga_canon",
+      "title": "The Treacherous Vice Admiral! Demon Bamboo Vergo!",
+      "aired": "2013-07-28"
+    },
+    {
+      "ep": 607,
+      "type": "manga_canon",
+      "title": "A Fierce Battle Gets Heated! Luffy vs. Caesar!",
+      "aired": "2013-08-11"
+    },
+    {
+      "ep": 608,
+      "type": "manga_canon",
+      "title": "A Mastermind Underground! Doflamingo Makes His Move!",
+      "aired": "2013-08-18"
+    },
+    {
+      "ep": 609,
+      "type": "manga_canon",
+      "title": "Luffy Dies From Exposure?! The Spine-Chilling Snow Woman Monet!",
+      "aired": "2013-08-25"
+    },
+    {
+      "ep": 610,
+      "type": "manga_canon",
+      "title": "Fists Collide! A Battle of the Two Vice Admirals!",
+      "aired": "2013-09-01"
+    },
+    {
+      "ep": 611,
+      "type": "manga_canon",
+      "title": "A Small Dragon! Momonosuke Appears!",
+      "aired": "2013-09-08"
+    },
+    {
+      "ep": 612,
+      "type": "manga_canon",
+      "title": "A Deadly Fight in a Blizzard! The Straw Hats vs. the Snow Woman!",
+      "aired": "2013-09-15"
+    },
+    {
+      "ep": 613,
+      "type": "manga_canon",
+      "title": "Showing Off His Techniques! Zoro's Formidable One-Sword Style!",
+      "aired": "2013-09-22"
+    },
+    {
+      "ep": 614,
+      "type": "manga_canon",
+      "title": "To Save Her Friends! Mocha Runs at the Risk of Her Life!",
+      "aired": "2013-09-29"
+    },
+    {
+      "ep": 615,
+      "type": "manga_canon",
+      "title": "Brownbeard in Grief! Luffy Lands a Furious Blow!",
+      "aired": "2013-10-06"
+    },
+    {
+      "ep": 616,
+      "type": "manga_canon",
+      "title": "A Surprising Outcome! Smoker vs. Vergo!",
+      "aired": "2013-10-13"
+    },
+    {
+      "ep": 617,
+      "type": "manga_canon",
+      "title": "Caesar's Defeat! The Powerful Grizzly Magnum!",
+      "aired": "2013-10-20"
+    },
+    {
+      "ep": 618,
+      "type": "manga_canon",
+      "title": "Raid! An Assassin From Dressrosa!",
+      "aired": "2013-10-27"
+    },
+    {
+      "ep": 619,
+      "type": "manga_canon",
+      "title": "Running Wild! Invincible General Franky!",
+      "aired": "2013-11-03"
+    },
+    {
+      "ep": 620,
+      "type": "manga_canon",
+      "title": "A Critical Situation! Punk Hazard Explodes!",
+      "aired": "2013-11-10"
+    },
+    {
+      "ep": 621,
+      "type": "manga_canon",
+      "title": "Capture Caesar! General Cannon Blasts!",
+      "aired": "2013-11-17"
+    },
+    {
+      "ep": 622,
+      "type": "manga_canon",
+      "title": "A Touching Reunion! Momonosuke and Kin'emon!",
+      "aired": "2013-11-24"
+    },
+    {
+      "ep": 623,
+      "type": "manga_canon",
+      "title": "It's Time to Say Goodbye! Leaving Punk Hazard!",
+      "aired": "2013-12-01"
+    },
+    {
+      "ep": 624,
+      "type": "manga_canon",
+      "title": "The G-5 Wiped Out! Doflamingo's Sudden Attack!",
+      "aired": "2013-12-08"
+    },
+    {
+      "ep": 625,
+      "type": "mixed_canon_filler",
+      "title": "Intense! Aokiji vs. Doflamingo!",
+      "aired": "2013-12-15"
+    },
+    {
+      "ep": 626,
+      "type": "filler",
+      "title": "Caesar Goes Missing! The Pirate Alliance Makes a Sortie!",
+      "aired": "2013-12-22"
+    },
+    {
+      "ep": 627,
+      "type": "filler",
+      "title": "Luffy Dies at Sea!? The Pirate Alliance Comes Apart!",
+      "aired": "2014-01-05"
+    },
+    {
+      "ep": 628,
+      "type": "mixed_canon_filler",
+      "title": "A Major Turnaround! Luffy's Angry Iron Fist Strikes!",
+      "aired": "2014-01-12"
+    },
+    {
+      "ep": 629,
+      "type": "manga_canon",
+      "title": "Startling! The Big News Shakes up the New World!",
+      "aired": "2014-01-19"
+    },
+    {
+      "ep": 630,
+      "type": "manga_canon",
+      "title": "Explore! A Kingdom of Love and Passion Dressrosa!",
+      "aired": "2014-01-26"
+    },
+    {
+      "ep": 631,
+      "type": "manga_canon",
+      "title": "Full of Enthusiasm! The Corrida Colosseum",
+      "aired": "2014-02-02"
+    },
+    {
+      "ep": 632,
+      "type": "manga_canon",
+      "title": "A Dangerous Love! The Dancer Girl - Violet!",
+      "aired": "2014-02-09"
+    },
+    {
+      "ep": 633,
+      "type": "mixed_canon_filler",
+      "title": "A Formidable, Unknown Warrior! Here Comes Lucy!",
+      "aired": "2014-02-16"
+    },
+    {
+      "ep": 634,
+      "type": "manga_canon",
+      "title": "A Pirate Noble! Cavendish!",
+      "aired": "2014-02-23"
+    },
+    {
+      "ep": 635,
+      "type": "manga_canon",
+      "title": "The Fateful Reunion! Bellamy the Hyena!",
+      "aired": "2014-03-02"
+    },
+    {
+      "ep": 636,
+      "type": "manga_canon",
+      "title": "A Super Rookie! Bartolomeo the Cannibal!",
+      "aired": "2014-03-16"
+    },
+    {
+      "ep": 637,
+      "type": "manga_canon",
+      "title": "Big Names Duke It Out! The Heated Block B Battle!",
+      "aired": "2014-03-23"
+    },
+    {
+      "ep": 638,
+      "type": "manga_canon",
+      "title": "A Deadly Blow! The Astonishing King Punch!",
+      "aired": "2014-03-30"
+    },
+    {
+      "ep": 639,
+      "type": "manga_canon",
+      "title": "The Fighting Fish Strike! Across the Deadly Iron Bridge!",
+      "aired": "2014-04-06"
+    },
+    {
+      "ep": 640,
+      "type": "manga_canon",
+      "title": "Explore! Fairies' Island - Green Bit!",
+      "aired": "2014-04-13"
+    },
+    {
+      "ep": 641,
+      "type": "manga_canon",
+      "title": "The Unknown World! The Tontatta Kingdom!",
+      "aired": "2014-04-20"
+    },
+    {
+      "ep": 642,
+      "type": "manga_canon",
+      "title": "The Stratagem of the Century! Doflamingo Makes His Move!",
+      "aired": "2014-04-27"
+    },
+    {
+      "ep": 643,
+      "type": "manga_canon",
+      "title": "Shaking Heaven and Earth! Admiral Fujitora's Power!",
+      "aired": "2014-05-04"
+    },
+    {
+      "ep": 644,
+      "type": "manga_canon",
+      "title": "A Blow of Anger! A Giant vs. Lucy!",
+      "aired": "2014-05-11"
+    },
+    {
+      "ep": 645,
+      "type": "manga_canon",
+      "title": "Destruction Cannon Blasts! Lucy in Trouble!",
+      "aired": "2014-05-18"
+    },
+    {
+      "ep": 646,
+      "type": "manga_canon",
+      "title": "The Legendary Pirate! Don Chinjao!",
+      "aired": "2014-05-25"
+    },
+    {
+      "ep": 647,
+      "type": "manga_canon",
+      "title": "Light and Shadow! Darkness Behind Dressrosa!",
+      "aired": "2014-06-01"
+    },
+    {
+      "ep": 648,
+      "type": "manga_canon",
+      "title": "Making a Sortie! The Legendary Hero Usoland!",
+      "aired": "2014-06-08"
+    },
+    {
+      "ep": 649,
+      "type": "manga_canon",
+      "title": "The Fierce Battle Coming to the End! Lucy vs. Chinjao!",
+      "aired": "2014-06-15"
+    },
+    {
+      "ep": 650,
+      "type": "manga_canon",
+      "title": "Luffy and the Gladiator of Fate - Rebecca!",
+      "aired": "2014-06-22"
+    },
+    {
+      "ep": 651,
+      "type": "manga_canon",
+      "title": "Protect You to the End! Rebecca and the Toy Soldier!",
+      "aired": "2014-06-29"
+    },
+    {
+      "ep": 652,
+      "type": "manga_canon",
+      "title": "The Last - and Bloodiest - Block! Block D Battle Begins!",
+      "aired": "2014-07-06"
+    },
+    {
+      "ep": 653,
+      "type": "mixed_canon_filler",
+      "title": "A Decisive Battle! Giolla vs. the Straw Hats!",
+      "aired": "2014-07-13"
+    },
+    {
+      "ep": 654,
+      "type": "manga_canon",
+      "title": "Beautiful Sword! Cavendish of the White Horse!",
+      "aired": "2014-07-20"
+    },
+    {
+      "ep": 655,
+      "type": "manga_canon",
+      "title": "A Big Clash! Sanji vs. Doflamingo",
+      "aired": "2014-08-02"
+    },
+    {
+      "ep": 656,
+      "type": "manga_canon",
+      "title": "Rebecca's Special Attack! Last-Ditch Sword Dance!",
+      "aired": "2014-08-10"
+    },
+    {
+      "ep": 657,
+      "type": "mixed_canon_filler",
+      "title": "The Most Violent Fighter! Logan vs. Rebecca!",
+      "aired": "2014-08-17"
+    },
+    {
+      "ep": 658,
+      "type": "manga_canon",
+      "title": "A Big Surprise! The True Identity of the Toy Soldier!",
+      "aired": "2014-08-24"
+    },
+    {
+      "ep": 659,
+      "type": "manga_canon",
+      "title": "A Horrible Past! The Secret of Dressrosa",
+      "aired": "2014-08-31"
+    },
+    {
+      "ep": 660,
+      "type": "manga_canon",
+      "title": "A Nightmare! The Tragic Night of Dressrosa!",
+      "aired": "2014-09-07"
+    },
+    {
+      "ep": 661,
+      "type": "manga_canon",
+      "title": "A Showdown Between the Warlords! Law vs. Doflamingo!",
+      "aired": "2014-09-14"
+    },
+    {
+      "ep": 662,
+      "type": "manga_canon",
+      "title": "Two Great Rivals Meet Each Other! Straw Hat and Heavenly Demon!",
+      "aired": "2014-09-21"
+    },
+    {
+      "ep": 663,
+      "type": "manga_canon",
+      "title": "Luffy Astonished! The Man Who Inherits Ace’s Will!",
+      "aired": "2014-09-28"
+    },
+    {
+      "ep": 664,
+      "type": "manga_canon",
+      "title": "Operation SOP Starts! Usoland Charges Forth!",
+      "aired": "2014-10-05"
+    },
+    {
+      "ep": 665,
+      "type": "manga_canon",
+      "title": "A Burning Passion! Rebecca vs. Suleiman!",
+      "aired": "2014-10-12"
+    },
+    {
+      "ep": 666,
+      "type": "manga_canon",
+      "title": "The End of the Match?! A Surprising Result of Block D!",
+      "aired": "2014-10-19"
+    },
+    {
+      "ep": 667,
+      "type": "manga_canon",
+      "title": "The Admiral's Decision! Fujitora vs. Doflamingo!",
+      "aired": "2014-10-26"
+    },
+    {
+      "ep": 668,
+      "type": "manga_canon",
+      "title": "The Final Round Starts! Diamante the Hero Shows Up!",
+      "aired": "2014-11-02"
+    },
+    {
+      "ep": 669,
+      "type": "manga_canon",
+      "title": "A Moving Castle! The Top Executive Pica Rises Up!",
+      "aired": "2014-11-08"
+    },
+    {
+      "ep": 670,
+      "type": "manga_canon",
+      "title": "Dragon Claw Strikes! Lucy's Intimidating Attack!",
+      "aired": "2014-11-16"
+    },
+    {
+      "ep": 671,
+      "type": "manga_canon",
+      "title": "Defeat Sugar! The Army of the Little People Charges!",
+      "aired": "2014-11-23"
+    },
+    {
+      "ep": 672,
+      "type": "manga_canon",
+      "title": "The Last Light of Hope! The Secret of Our Commander!",
+      "aired": "2014-11-30"
+    },
+    {
+      "ep": 673,
+      "type": "manga_canon",
+      "title": "The Rupture Human! Gladius Blows up Big Time!",
+      "aired": "2014-12-07"
+    },
+    {
+      "ep": 674,
+      "type": "manga_canon",
+      "title": "A Liar! Usoland on the Run!",
+      "aired": "2014-12-14"
+    },
+    {
+      "ep": 675,
+      "type": "manga_canon",
+      "title": "A Fateful Encounter! Kyros and King Riku!",
+      "aired": "2014-12-21"
+    },
+    {
+      "ep": 676,
+      "type": "manga_canon",
+      "title": "Operation Failed! Usoland the Hero Dies!?",
+      "aired": "2014-12-28"
+    },
+    {
+      "ep": 677,
+      "type": "manga_canon",
+      "title": "The Legend Is Back! Kyros' All-Out Attack!",
+      "aired": "2015-01-11"
+    },
+    {
+      "ep": 678,
+      "type": "manga_canon",
+      "title": "The Fire Fist Strikes! The Flare-Flare Fruit Power Returns!",
+      "aired": "2015-01-18"
+    },
+    {
+      "ep": 679,
+      "type": "mixed_canon_filler",
+      "title": "Dashing Onto the Scene! The Chief of Staff of the Revolutionary Army, Sabo!",
+      "aired": "2015-01-25"
+    },
+    {
+      "ep": 680,
+      "type": "manga_canon",
+      "title": "The Devil's Trap! A Dressrosa Extermination Plan!",
+      "aired": "2015-02-01"
+    },
+    {
+      "ep": 681,
+      "type": "manga_canon",
+      "title": "The 500 Million Berry Man! Target: Usoland!",
+      "aired": "2015-02-07"
+    },
+    {
+      "ep": 682,
+      "type": "manga_canon",
+      "title": "Breaking Through Enemy Lines! Luffy and Zoro Launch the Counter-Attack!",
+      "aired": "2015-02-14"
+    },
+    {
+      "ep": 683,
+      "type": "manga_canon",
+      "title": "With a Rumbling of the Ground! The God of Destruction - Giant Pica Descends!",
+      "aired": "2015-02-21"
+    },
+    {
+      "ep": 684,
+      "type": "manga_canon",
+      "title": "Gathering Into a Powerful Front! Luffy and a Group of Brutal Warriors!",
+      "aired": "2015-02-28"
+    },
+    {
+      "ep": 685,
+      "type": "manga_canon",
+      "title": "Steady Progress! Luffy's Army vs. Pica!",
+      "aired": "2015-03-07"
+    },
+    {
+      "ep": 686,
+      "type": "manga_canon",
+      "title": "A Shocking Confession! Law’s Soulful Vow!",
+      "aired": "2015-03-14"
+    },
+    {
+      "ep": 687,
+      "type": "manga_canon",
+      "title": "A Big Collision! Chief of Staff - Sabo vs. Admiral Fujitora!",
+      "aired": "2015-03-21"
+    },
+    {
+      "ep": 688,
+      "type": "manga_canon",
+      "title": "A Desperate Situation! Luffy Gets Caught in a Trap!",
+      "aired": "2015-03-28"
+    },
+    {
+      "ep": 689,
+      "type": "manga_canon",
+      "title": "A Great Escape! Luffy's Tide-Turning Elephant Gun!",
+      "aired": "2015-04-04"
+    },
+    {
+      "ep": 690,
+      "type": "mixed_canon_filler",
+      "title": "A United Front! Luffy's Breakthrough to the Victory!",
+      "aired": "2015-04-11"
+    },
+    {
+      "ep": 691,
+      "type": "manga_canon",
+      "title": "The Second Samurai! Evening Shower Kanjuro Appears",
+      "aired": "2015-04-18"
+    },
+    {
+      "ep": 692,
+      "type": "manga_canon",
+      "title": "A Hard-Fought Battle Against Pica! Zoro's Deadly Attack!",
+      "aired": "2015-05-10"
+    },
+    {
+      "ep": 693,
+      "type": "manga_canon",
+      "title": "The Little People's Princess! Captive Mansherry!",
+      "aired": "2015-05-17"
+    },
+    {
+      "ep": 694,
+      "type": "manga_canon",
+      "title": "Invincible! A Gruesome Army of Headcracker Dolls!",
+      "aired": "2015-05-24"
+    },
+    {
+      "ep": 695,
+      "type": "manga_canon",
+      "title": "Risking Their Lives! Luffy Is the Trump Card for Victory!",
+      "aired": "2015-05-31"
+    },
+    {
+      "ep": 696,
+      "type": "manga_canon",
+      "title": "A Tearful Reunion! Rebecca and Kyros!",
+      "aired": "2015-06-07"
+    },
+    {
+      "ep": 697,
+      "type": "manga_canon",
+      "title": "One Shot One Kill! The Man Who Will Save Dressrosa!",
+      "aired": "2015-06-14"
+    },
+    {
+      "ep": 698,
+      "type": "manga_canon",
+      "title": "Anger Erupts! Luffy and Law's Ultimate Stratagem!",
+      "aired": "2015-06-21"
+    },
+    {
+      "ep": 699,
+      "type": "manga_canon",
+      "title": "A Noble Family! The True Identity of Doflamingo!",
+      "aired": "2015-06-28"
+    },
+    {
+      "ep": 700,
+      "type": "manga_canon",
+      "title": "The Ultimate Power! The Secret of the Op-Op Fruit!",
+      "aired": "2015-07-05"
+    },
+    {
+      "ep": 701,
+      "type": "manga_canon",
+      "title": "Sad Memories! Law the Boy From the White Town!",
+      "aired": "2015-07-12"
+    },
+    {
+      "ep": 702,
+      "type": "manga_canon",
+      "title": "A Celestial Dragon! Doffy's Stormy Past",
+      "aired": "2015-07-19"
+    },
+    {
+      "ep": 703,
+      "type": "manga_canon",
+      "title": "A Rocky Road! Law and Corazon's Journey of Life!",
+      "aired": "2015-08-02"
+    },
+    {
+      "ep": 704,
+      "type": "manga_canon",
+      "title": "The Time Is Ticking Down! Seize the Op-Op Fruit!",
+      "aired": "2015-08-09"
+    },
+    {
+      "ep": 705,
+      "type": "manga_canon",
+      "title": "The Moment of Resolution! Corazon's Farewell Smile!",
+      "aired": "2015-08-16"
+    },
+    {
+      "ep": 706,
+      "type": "manga_canon",
+      "title": "Advance, Law! The Kindhearted Man's Final Fight!",
+      "aired": "2015-08-23"
+    },
+    {
+      "ep": 707,
+      "type": "manga_canon",
+      "title": "To Be Free! Law's Injection Shot Blasts!",
+      "aired": "2015-08-30"
+    },
+    {
+      "ep": 708,
+      "type": "manga_canon",
+      "title": "An Intense Battle! Law vs. Doflamingo!",
+      "aired": "2015-09-06"
+    },
+    {
+      "ep": 709,
+      "type": "manga_canon",
+      "title": "A Decisive Battle Against the Executives! Proud Hajrudin!",
+      "aired": "2015-09-13"
+    },
+    {
+      "ep": 710,
+      "type": "manga_canon",
+      "title": "The Battle of Love! The New Leader Sai vs. Baby 5!",
+      "aired": "2015-09-20"
+    },
+    {
+      "ep": 711,
+      "type": "manga_canon",
+      "title": "The Man's Pride! Bellamy's Last Charge!",
+      "aired": "2015-09-27"
+    },
+    {
+      "ep": 712,
+      "type": "manga_canon",
+      "title": "A Strong Wind and a Surge! Hakuba vs. Dellinger!",
+      "aired": "2015-10-04"
+    },
+    {
+      "ep": 713,
+      "type": "manga_canon",
+      "title": "Barrier-Barrier! Homage God Fist Strikes!",
+      "aired": "2015-10-11"
+    },
+    {
+      "ep": 714,
+      "type": "manga_canon",
+      "title": "The Healing Princess! Save Mansherry!",
+      "aired": "2015-10-18"
+    },
+    {
+      "ep": 715,
+      "type": "manga_canon",
+      "title": "The Manly Duel! Señor's Elegy of Love!",
+      "aired": "2015-10-25"
+    },
+    {
+      "ep": 716,
+      "type": "manga_canon",
+      "title": "Stardust of Death! Diamante's Storm of Vicious Attacks!",
+      "aired": "2015-11-01"
+    },
+    {
+      "ep": 717,
+      "type": "manga_canon",
+      "title": "Trueno Bastardo! Kyros' Furious Strike!",
+      "aired": "2015-11-08"
+    },
+    {
+      "ep": 718,
+      "type": "manga_canon",
+      "title": "Moving Across the Ground! The Giant Statue Pica's Surprise Maneuver!",
+      "aired": "2015-11-15"
+    },
+    {
+      "ep": 719,
+      "type": "manga_canon",
+      "title": "A Decisive Battle in Midair! Zoro's New Special Secret Technique Blasts!",
+      "aired": "2015-11-22"
+    },
+    {
+      "ep": 720,
+      "type": "manga_canon",
+      "title": "So Long! Bellamy's Farewell Blow!",
+      "aired": "2015-11-29"
+    },
+    {
+      "ep": 721,
+      "type": "manga_canon",
+      "title": "Law Dies! Luffy's Raging Onslaught!",
+      "aired": "2015-12-06"
+    },
+    {
+      "ep": 722,
+      "type": "manga_canon",
+      "title": "A Blade of Tenacity! The Gamma Knife Counterattack!",
+      "aired": "2015-12-13"
+    },
+    {
+      "ep": 723,
+      "type": "manga_canon",
+      "title": "A Collision of Haki! Luffy vs. Doflamingo!",
+      "aired": "2015-12-20"
+    },
+    {
+      "ep": 724,
+      "type": "manga_canon",
+      "title": "Unassailable! The Stunning Secret of Trebol!",
+      "aired": "2015-12-27"
+    },
+    {
+      "ep": 725,
+      "type": "manga_canon",
+      "title": "Anger Erupts! I Will Take Everything Upon Myself!",
+      "aired": "2016-01-10"
+    },
+    {
+      "ep": 726,
+      "type": "manga_canon",
+      "title": "Fourth Gear! The Phenomenal Bounce-Man!",
+      "aired": "2016-01-17"
+    },
+    {
+      "ep": 727,
+      "type": "manga_canon",
+      "title": "A Massive Counterattack! Doflamingo's Awakening!",
+      "aired": "2016-01-24"
+    },
+    {
+      "ep": 728,
+      "type": "manga_canon",
+      "title": "Luffy! An All-Out Leo Bazooka!",
+      "aired": "2016-01-31"
+    },
+    {
+      "ep": 729,
+      "type": "manga_canon",
+      "title": "Flame Dragon King! Protect Luffy's Life!",
+      "aired": "2016-02-14"
+    },
+    {
+      "ep": 730,
+      "type": "manga_canon",
+      "title": "Tears of Miracles! Mansherry's Fight!",
+      "aired": "2016-02-21"
+    },
+    {
+      "ep": 731,
+      "type": "mixed_canon_filler",
+      "title": "As Long as We Breathe! Stop the Deadly Birdcage!",
+      "aired": "2016-02-28"
+    },
+    {
+      "ep": 732,
+      "type": "manga_canon",
+      "title": "Dead or Alive! A Fateful Countdown!",
+      "aired": "2016-03-06"
+    },
+    {
+      "ep": 733,
+      "type": "manga_canon",
+      "title": "Attack on a Celestial! Luffy's King Kong Gun of Anger!",
+      "aired": "2016-03-20"
+    },
+    {
+      "ep": 734,
+      "type": "manga_canon",
+      "title": "To Be Free! Dressrosa's Delight!",
+      "aired": "2016-03-27"
+    },
+    {
+      "ep": 735,
+      "type": "manga_canon",
+      "title": "The Unheard-Of! Admiral Fujitora's Surprising Decision!",
+      "aired": "2016-04-03"
+    },
+    {
+      "ep": 736,
+      "type": "manga_canon",
+      "title": "Sending a Shock Wave! The Worst Generation Goes Into Action!",
+      "aired": "2016-04-10"
+    },
+    {
+      "ep": 737,
+      "type": "anime_canon",
+      "title": "The Birth of the Legend! The Adventures of the Revolutionary Warrior Sabo!",
+      "aired": "2016-04-17"
+    },
+    {
+      "ep": 738,
+      "type": "mixed_canon_filler",
+      "title": "The Brothers' Bond! The Untold Story Behind Luffy and Sabo's Reunion!",
+      "aired": "2016-04-24"
+    },
+    {
+      "ep": 739,
+      "type": "manga_canon",
+      "title": "The Strongest Creature! One of the Four Emperors - Kaido, King of the Beasts!",
+      "aired": "2016-05-01"
+    },
+    {
+      "ep": 740,
+      "type": "manga_canon",
+      "title": "Fujitora Takes Action! The Complete Siege of the Straw Hats!",
+      "aired": "2016-05-08"
+    },
+    {
+      "ep": 741,
+      "type": "manga_canon",
+      "title": "A State of Emergency! Rebecca Is Kidnapped!",
+      "aired": "2016-05-15"
+    },
+    {
+      "ep": 742,
+      "type": "manga_canon",
+      "title": "The Bond Between Father and Daughter! Kyros and Rebecca!",
+      "aired": "2016-05-22"
+    },
+    {
+      "ep": 743,
+      "type": "manga_canon",
+      "title": "Men's Pride! Luffy vs. Fujitora, Head-to-Head!",
+      "aired": "2016-05-29"
+    },
+    {
+      "ep": 744,
+      "type": "manga_canon",
+      "title": "No Way Out! Admiral Fujitora's Ruthless Pursuit!",
+      "aired": "2016-06-05"
+    },
+    {
+      "ep": 745,
+      "type": "manga_canon",
+      "title": "Sons' Cups! Straw Hat Fleet Is Formed!",
+      "aired": "2016-06-12"
+    },
+    {
+      "ep": 746,
+      "type": "manga_canon",
+      "title": "The Numerous Rivals Struggle Amongst Themselves! The Raging Monsters of the New World",
+      "aired": "2016-06-19"
+    },
+    {
+      "ep": 747,
+      "type": "filler",
+      "title": "The Silver Fortress! Luffy and Barto's Great Adventure!",
+      "aired": "2016-06-26"
+    },
+    {
+      "ep": 748,
+      "type": "filler",
+      "title": "An Underground Maze! Luffy vs. the Tram Human!",
+      "aired": "2016-07-03"
+    },
+    {
+      "ep": 749,
+      "type": "filler",
+      "title": "The Sword Technique Heats Up! Law and Zoro Finally Appear!",
+      "aired": "2016-07-10"
+    },
+    {
+      "ep": 750,
+      "type": "filler",
+      "title": "A Desperate Situation! Luffy Fights a Battle in Extreme Heat!",
+      "aired": "2016-07-17"
+    },
+    {
+      "ep": 751,
+      "type": "mixed_canon_filler",
+      "title": "Curtain-up on a New Adventure! Arriving at the Phantom Island, Zou!",
+      "aired": "2016-07-31"
+    },
+    {
+      "ep": 752,
+      "type": "manga_canon",
+      "title": "The New Warlord! The Legendary Whitebeard's Son Appears!",
+      "aired": "2016-08-07"
+    },
+    {
+      "ep": 753,
+      "type": "manga_canon",
+      "title": "A Deadly Elephant Climb! A Great Adventure on the Back of the Giant Elephant!",
+      "aired": "2016-08-21"
+    },
+    {
+      "ep": 754,
+      "type": "manga_canon",
+      "title": "A Battle Begins! Luffy vs. the Mink Tribe!",
+      "aired": "2016-08-28"
+    },
+    {
+      "ep": 755,
+      "type": "manga_canon",
+      "title": "Garchu! The Straw Hats Reunite!",
+      "aired": "2016-09-04"
+    },
+    {
+      "ep": 756,
+      "type": "manga_canon",
+      "title": "Start to Counterattack! Great Moves by the Twirly Hat Crew!",
+      "aired": "2016-09-11"
+    },
+    {
+      "ep": 757,
+      "type": "manga_canon",
+      "title": "A Threat Descends! The Beast Pirates, Jack!",
+      "aired": "2016-09-25"
+    },
+    {
+      "ep": 758,
+      "type": "manga_canon",
+      "title": "The King of the Day! Duke Dogstorm Appears!",
+      "aired": "2016-10-02"
+    },
+    {
+      "ep": 759,
+      "type": "manga_canon",
+      "title": "The King of the Night! Master Cat Viper Emerges!",
+      "aired": "2016-10-09"
+    },
+    {
+      "ep": 760,
+      "type": "manga_canon",
+      "title": "The Exterminated Capital! The Twirly Hat Crew Arrive!",
+      "aired": "2016-10-16"
+    },
+    {
+      "ep": 761,
+      "type": "manga_canon",
+      "title": "The Time Limit Closes In! The Bond Between the Mink Tribe and the Crew!",
+      "aired": "2016-10-23"
+    },
+    {
+      "ep": 762,
+      "type": "manga_canon",
+      "title": "The Delinquent Comes Home! Emperor Big Mom's Assassins!",
+      "aired": "2016-10-30"
+    },
+    {
+      "ep": 763,
+      "type": "manga_canon",
+      "title": "The Truth Behind the Disappearance! Sanji Gets a Startling Invitation!",
+      "aired": "2016-11-06"
+    },
+    {
+      "ep": 764,
+      "type": "manga_canon",
+      "title": "To My Buds! Sanji's Farewell Note!",
+      "aired": "2016-11-13"
+    },
+    {
+      "ep": 765,
+      "type": "manga_canon",
+      "title": "Let's Go and Meet Master Cat Viper!",
+      "aired": "2016-11-20"
+    },
+    {
+      "ep": 766,
+      "type": "manga_canon",
+      "title": "Luffy's Decision! Sanji on the Brink of Quitting!",
+      "aired": "2016-11-27"
+    },
+    {
+      "ep": 767,
+      "type": "manga_canon",
+      "title": "A Volatile Situation! The Dog and the Cat and the Samurai",
+      "aired": "2016-12-04"
+    },
+    {
+      "ep": 768,
+      "type": "manga_canon",
+      "title": "The Third One! Raizo of the Mist, the Ninja, Appears!",
+      "aired": "2016-12-11"
+    },
+    {
+      "ep": 769,
+      "type": "manga_canon",
+      "title": "A Red Stone! A Guide to the One Piece!",
+      "aired": "2016-12-18"
+    },
+    {
+      "ep": 770,
+      "type": "manga_canon",
+      "title": "The Secret of the Land of Wano! The Kozuki Family and the Poneglyphs!",
+      "aired": "2016-12-25"
+    },
+    {
+      "ep": 771,
+      "type": "manga_canon",
+      "title": "A Vow Between Two Men! Luffy and Kozuki Momonosuke!",
+      "aired": "2017-01-08"
+    },
+    {
+      "ep": 772,
+      "type": "manga_canon",
+      "title": "The Legendary Journey! The Dog and the Cat and the Pirate King!",
+      "aired": "2017-01-15"
+    },
+    {
+      "ep": 773,
+      "type": "manga_canon",
+      "title": "The Nightmare Returns! The Invincible Jack's Fierce Attack!",
+      "aired": "2017-01-22"
+    },
+    {
+      "ep": 774,
+      "type": "manga_canon",
+      "title": "A Battle to Defend Zou! Luffy and Zunesha!",
+      "aired": "2017-01-29"
+    },
+    {
+      "ep": 775,
+      "type": "anime_canon",
+      "title": "Save Zunesha! The Straw Hat's Rescue Operation!",
+      "aired": "2017-02-05"
+    },
+    {
+      "ep": 776,
+      "type": "manga_canon",
+      "title": "Saying Goodbye and Descending From the Elephant! Setting Out to Take Back Sanji!",
+      "aired": "2017-02-12"
+    },
+    {
+      "ep": 777,
+      "type": "mixed_canon_filler",
+      "title": "To the Reverie! Princess Vivi and Princess Shirahoshi!",
+      "aired": "2017-02-19"
+    },
+    {
+      "ep": 778,
+      "type": "mixed_canon_filler",
+      "title": "To the Reverie! Rebecca and the Sakura Kingdom!",
+      "aired": "2017-02-26"
+    },
+    {
+      "ep": 779,
+      "type": "manga_canon",
+      "title": "Kaido Returns! An Imminent Threat to the Worst Generation!",
+      "aired": "2017-03-05"
+    },
+    {
+      "ep": 780,
+      "type": "filler",
+      "title": "A Hungry Front! Luffy and the Navy Rookies!",
+      "aired": "2017-03-19"
+    },
+    {
+      "ep": 781,
+      "type": "filler",
+      "title": "The Implacable Three! A Big Chase After the Straw Hats!",
+      "aired": "2017-03-26"
+    },
+    {
+      "ep": 782,
+      "type": "filler",
+      "title": "The Devil's Fist! A Show Down! Luffy vs. Grount!",
+      "aired": "2017-04-02"
+    },
+    {
+      "ep": 783,
+      "type": "manga_canon",
+      "title": "Sanji's Homecoming! Into Big Mom's Territory!",
+      "aired": "2017-04-09"
+    },
+    {
+      "ep": 784,
+      "type": "manga_canon",
+      "title": "Zero and Four! Encountering Germa 66!",
+      "aired": "2017-04-16"
+    },
+    {
+      "ep": 785,
+      "type": "manga_canon",
+      "title": "A Deadly Poison Crisis! Luffy and Reiju!",
+      "aired": "2017-04-23"
+    },
+    {
+      "ep": 786,
+      "type": "manga_canon",
+      "title": "Totto Land! Emperor Big Mom Appears!",
+      "aired": "2017-04-30"
+    },
+    {
+      "ep": 787,
+      "type": "manga_canon",
+      "title": "The Emperor's Daughter! Sanji's Fiancée - Pudding!",
+      "aired": "2017-05-07"
+    },
+    {
+      "ep": 788,
+      "type": "manga_canon",
+      "title": "A Massive Attack! Mom's Hunger Pangs!",
+      "aired": "2017-05-14"
+    },
+    {
+      "ep": 789,
+      "type": "mixed_canon_filler",
+      "title": "The Capital City Falls?! Big Mom and Jimbei",
+      "aired": "2017-05-21"
+    },
+    {
+      "ep": 790,
+      "type": "manga_canon",
+      "title": "The Emperor's Castle! Arriving at the Whole Cake Island!",
+      "aired": "2017-05-28"
+    },
+    {
+      "ep": 791,
+      "type": "manga_canon",
+      "title": "A Mysterious Forest Full of Candies! Luffy vs. Luffy?!",
+      "aired": "2017-06-04"
+    },
+    {
+      "ep": 792,
+      "type": "manga_canon",
+      "title": "Mom's Assassin! Luffy and the Seducing Woods!",
+      "aired": "2017-06-11"
+    },
+    {
+      "ep": 793,
+      "type": "manga_canon",
+      "title": "A Seafaring Kingdom! Germa's King Judge!",
+      "aired": "2017-06-18"
+    },
+    {
+      "ep": 794,
+      "type": "manga_canon",
+      "title": "A Battle Between Father and Son! Judge vs. Sanji!",
+      "aired": "2017-06-25"
+    },
+    {
+      "ep": 795,
+      "type": "manga_canon",
+      "title": "A Giant Ambition! Big Mom and Caesar!",
+      "aired": "2017-07-02"
+    },
+    {
+      "ep": 796,
+      "type": "manga_canon",
+      "title": "The Land of Souls! Mom’s Fatal Ability!",
+      "aired": "2017-07-09"
+    },
+    {
+      "ep": 797,
+      "type": "manga_canon",
+      "title": "A Top Officer! The Sweet 3 General Cracker Appears!",
+      "aired": "2017-07-16"
+    },
+    {
+      "ep": 798,
+      "type": "manga_canon",
+      "title": "An Enemy Worth 800 Million! Luffy vs. Thousand Armed Cracker!",
+      "aired": "2017-07-23"
+    },
+    {
+      "ep": 799,
+      "type": "manga_canon",
+      "title": "An All-Out Duel! Gear Four vs. the Bis-Bis Ability!",
+      "aired": "2017-07-30"
+    },
+    {
+      "ep": 800,
+      "type": "manga_canon",
+      "title": "The First and the Second Join! The Vinsmoke Family",
+      "aired": "2017-08-06"
+    },
+    {
+      "ep": 801,
+      "type": "manga_canon",
+      "title": "The Benefactor's Life! Sanji and Owner Zeff!",
+      "aired": "2017-08-13"
+    },
+    {
+      "ep": 802,
+      "type": "manga_canon",
+      "title": "An Angry Sanji! The Secret of Germa 66!",
+      "aired": "2017-08-20"
+    },
+    {
+      "ep": 803,
+      "type": "mixed_canon_filler",
+      "title": "The Past That He Let Go Of! Vinsmoke Sanji!",
+      "aired": "2017-08-27"
+    },
+    {
+      "ep": 804,
+      "type": "manga_canon",
+      "title": "To the East Blue! Sanji's Resolute Departure!",
+      "aired": "2017-09-03"
+    },
+    {
+      "ep": 805,
+      "type": "manga_canon",
+      "title": "A Battle of Limits! Luffy and the Infinite Biscuits!",
+      "aired": "2017-09-17"
+    },
+    {
+      "ep": 806,
+      "type": "manga_canon",
+      "title": "The Power of Satiety! A New Gear Four Form - Tank Man!",
+      "aired": "2017-09-24"
+    },
+    {
+      "ep": 807,
+      "type": "mixed_canon_filler",
+      "title": "A Heartbreaking Duel! Luffy vs. Sanji! - Part 1",
+      "aired": "2017-10-01"
+    },
+    {
+      "ep": 808,
+      "type": "manga_canon",
+      "title": "A Heartbreaking Duel! Luffy vs. Sanji! - Part 2",
+      "aired": "2017-10-01"
+    },
+    {
+      "ep": 809,
+      "type": "manga_canon",
+      "title": "A Storm of Revenge! An Enraged Army Comes to Attack!",
+      "aired": "2017-10-15"
+    },
+    {
+      "ep": 810,
+      "type": "manga_canon",
+      "title": "The End of the Adventure! Sanji's Resolute Proposal!",
+      "aired": "2017-10-22"
+    },
+    {
+      "ep": 811,
+      "type": "manga_canon",
+      "title": "I'll Wait Here! Luffy vs. the Enraged Army!",
+      "aired": "2017-10-29"
+    },
+    {
+      "ep": 812,
+      "type": "manga_canon",
+      "title": "Invading the Chateau! Reach the Road Ponegliff!",
+      "aired": "2017-11-05"
+    },
+    {
+      "ep": 813,
+      "type": "manga_canon",
+      "title": "A Fateful Confrontation! Luffy and Big Mom!",
+      "aired": "2017-11-12"
+    },
+    {
+      "ep": 814,
+      "type": "manga_canon",
+      "title": "Shout of the Soul! Brook and Pedro's Lightning Operation!",
+      "aired": "2017-11-19"
+    },
+    {
+      "ep": 815,
+      "type": "manga_canon",
+      "title": "Goodbye! Pudding's Tearful Determination!",
+      "aired": "2017-11-26"
+    },
+    {
+      "ep": 816,
+      "type": "manga_canon",
+      "title": "The History of the Left Eye! Pedro vs. Baron Tamago!",
+      "aired": "2017-12-03"
+    },
+    {
+      "ep": 817,
+      "type": "manga_canon",
+      "title": "Moist Cigarette! The Night Before Sanji's Wedding!",
+      "aired": "2017-12-10"
+    },
+    {
+      "ep": 818,
+      "type": "manga_canon",
+      "title": "The Undaunted Soul! Brook vs. Big Mom!",
+      "aired": "2017-12-17"
+    },
+    {
+      "ep": 819,
+      "type": "manga_canon",
+      "title": "Sora's Wish! Germa's Failure - Sanji!",
+      "aired": "2017-12-24"
+    },
+    {
+      "ep": 820,
+      "type": "manga_canon",
+      "title": "To Reach Sanji! Luffy's Vengeful Hell-Bent Dash!",
+      "aired": "2018-01-07"
+    },
+    {
+      "ep": 821,
+      "type": "manga_canon",
+      "title": "The Chateau in Turmoil! Luffy, to the Rendezvous!",
+      "aired": "2018-01-14"
+    },
+    {
+      "ep": 822,
+      "type": "manga_canon",
+      "title": "Deciding to Say Goodbye! Sanji and His Straw Hat Bento!",
+      "aired": "2018-01-21"
+    },
+    {
+      "ep": 823,
+      "type": "manga_canon",
+      "title": "The Emperor Rolls Over! Rescue Brook Mission!",
+      "aired": "2018-01-28"
+    },
+    {
+      "ep": 824,
+      "type": "manga_canon",
+      "title": "The Rendezvous! Luffy, a One-on-One at His Limit!",
+      "aired": "2018-02-04"
+    },
+    {
+      "ep": 825,
+      "type": "manga_canon",
+      "title": "A Liar! Luffy and Sanji!!",
+      "aired": "2018-02-11"
+    },
+    {
+      "ep": 826,
+      "type": "manga_canon",
+      "title": "Sanji Comes Back! Crash! The Tea Party From Hell!",
+      "aired": "2018-02-18"
+    },
+    {
+      "ep": 827,
+      "type": "manga_canon",
+      "title": "A Secret Meeting! Luffy vs. the Fire Tank Pirates!",
+      "aired": "2018-03-04"
+    },
+    {
+      "ep": 828,
+      "type": "manga_canon",
+      "title": "The Deadly Pact! Luffy & Bege's Allied Forces!",
+      "aired": "2018-03-18"
+    },
+    {
+      "ep": 829,
+      "type": "manga_canon",
+      "title": "Luffy Engages in a Secret Maneuver! The Wedding Full of Conspiracies Starts Soon!",
+      "aired": "2018-03-25"
+    },
+    {
+      "ep": 830,
+      "type": "manga_canon",
+      "title": "The Family Gets Together! The Hellish Tea Party Starts!",
+      "aired": "2018-04-01"
+    },
+    {
+      "ep": 831,
+      "type": "manga_canon",
+      "title": "The Broken Couple! Sanji and Pudding Enter!",
+      "aired": "2018-04-08"
+    },
+    {
+      "ep": 832,
+      "type": "manga_canon",
+      "title": "A Deadly Kiss! The Mission to Assassinate the Emperor Kicks Off!",
+      "aired": "2018-04-15"
+    },
+    {
+      "ep": 833,
+      "type": "manga_canon",
+      "title": "Returning the Sake Cup! The Manly Jimbei Pays His Debt!",
+      "aired": "2018-04-22"
+    },
+    {
+      "ep": 834,
+      "type": "manga_canon",
+      "title": "The Mission Failed?! The Big Mom Pirates Strike Back!",
+      "aired": "2018-04-29"
+    },
+    {
+      "ep": 835,
+      "type": "manga_canon",
+      "title": "Run, Sanji! SOS! Germa 66!",
+      "aired": "2018-05-06"
+    },
+    {
+      "ep": 836,
+      "type": "manga_canon",
+      "title": "Mom's Secret! The Giant's Island Elbaph and a Little Monster!",
+      "aired": "2018-05-13"
+    },
+    {
+      "ep": 837,
+      "type": "manga_canon",
+      "title": "The Birth of Mom! The Day That Carmel Vanished!",
+      "aired": "2018-05-20"
+    },
+    {
+      "ep": 838,
+      "type": "manga_canon",
+      "title": "The Launcher Blasts! The Moment of Big Mom's Assassination!",
+      "aired": "2018-05-27"
+    },
+    {
+      "ep": 839,
+      "type": "manga_canon",
+      "title": "The Evil Army! Transform! Germa 66!",
+      "aired": "2018-06-03"
+    },
+    {
+      "ep": 840,
+      "type": "manga_canon",
+      "title": "Cutting the Father-Son Relationship! Sanji and Judge!",
+      "aired": "2018-06-10"
+    },
+    {
+      "ep": 841,
+      "type": "manga_canon",
+      "title": "Escape From the Tea Party! Luffy vs. Big Mom!",
+      "aired": "2018-06-17"
+    },
+    {
+      "ep": 842,
+      "type": "manga_canon",
+      "title": "The Execution Begins! Luffy's Allied Forces Are Annihilated?!",
+      "aired": "2018-06-24"
+    },
+    {
+      "ep": 843,
+      "type": "manga_canon",
+      "title": "The Chateau Collapses! The Straw Hat's Great Escape Begins!",
+      "aired": "2018-07-01"
+    },
+    {
+      "ep": 844,
+      "type": "manga_canon",
+      "title": "The Spear of Elbaph! Onslaught! The Flying Big Mom!",
+      "aired": "2018-07-08"
+    },
+    {
+      "ep": 845,
+      "type": "manga_canon",
+      "title": "Pudding's Determination! Ablaze! The Seducing Woods!",
+      "aired": "2018-07-15"
+    },
+    {
+      "ep": 846,
+      "type": "manga_canon",
+      "title": "A Lightning Counterattack! Nami and Zeus the Thundercloud!",
+      "aired": "2018-07-22"
+    },
+    {
+      "ep": 847,
+      "type": "manga_canon",
+      "title": "A Coincidental Reunion! Sanji and the Lovestruck Evil Pudding!",
+      "aired": "2018-07-29"
+    },
+    {
+      "ep": 848,
+      "type": "manga_canon",
+      "title": "Save the Sunny! Fighting Bravely! Chopper and Brook!",
+      "aired": "2018-08-05"
+    },
+    {
+      "ep": 849,
+      "type": "manga_canon",
+      "title": "Before the Dawn! Pedro, the Captain of the Guardians!",
+      "aired": "2018-08-12"
+    },
+    {
+      "ep": 850,
+      "type": "manga_canon",
+      "title": "I'll Be Back! Luffy, Deadly Departure!",
+      "aired": "2018-08-19"
+    },
+    {
+      "ep": 851,
+      "type": "manga_canon",
+      "title": "The Man With a Bounty of Billion! The Strongest Sweet General, Katakuri!",
+      "aired": "2018-08-26"
+    },
+    {
+      "ep": 852,
+      "type": "manga_canon",
+      "title": "A Hard Battle Starts! Luffy vs. Katakuri!",
+      "aired": "2018-09-02"
+    },
+    {
+      "ep": 853,
+      "type": "manga_canon",
+      "title": "The Green Room! An Invincible Helmsman, Jimbei!",
+      "aired": "2018-09-16"
+    },
+    {
+      "ep": 854,
+      "type": "manga_canon",
+      "title": "The Threat of the Mole! Luffy's Silent Fight!",
+      "aired": "2018-09-23"
+    },
+    {
+      "ep": 855,
+      "type": "manga_canon",
+      "title": "The End of the Deadly Battle?! Katakuri's Awakening in Anger!",
+      "aired": "2018-09-30"
+    },
+    {
+      "ep": 856,
+      "type": "manga_canon",
+      "title": "The Forbidden Secret! Katakuri's Merienda!",
+      "aired": "2018-10-07"
+    },
+    {
+      "ep": 857,
+      "type": "manga_canon",
+      "title": "Luffy Fights Back! The Invincible Katakuri's Weak Point!",
+      "aired": "2018-10-14"
+    },
+    {
+      "ep": 858,
+      "type": "manga_canon",
+      "title": "Another Crisis! Gear Four vs. Unstoppable Donuts!",
+      "aired": "2018-10-21"
+    },
+    {
+      "ep": 859,
+      "type": "manga_canon",
+      "title": "The Rebellious Daughter, Chiffon! Sanji's Big Plan for Transporting the Cake!",
+      "aired": "2018-10-28"
+    },
+    {
+      "ep": 860,
+      "type": "manga_canon",
+      "title": "A Man's Way of Life! Bege and Luffy's Determination as Captains!",
+      "aired": "2018-11-04"
+    },
+    {
+      "ep": 861,
+      "type": "manga_canon",
+      "title": "The Cake Sank?! Sanji and Bege's Getaway Battle!",
+      "aired": "2018-11-11"
+    },
+    {
+      "ep": 862,
+      "type": "manga_canon",
+      "title": "Sulong! Carrot's Big Mystic Transformation!",
+      "aired": "2018-11-18"
+    },
+    {
+      "ep": 863,
+      "type": "manga_canon",
+      "title": "Break Through! The Straw Hats' Mighty Sea Battle!",
+      "aired": "2018-11-25"
+    },
+    {
+      "ep": 864,
+      "type": "manga_canon",
+      "title": "Finally, the Clash! The Emperor of the Sea vs. the Straw Hats!",
+      "aired": "2018-12-09"
+    },
+    {
+      "ep": 865,
+      "type": "manga_canon",
+      "title": "Dark King's Direct Precepts! The Battle Against Katakuri Turns Around!",
+      "aired": "2018-12-16"
+    },
+    {
+      "ep": 866,
+      "type": "manga_canon",
+      "title": "Finally He Returns! Sanji, the Man Who'll Stop the Emperor of the Sea!",
+      "aired": "2018-12-23"
+    },
+    {
+      "ep": 867,
+      "type": "manga_canon",
+      "title": "Lurking in the Darkness! An Assassin Targeting Luffy!",
+      "aired": "2019-01-06"
+    },
+    {
+      "ep": 868,
+      "type": "manga_canon",
+      "title": "One Man's Determination! Katakuri's Deadly Big Fight!",
+      "aired": "2019-01-13"
+    },
+    {
+      "ep": 869,
+      "type": "manga_canon",
+      "title": "Wake Up! The Color of Observation Able To Top the Strongest!",
+      "aired": "2019-01-20"
+    },
+    {
+      "ep": 870,
+      "type": "manga_canon",
+      "title": "A Fist of Divine Speed! Another Gear Four Application Activated!",
+      "aired": "2019-01-27"
+    },
+    {
+      "ep": 871,
+      "type": "manga_canon",
+      "title": "Finally, It's Over! The Climax of the Intense Fight Against Katakuri!",
+      "aired": "2019-02-03"
+    },
+    {
+      "ep": 872,
+      "type": "manga_canon",
+      "title": "A Desperate Situation! The Iron-Tight Entrapment of Luffy!",
+      "aired": "2019-02-10"
+    },
+    {
+      "ep": 873,
+      "type": "manga_canon",
+      "title": "Pulling Back From the Brink! The Formidable Reinforcements - Germa!",
+      "aired": "2019-02-17"
+    },
+    {
+      "ep": 874,
+      "type": "manga_canon",
+      "title": "The Last Hope! The Sun Pirates Emerge!",
+      "aired": "2019-02-24"
+    },
+    {
+      "ep": 875,
+      "type": "manga_canon",
+      "title": "A Captivating Flavor! Sanji's Cake of Happiness!",
+      "aired": "2019-03-03"
+    },
+    {
+      "ep": 876,
+      "type": "manga_canon",
+      "title": "The Man of Humanity and Justice! Jimbei, a Desperate Massive Ocean Current",
+      "aired": "2019-03-17"
+    },
+    {
+      "ep": 877,
+      "type": "manga_canon",
+      "title": "The Parting Time! Pudding's Last Wish!",
+      "aired": "2019-03-24"
+    },
+    {
+      "ep": 878,
+      "type": "mixed_canon_filler",
+      "title": "The World in Shock! The Fifth Emperor of the Sea Arrives!",
+      "aired": "2019-03-31"
+    },
+    {
+      "ep": 879,
+      "type": "mixed_canon_filler",
+      "title": "To the Reverie! The Straw Hats' Sworn Allies Come Together!",
+      "aired": "2019-04-07"
+    },
+    {
+      "ep": 880,
+      "type": "manga_canon",
+      "title": "Sabo Goes Into Action! All the Captains of the Revolutionary Army Appear!",
+      "aired": "2019-04-14"
+    },
+    {
+      "ep": 881,
+      "type": "mixed_canon_filler",
+      "title": "Going Into Action! The Implacable New Admiral of the Fleet - Sakazuki!",
+      "aired": "2019-04-21"
+    },
+    {
+      "ep": 882,
+      "type": "mixed_canon_filler",
+      "title": "The Paramount War! The Inherited Will of the King of the Pirates!",
+      "aired": "2019-04-28"
+    },
+    {
+      "ep": 883,
+      "type": "mixed_canon_filler",
+      "title": "One Step Forward for Her Dream! Shirahoshi Goes Out in the Sun!",
+      "aired": "2019-05-05"
+    },
+    {
+      "ep": 884,
+      "type": "mixed_canon_filler",
+      "title": "I Miss Him! Vivi and Rebecca's Sentiments!",
+      "aired": "2019-05-12"
+    },
+    {
+      "ep": 885,
+      "type": "mixed_canon_filler",
+      "title": "In the Dark Recesses of the Holyland! A Mysterious Giant Straw Hat!",
+      "aired": "2019-05-19"
+    },
+    {
+      "ep": 886,
+      "type": "manga_canon",
+      "title": "The Holyland in Tumult! The Targeted Princess Shirahoshi!",
+      "aired": "2019-05-26"
+    },
+    {
+      "ep": 887,
+      "type": "mixed_canon_filler",
+      "title": "An Explosive Situation! Two Emperors of the Sea Going After Luffy!",
+      "aired": "2019-06-02"
+    },
+    {
+      "ep": 888,
+      "type": "mixed_canon_filler",
+      "title": "Sabo Enraged! The Tragedy of the Revolutionary Army Officer Kuma!",
+      "aired": "2019-06-09"
+    },
+    {
+      "ep": 889,
+      "type": "mixed_canon_filler",
+      "title": "Finally, It Starts! The Conspiracy-Filled Reverie!",
+      "aired": "2019-06-16"
+    },
+    {
+      "ep": 890,
+      "type": "mixed_canon_filler",
+      "title": "Marco! The Keeper of Whitebeard's Last Memento!",
+      "aired": "2019-06-23"
+    },
+    {
+      "ep": 891,
+      "type": "manga_canon",
+      "title": "Climbing up a Waterfall! A Great Journey Through the Land of Wano's Sea Zone!",
+      "aired": "2019-06-30"
+    },
+    {
+      "ep": 892,
+      "type": "manga_canon",
+      "title": "The Land of Wano! To the Samurai Country Where Cherry Blossoms Flutter!",
+      "aired": "2019-07-07"
+    },
+    {
+      "ep": 893,
+      "type": "manga_canon",
+      "title": "Otama Appears! Luffy vs. Kaido's Army!",
+      "aired": "2019-07-14"
+    },
+    {
+      "ep": 894,
+      "type": "manga_canon",
+      "title": "He'll Come! The Legend of Ace in the Land of Wano!",
+      "aired": "2019-07-21"
+    },
+    {
+      "ep": 895,
+      "type": "filler",
+      "title": "Side Story! The World's Greatest Bounty Hunter, Cidre!",
+      "aired": "2019-07-28"
+    },
+    {
+      "ep": 896,
+      "type": "filler",
+      "title": "Side Story! Clash! Luffy vs. the King of Carbonation!",
+      "aired": "2019-08-04"
+    },
+    {
+      "ep": 897,
+      "type": "manga_canon",
+      "title": "Save Otama! Straw Hat, Bounding Through the Wasteland!",
+      "aired": "2019-08-11"
+    },
+    {
+      "ep": 898,
+      "type": "manga_canon",
+      "title": "The Headliner! Hawkins the Magician Appears!",
+      "aired": "2019-08-18"
+    },
+    {
+      "ep": 899,
+      "type": "manga_canon",
+      "title": "Defeat Is Inevitable! The Strawman's Fierce Attack!",
+      "aired": "2019-08-25"
+    },
+    {
+      "ep": 900,
+      "type": "manga_canon",
+      "title": "The Greatest Day of My Life! Otama and Her Sweet Red-Bean Soup!",
+      "aired": "2019-09-01"
+    },
+    {
+      "ep": 901,
+      "type": "manga_canon",
+      "title": "Charging Into the Enemy's Territory! Bakura Town - Where Officials Thrive!",
+      "aired": "2019-09-08"
+    },
+    {
+      "ep": 902,
+      "type": "manga_canon",
+      "title": "The Yokozuna Appears! The Invincible Urashima Goes After Okiku!",
+      "aired": "2019-09-15"
+    },
+    {
+      "ep": 903,
+      "type": "manga_canon",
+      "title": "A Climatic Sumo Battle! Straw Hat vs. the Strongest Ever Yokozuna!",
+      "aired": "2019-09-22"
+    },
+    {
+      "ep": 904,
+      "type": "manga_canon",
+      "title": "Luffy Rages! Rescue Otama From Danger!",
+      "aired": "2019-09-29"
+    },
+    {
+      "ep": 905,
+      "type": "manga_canon",
+      "title": "Taking Back Otama! A Fierce Fight Against Holdem!",
+      "aired": "2019-10-06"
+    },
+    {
+      "ep": 906,
+      "type": "manga_canon",
+      "title": "Duel! The Magician and the Surgeon of Death!",
+      "aired": "2019-10-13"
+    },
+    {
+      "ep": 907,
+      "type": "filler",
+      "title": "20th Anniversary Special! Romance Dawn",
+      "aired": "2019-10-20"
+    },
+    {
+      "ep": 908,
+      "type": "manga_canon",
+      "title": "The Coming of the Treasure Ship! Luffytaro Returns the Favor!",
+      "aired": "2019-10-27"
+    },
+    {
+      "ep": 909,
+      "type": "manga_canon",
+      "title": "Mysterious Grave Markers! A Reunion at the Ruins of Oden Castle!",
+      "aired": "2019-11-10"
+    },
+    {
+      "ep": 910,
+      "type": "manga_canon",
+      "title": "A Legendary Samurai! The Man Who Roger Admired!",
+      "aired": "2019-11-17"
+    },
+    {
+      "ep": 911,
+      "type": "manga_canon",
+      "title": "Bringing Down the Emperor of the Sea! A Secret Raid Operation Begins!",
+      "aired": "2019-11-24"
+    },
+    {
+      "ep": 912,
+      "type": "manga_canon",
+      "title": "The Strongest Man in the World! Shutenmaru, the Thieves Brigade Chief!",
+      "aired": "2019-12-01"
+    },
+    {
+      "ep": 913,
+      "type": "manga_canon",
+      "title": "Everyone Is Annihilated! Kaido's Furious Blast Breath!",
+      "aired": "2019-12-08"
+    },
+    {
+      "ep": 914,
+      "type": "manga_canon",
+      "title": "Finally Clashing! The Ferocious Luffy vs. Kaido!",
+      "aired": "2019-12-15"
+    },
+    {
+      "ep": 915,
+      "type": "manga_canon",
+      "title": "Destructive! One Shot, One Kill - Thunder Bagua!",
+      "aired": "2019-12-22"
+    },
+    {
+      "ep": 916,
+      "type": "manga_canon",
+      "title": "A Living Hell! Luffy, Humiliated in the Great Mine!",
+      "aired": "2020-01-05"
+    },
+    {
+      "ep": 917,
+      "type": "manga_canon",
+      "title": "The Holyland in Tumult! Emperor of the Sea Blackbeard Cackles!",
+      "aired": "2020-01-12"
+    },
+    {
+      "ep": 918,
+      "type": "manga_canon",
+      "title": "It's On! The Special Operation To Bring Down Kaido!",
+      "aired": "2020-01-19"
+    },
+    {
+      "ep": 919,
+      "type": "manga_canon",
+      "title": "Rampage! The Prisoners - Luffy and Kid!",
+      "aired": "2020-01-26"
+    },
+    {
+      "ep": 920,
+      "type": "manga_canon",
+      "title": "A Great Sensation! Sanji's Special Soba!",
+      "aired": "2020-02-02"
+    },
+    {
+      "ep": 921,
+      "type": "manga_canon",
+      "title": "Luxurious and Gorgeous! Wano's Most Beautiful Woman - Komurasaki!",
+      "aired": "2020-02-09"
+    },
+    {
+      "ep": 922,
+      "type": "manga_canon",
+      "title": "A Tale of Chivalry! Zoro and Tonoyasu's Little Trip!",
+      "aired": "2020-02-16"
+    },
+    {
+      "ep": 923,
+      "type": "manga_canon",
+      "title": "A State of Emergency! Big Mom Closes In!",
+      "aired": "2020-02-23"
+    },
+    {
+      "ep": 924,
+      "type": "mixed_canon_filler",
+      "title": "The Capital in an Uproar! Another Assassin Targets Sanji!",
+      "aired": "2020-03-15"
+    },
+    {
+      "ep": 925,
+      "type": "manga_canon",
+      "title": "Dashing! The Righteous Soba Mask!",
+      "aired": "2020-03-22"
+    },
+    {
+      "ep": 926,
+      "type": "manga_canon",
+      "title": "A Desperate Situation! Orochi's Menacing Oniwabanshu!",
+      "aired": "2020-03-29"
+    },
+    {
+      "ep": 927,
+      "type": "manga_canon",
+      "title": "Pandemonium! The Monster Snake, Shogun Orochi!",
+      "aired": "2020-04-05"
+    },
+    {
+      "ep": 928,
+      "type": "manga_canon",
+      "title": "The Flower Falls! The Final Moment of the Most Beautiful Woman in the Land of Wano!",
+      "aired": "2020-04-12"
+    },
+    {
+      "ep": 929,
+      "type": "manga_canon",
+      "title": "The Bond Between Prisoners! Luffy and Old Man Hyo!",
+      "aired": "2020-04-19"
+    },
+    {
+      "ep": 930,
+      "type": "manga_canon",
+      "title": "A Lead Performer! Queen the Plague Emerges!",
+      "aired": "2020-06-28"
+    },
+    {
+      "ep": 931,
+      "type": "manga_canon",
+      "title": "Climb Up! Luffy's Desperate Escape!",
+      "aired": "2020-07-05"
+    },
+    {
+      "ep": 932,
+      "type": "manga_canon",
+      "title": "Dead or Alive! Queen's Sumo Inferno!",
+      "aired": "2020-07-12"
+    },
+    {
+      "ep": 933,
+      "type": "manga_canon",
+      "title": "Gyukimaru! Zoro Fights a Duel on Bandit's Bridge!",
+      "aired": "2020-07-19"
+    },
+    {
+      "ep": 934,
+      "type": "manga_canon",
+      "title": "A Big Turnover! The Three-Sword Style Overcomes Danger!",
+      "aired": "2020-07-26"
+    },
+    {
+      "ep": 935,
+      "type": "manga_canon",
+      "title": "Zoro, Stunned! The Shocking Identity of the Mysterious Woman!",
+      "aired": "2020-08-02"
+    },
+    {
+      "ep": 936,
+      "type": "manga_canon",
+      "title": "Get the Hang of It! The Land of Wano's Haki - Ryuo!",
+      "aired": "2020-08-09"
+    },
+    {
+      "ep": 937,
+      "type": "manga_canon",
+      "title": "Tonoyasu! Ebisu Town's Most Loved!",
+      "aired": "2020-08-16"
+    },
+    {
+      "ep": 938,
+      "type": "manga_canon",
+      "title": "Shaking the Nation! The Identity of Ushimitsu Kozo the Chivalrous Thief!",
+      "aired": "2020-08-23"
+    },
+    {
+      "ep": 939,
+      "type": "manga_canon",
+      "title": "The Straw Hats Run! Save the Captive Tonoyasu!",
+      "aired": "2020-08-30"
+    },
+    {
+      "ep": 940,
+      "type": "manga_canon",
+      "title": "Zoro's Fury! The Truth About the Smile!",
+      "aired": "2020-09-06"
+    },
+    {
+      "ep": 941,
+      "type": "manga_canon",
+      "title": "Toko's Tears! Orochi's Pitiless Bullets!",
+      "aired": "2020-09-13"
+    },
+    {
+      "ep": 942,
+      "type": "manga_canon",
+      "title": "The Straw Hats Step In! An Uproarious Deadly Battle at the Execution Ground!",
+      "aired": "2020-09-20"
+    },
+    {
+      "ep": 943,
+      "type": "manga_canon",
+      "title": "Luffy's Determination! Win Through the Sumo Inferno!",
+      "aired": "2020-09-27"
+    },
+    {
+      "ep": 944,
+      "type": "manga_canon",
+      "title": "The Storm Has Come! A Raging Big Mom!",
+      "aired": "2020-10-04"
+    },
+    {
+      "ep": 945,
+      "type": "manga_canon",
+      "title": "A Grudge Over Red-bean Soup! Luffy Gets Into a Desperate Situation!",
+      "aired": "2020-10-11"
+    },
+    {
+      "ep": 946,
+      "type": "manga_canon",
+      "title": "Stop the Emperor of the Sea! Queen's Secret Plan!",
+      "aired": "2020-10-18"
+    },
+    {
+      "ep": 947,
+      "type": "manga_canon",
+      "title": "Brutal Ammunition! The Plague Rounds Aim At Luffy!",
+      "aired": "2020-10-25"
+    },
+    {
+      "ep": 948,
+      "type": "manga_canon",
+      "title": "Start Fighting Back! Luffy and the Akazaya Samurai!",
+      "aired": "2020-11-01"
+    },
+    {
+      "ep": 949,
+      "type": "manga_canon",
+      "title": "We're Here To Win! Luffy's Desperate Scream!",
+      "aired": "2020-11-08"
+    },
+    {
+      "ep": 950,
+      "type": "manga_canon",
+      "title": "Warriors' Dream! Luffy's Conquer of Udon!",
+      "aired": "2020-11-15"
+    },
+    {
+      "ep": 951,
+      "type": "manga_canon",
+      "title": "Orochi's Hunting Party! The Ninja Group vs. Zoro!",
+      "aired": "2020-11-22"
+    },
+    {
+      "ep": 952,
+      "type": "manga_canon",
+      "title": "Tension Rises in Onigashima! Two Emperors of the Sea Meet?!",
+      "aired": "2020-11-29"
+    },
+    {
+      "ep": 953,
+      "type": "manga_canon",
+      "title": "Hiyori's Confession! A Reunion at Bandit's Bridge!",
+      "aired": "2020-12-06"
+    },
+    {
+      "ep": 954,
+      "type": "manga_canon",
+      "title": "Its Name Is Enma! Oden’s Great Swords!",
+      "aired": "2020-12-13"
+    },
+    {
+      "ep": 955,
+      "type": "manga_canon",
+      "title": "A New Alliance?! Kaido's Army Gathers!",
+      "aired": "2020-12-20"
+    },
+    {
+      "ep": 956,
+      "type": "manga_canon",
+      "title": "Ticking Down to the Great Battle! The Straw Hats Go Into Combat Mode!",
+      "aired": "2020-12-27"
+    },
+    {
+      "ep": 957,
+      "type": "manga_canon",
+      "title": "Big News! An Incident That Will Affect the Seven Warlords!",
+      "aired": "2021-01-10"
+    },
+    {
+      "ep": 958,
+      "type": "manga_canon",
+      "title": "A Legendary Battle! Garp and Roger!",
+      "aired": "2021-01-17"
+    },
+    {
+      "ep": 959,
+      "type": "manga_canon",
+      "title": "The Rendezvous Port! The Land of Wano Act Three Begins!",
+      "aired": "2021-01-24"
+    },
+    {
+      "ep": 960,
+      "type": "manga_canon",
+      "title": "The Number-One Samurai in the Land of Wano! Here Comes Kozuki Oden!",
+      "aired": "2021-01-31"
+    },
+    {
+      "ep": 961,
+      "type": "manga_canon",
+      "title": "Tearfully Swearing Allegiance! Oden and Kin'emon!",
+      "aired": "2021-02-07"
+    },
+    {
+      "ep": 962,
+      "type": "manga_canon",
+      "title": "Changing Destiny! The Whitebeard Pirates Cast Ashore!",
+      "aired": "2021-02-14"
+    },
+    {
+      "ep": 963,
+      "type": "manga_canon",
+      "title": "Oden's Determination! Whitebeard's Test!",
+      "aired": "2021-02-21"
+    },
+    {
+      "ep": 964,
+      "type": "manga_canon",
+      "title": "Whitebeard's Little Brother! Oden's Great Adventure!",
+      "aired": "2021-02-28"
+    },
+    {
+      "ep": 965,
+      "type": "manga_canon",
+      "title": "Crossing Swords! Roger and Whitebeard!",
+      "aired": "2021-03-07"
+    },
+    {
+      "ep": 966,
+      "type": "manga_canon",
+      "title": "Roger's Wish! A New Journey!",
+      "aired": "2021-03-21"
+    },
+    {
+      "ep": 967,
+      "type": "manga_canon",
+      "title": "Devoting His Life! Roger's Adventure!",
+      "aired": "2021-03-28"
+    },
+    {
+      "ep": 968,
+      "type": "manga_canon",
+      "title": "The King of the Pirates Is Born! Arriving at the Last Island!",
+      "aired": "2021-04-04"
+    },
+    {
+      "ep": 969,
+      "type": "manga_canon",
+      "title": "To the Land of Wano! The Roger Pirates Disband!",
+      "aired": "2021-04-11"
+    },
+    {
+      "ep": 970,
+      "type": "manga_canon",
+      "title": "Sad News! The Opening of the Great Pirate Era!",
+      "aired": "2021-04-18"
+    },
+    {
+      "ep": 971,
+      "type": "manga_canon",
+      "title": "Raid! Oden and the Akazaya Nine!",
+      "aired": "2021-04-25"
+    },
+    {
+      "ep": 972,
+      "type": "manga_canon",
+      "title": "The End of the Battle! Oden vs. Kaido!",
+      "aired": "2021-05-02"
+    },
+    {
+      "ep": 973,
+      "type": "manga_canon",
+      "title": "Boiled to Death! Oden's One-hour Struggle!",
+      "aired": "2021-05-09"
+    },
+    {
+      "ep": 974,
+      "type": "manga_canon",
+      "title": "Oden Wouldn’t Be Oden if It Wasn’t Boiled!",
+      "aired": "2021-05-16"
+    },
+    {
+      "ep": 975,
+      "type": "manga_canon",
+      "title": "The Castle on Fire! The Fate of the Kozuki Clan!",
+      "aired": "2021-05-23"
+    },
+    {
+      "ep": 976,
+      "type": "manga_canon",
+      "title": "Back to the Present Day! 20 Years Later!",
+      "aired": "2021-05-30"
+    },
+    {
+      "ep": 977,
+      "type": "manga_canon",
+      "title": "The Sea Is for Pirates! Raid! To Onigashima!",
+      "aired": "2021-06-06"
+    },
+    {
+      "ep": 978,
+      "type": "manga_canon",
+      "title": "The Worst Generation Charges In! The Battle of the Stormy Sea!",
+      "aired": "2021-06-13"
+    },
+    {
+      "ep": 979,
+      "type": "manga_canon",
+      "title": "Good Luck?! Leader Kin'emon's Plot!",
+      "aired": "2021-06-20"
+    },
+    {
+      "ep": 980,
+      "type": "manga_canon",
+      "title": "A Tearful Promise! The Kidnapped Momonosuke!",
+      "aired": "2021-06-27"
+    },
+    {
+      "ep": 981,
+      "type": "manga_canon",
+      "title": "A New Member! 'First Son of the Sea’ Jimbei!",
+      "aired": "2021-07-04"
+    },
+    {
+      "ep": 982,
+      "type": "manga_canon",
+      "title": "Kaido’s Trump Card! The Tobi Roppo Appear!",
+      "aired": "2021-07-11"
+    },
+    {
+      "ep": 983,
+      "type": "manga_canon",
+      "title": "The Samurai Warriors’ Earnestness! The Straw Hats Land at Onigashima!",
+      "aired": "2021-07-18"
+    },
+    {
+      "ep": 984,
+      "type": "manga_canon",
+      "title": "Luffy Goes Out of Control?! Sneaking Into Kaido’s Banquet!",
+      "aired": "2021-07-25"
+    },
+    {
+      "ep": 985,
+      "type": "manga_canon",
+      "title": "Thinking of Otama! Luffy's Furious Strike!",
+      "aired": "2021-08-01"
+    },
+    {
+      "ep": 986,
+      "type": "manga_canon",
+      "title": "Fighting Music! An Ability That Harms Luffy!",
+      "aired": "2021-08-08"
+    },
+    {
+      "ep": 987,
+      "type": "manga_canon",
+      "title": "His Dream Broken?! The Trap That Lures Sanji!",
+      "aired": "2021-08-15"
+    },
+    {
+      "ep": 988,
+      "type": "mixed_canon_filler",
+      "title": "Reinforcements Arrive! The Commander of the Whitebeard Pirates!",
+      "aired": "2021-08-22"
+    },
+    {
+      "ep": 989,
+      "type": "mixed_canon_filler",
+      "title": "The Pact Between Men! The Fierce Fighting of Brachio Tank!",
+      "aired": "2021-08-29"
+    },
+    {
+      "ep": 990,
+      "type": "manga_canon",
+      "title": "Thunder Bagua! Here Comes Kaido's Son!",
+      "aired": "2021-09-05"
+    },
+    {
+      "ep": 991,
+      "type": "mixed_canon_filler",
+      "title": "Enemy or Ally? Luffy and Yamato!",
+      "aired": "2021-09-12"
+    },
+    {
+      "ep": 992,
+      "type": "manga_canon",
+      "title": "Desire To Be Oden! Yamato’s Dream!",
+      "aired": "2021-09-19"
+    },
+    {
+      "ep": 993,
+      "type": "manga_canon",
+      "title": "Explosive?! The Handcuffs That Shackle Yamato’s Freedom!",
+      "aired": "2021-09-26"
+    },
+    {
+      "ep": 994,
+      "type": "manga_canon",
+      "title": "The Akazaya Face-off! Kikunojo vs. Kanjuro!",
+      "aired": "2021-10-03"
+    },
+    {
+      "ep": 995,
+      "type": "manga_canon",
+      "title": "Raid! Inheriting Oden's Will",
+      "aired": "2021-10-10"
+    },
+    {
+      "ep": 996,
+      "type": "manga_canon",
+      "title": "Onigashima in Tumult! Luffy’s All-out War Begins!",
+      "aired": "2021-10-24"
+    },
+    {
+      "ep": 997,
+      "type": "manga_canon",
+      "title": "The Battle Under the Moon! The Berserker, Sulong the Moon Lion!",
+      "aired": "2021-10-31"
+    },
+    {
+      "ep": 998,
+      "type": "manga_canon",
+      "title": "Zeus' Treason?! The Cornered Nami!",
+      "aired": "2021-11-07"
+    },
+    {
+      "ep": 999,
+      "type": "manga_canon",
+      "title": "I'll Protect You! Yamato Meets Momonosuke!",
+      "aired": "2021-11-14"
+    },
+    {
+      "ep": 1000,
+      "type": "manga_canon",
+      "title": "Overwhelming Strength! The Straw Hats Come Together!",
+      "aired": "2021-11-21"
+    },
+    {
+      "ep": 1001,
+      "type": "manga_canon",
+      "title": "A Risky Invitation! A Plot to Eliminate Queen!",
+      "aired": "2021-11-28"
+    },
+    {
+      "ep": 1002,
+      "type": "manga_canon",
+      "title": "A New Rivalry! Nami and Ulti!",
+      "aired": "2021-12-05"
+    },
+    {
+      "ep": 1003,
+      "type": "manga_canon",
+      "title": "A Heroic Blade! Akazaya vs. Kaido, Again Once More!",
+      "aired": "2021-12-12"
+    },
+    {
+      "ep": 1004,
+      "type": "manga_canon",
+      "title": "An Inherited Technique! Unleashing Oden's Secret Swordplay!",
+      "aired": "2021-12-19"
+    },
+    {
+      "ep": 1005,
+      "type": "manga_canon",
+      "title": "The Power of the Ice Oni! A New Version of the Plague Rounds!",
+      "aired": "2022-01-09"
+    },
+    {
+      "ep": 1006,
+      "type": "manga_canon",
+      "title": "I Won't Forgive Him! Chopper's Determination!",
+      "aired": "2022-01-16"
+    },
+    {
+      "ep": 1007,
+      "type": "manga_canon",
+      "title": "Zoro's Pursuit! Ice Oni Tag!",
+      "aired": "2022-01-23"
+    },
+    {
+      "ep": 1008,
+      "type": "manga_canon",
+      "title": "Nami Surrenders?! Ulti's Fierce Headbutt!",
+      "aired": "2022-01-30"
+    },
+    {
+      "ep": 1009,
+      "type": "manga_canon",
+      "title": "Sasaki's Onslaught! Armored Division vs. Yamato!",
+      "aired": "2022-02-06"
+    },
+    {
+      "ep": 1010,
+      "type": "manga_canon",
+      "title": "Eliminate the Ice Oni! Chopper's Fire Trick!",
+      "aired": "2022-02-13"
+    },
+    {
+      "ep": 1011,
+      "type": "manga_canon",
+      "title": "It's Not Okay! The Spider Lures Sanji!",
+      "aired": "2022-02-20"
+    },
+    {
+      "ep": 1012,
+      "type": "manga_canon",
+      "title": "A Turnaround Move! The Flames of Marco the Phoenix!",
+      "aired": "2022-02-27"
+    },
+    {
+      "ep": 1013,
+      "type": "manga_canon",
+      "title": "Yamato's Past! The Man Who Came for an Emperor of the Sea!",
+      "aired": "2022-03-06"
+    },
+    {
+      "ep": 1014,
+      "type": "manga_canon",
+      "title": "Marco's Tears! The Bond of the Whitebeard Pirates!",
+      "aired": "2022-04-17"
+    },
+    {
+      "ep": 1015,
+      "type": "manga_canon",
+      "title": "Straw Hat Luffy! The Man Who Will Become the King of the Pirates!",
+      "aired": "2022-04-24"
+    },
+    {
+      "ep": 1016,
+      "type": "manga_canon",
+      "title": "The Battle of the Monsters! The Three Stubborn Captains!",
+      "aired": "2022-05-08"
+    },
+    {
+      "ep": 1017,
+      "type": "manga_canon",
+      "title": "A Barrage of Powerful Techniques! The Fierce Attacks of the Worst Generation!",
+      "aired": "2022-05-15"
+    },
+    {
+      "ep": 1018,
+      "type": "manga_canon",
+      "title": "Kaido Laughs! The Emperors of the Sea vs. New Generation!",
+      "aired": "2022-05-22"
+    },
+    {
+      "ep": 1019,
+      "type": "manga_canon",
+      "title": "Otama's Secret Plan! Operation Kibi Dango!",
+      "aired": "2022-05-29"
+    },
+    {
+      "ep": 1020,
+      "type": "manga_canon",
+      "title": "Sanji's Scream! An SOS Echoes Over the Island!",
+      "aired": "2022-06-05"
+    },
+    {
+      "ep": 1021,
+      "type": "manga_canon",
+      "title": "Spank Strikes! Sanji's Woman-trouble!",
+      "aired": "2022-06-12"
+    },
+    {
+      "ep": 1022,
+      "type": "manga_canon",
+      "title": "No Regrets! Luffy and Boss, a Master-Disciple Bond!",
+      "aired": "2022-06-19"
+    },
+    {
+      "ep": 1023,
+      "type": "manga_canon",
+      "title": "All Set! Chopperhage Nebulizer!",
+      "aired": "2022-07-03"
+    },
+    {
+      "ep": 1024,
+      "type": "manga_canon",
+      "title": "Oden Appears! The Confused Hearts of the Akazaya Members!",
+      "aired": "2022-07-10"
+    },
+    {
+      "ep": 1025,
+      "type": "manga_canon",
+      "title": "The Worst Generation Gets Wiped Out?! The Emperors' Deadly Attack!",
+      "aired": "2022-07-17"
+    },
+    {
+      "ep": 1026,
+      "type": "manga_canon",
+      "title": "The Supernovas Strike Back! The Mission to Tear Apart the Four Emperors!",
+      "aired": "2022-07-24"
+    },
+    {
+      "ep": 1027,
+      "type": "manga_canon",
+      "title": "Defend Luffy! Zoro and Law's Sword Technique!",
+      "aired": "2022-07-31"
+    },
+    {
+      "ep": 1028,
+      "type": "manga_canon",
+      "title": "Surpass the Emperor of the Sea! Luffy Strikes Back with an Iron Fist!",
+      "aired": "2022-08-07"
+    },
+    {
+      "ep": 1029,
+      "type": "filler",
+      "title": "A Faint Memory! Luffy and Red-Haired's Daughter Uta!",
+      "aired": "2022-08-14"
+    },
+    {
+      "ep": 1030,
+      "type": "filler",
+      "title": "A Pledge for the New Genesis! Luffy and Uta!",
+      "aired": "2022-08-21"
+    },
+    {
+      "ep": 1031,
+      "type": "manga_canon",
+      "title": "Nami Screams! A Deadly Death Race!",
+      "aired": "2022-09-04"
+    },
+    {
+      "ep": 1032,
+      "type": "manga_canon",
+      "title": "The Dawn of the Land of Wano - The All-Out Battle Heats Up!",
+      "aired": "2022-09-11"
+    },
+    {
+      "ep": 1033,
+      "type": "manga_canon",
+      "title": "The Conclusion! Luffy, Accelerating Fist of the Supreme King",
+      "aired": "2022-09-18"
+    },
+    {
+      "ep": 1034,
+      "type": "manga_canon",
+      "title": "Luffy Defeated! The Straw Hats in Jeopardy?!",
+      "aired": "2022-09-25"
+    },
+    {
+      "ep": 1035,
+      "type": "manga_canon",
+      "title": "The Animal Kingdom Pirates Trample Down! The End of the Kozuki Clan!",
+      "aired": "2022-10-02"
+    },
+    {
+      "ep": 1036,
+      "type": "manga_canon",
+      "title": "Fight Against the Dark Night! The Commander-in-Chief of the Land of Wano Sounds Off!",
+      "aired": "2022-10-16"
+    },
+    {
+      "ep": 1037,
+      "type": "manga_canon",
+      "title": "Believe in Luffy! The Alliance's Counterattack Begins!",
+      "aired": "2022-10-23"
+    },
+    {
+      "ep": 1038,
+      "type": "manga_canon",
+      "title": "Nami's Lethal Attack! Otama's Desperate Challenge!",
+      "aired": "2022-10-30"
+    },
+    {
+      "ep": 1039,
+      "type": "manga_canon",
+      "title": "A Dramatic Increase of Allies! Straw Hats Fight Back!",
+      "aired": "2022-11-06"
+    },
+    {
+      "ep": 1040,
+      "type": "manga_canon",
+      "title": "The Pride of a Helmsman? The Enraged Jinbei!",
+      "aired": "2022-11-13"
+    },
+    {
+      "ep": 1041,
+      "type": "manga_canon",
+      "title": "Showdown Battles of the Monsters! Yamato and Franky",
+      "aired": "2022-11-20"
+    },
+    {
+      "ep": 1042,
+      "type": "manga_canon",
+      "title": "The Predator's Trap - Black Maria's Temptation",
+      "aired": "2022-11-27"
+    },
+    {
+      "ep": 1043,
+      "type": "manga_canon",
+      "title": "Slash the Nightmare - Brook Draws His Freezing Sword!",
+      "aired": "2022-12-04"
+    },
+    {
+      "ep": 1044,
+      "type": "manga_canon",
+      "title": "Clutch! A Demon Incarnate, Robin!",
+      "aired": "2022-12-11"
+    },
+    {
+      "ep": 1045,
+      "type": "manga_canon",
+      "title": "A Spell! Kid and Zoro Facing Threats!",
+      "aired": "2022-12-18"
+    },
+    {
+      "ep": 1046,
+      "type": "manga_canon",
+      "title": "Taking a Chance! The Two Arms Go into Battle!",
+      "aired": "2023-01-08"
+    },
+    {
+      "ep": 1047,
+      "type": "manga_canon",
+      "title": "Ascend to the Dawn! A Pink Dragon Gets Agitated",
+      "aired": "2023-01-15"
+    },
+    {
+      "ep": 1048,
+      "type": "manga_canon",
+      "title": "For the Future! Yamato and the Great Swordsmen's Pledge",
+      "aired": "2023-01-22"
+    },
+    {
+      "ep": 1049,
+      "type": "manga_canon",
+      "title": "Luffy Soars! Revenge Against the King of the Beasts",
+      "aired": "2023-01-29"
+    },
+    {
+      "ep": 1050,
+      "type": "manga_canon",
+      "title": "Two Dragons Face Off! Momonosuke's Determination!",
+      "aired": "2023-02-05"
+    },
+    {
+      "ep": 1051,
+      "type": "manga_canon",
+      "title": "A Legend All Over Again! Luffy's Fist Roars in the Sky!",
+      "aired": "2023-02-12"
+    },
+    {
+      "ep": 1052,
+      "type": "manga_canon",
+      "title": "The Situation Has Grown Tense! The End of Onigashima!",
+      "aired": "2023-02-19"
+    },
+    {
+      "ep": 1053,
+      "type": "manga_canon",
+      "title": "Sanji's Mutation? The Two Arms in Crisis!",
+      "aired": "2023-02-26"
+    },
+    {
+      "ep": 1054,
+      "type": "manga_canon",
+      "title": "Death to Your Partner! Killer's Deadly Gamble!",
+      "aired": "2023-03-19"
+    },
+    {
+      "ep": 1055,
+      "type": "manga_canon",
+      "title": "A Shadowy Figure Pulls the Strings! Onigashima in Flames",
+      "aired": "2023-03-26"
+    },
+    {
+      "ep": 1056,
+      "type": "manga_canon",
+      "title": "A Countercharge! Law and Kid's Return-Attack Combination",
+      "aired": "2023-04-02"
+    },
+    {
+      "ep": 1057,
+      "type": "manga_canon",
+      "title": "For Luffy? Sanji and Zoro's Oath",
+      "aired": "2023-04-09"
+    },
+    {
+      "ep": 1058,
+      "type": "manga_canon",
+      "title": "The Onslaught of Kazenbo - Orochi's Evil Clutches Close in",
+      "aired": "2023-04-16"
+    },
+    {
+      "ep": 1059,
+      "type": "manga_canon",
+      "title": "Zoro Faces Adversity - A Monster! King the Wildfire",
+      "aired": "2023-04-23"
+    },
+    {
+      "ep": 1060,
+      "type": "manga_canon",
+      "title": "The Secret of Enma! The Cursed Sword Entrusted to Zoro",
+      "aired": "2023-04-30"
+    },
+    {
+      "ep": 1061,
+      "type": "manga_canon",
+      "title": "The Strike of an Ifrit! Sanji vs. Queen",
+      "aired": "2023-05-07"
+    },
+    {
+      "ep": 1062,
+      "type": "manga_canon",
+      "title": "The Three-Sword Style of the Supreme King! Zoro vs. King",
+      "aired": "2023-05-21"
+    },
+    {
+      "ep": 1063,
+      "type": "manga_canon",
+      "title": "Luffy is on the Move! A Turning Point to a New Era!",
+      "aired": "2023-05-28"
+    },
+    {
+      "ep": 1064,
+      "type": "manga_canon",
+      "title": "Drunken Dragon Bagua! The Lawless Dragon Closing in on Luffy",
+      "aired": "2023-06-04"
+    },
+    {
+      "ep": 1065,
+      "type": "manga_canon",
+      "title": "The Destruction of the Alliance?! Fire up, the Will of the New Generation!",
+      "aired": "2023-06-11"
+    },
+    {
+      "ep": 1066,
+      "type": "manga_canon",
+      "title": "Here Comes the Main Act! Powerful Techniques of Shockwave and Magnetism",
+      "aired": "2023-06-25"
+    },
+    {
+      "ep": 1067,
+      "type": "manga_canon",
+      "title": "To the New Era! Settled! The Determination of the Brats",
+      "aired": "2023-07-02"
+    },
+    {
+      "ep": 1068,
+      "type": "manga_canon",
+      "title": "Moon Princess Echoes! The Final Phase of the Land of Wano!",
+      "aired": "2023-07-09"
+    },
+    {
+      "ep": 1069,
+      "type": "manga_canon",
+      "title": "There is Only One Winner - Luffy vs. Kaido",
+      "aired": "2023-07-16"
+    },
+    {
+      "ep": 1070,
+      "type": "manga_canon",
+      "title": "Luffy is Defeated?! The Determination of those Left Behind!",
+      "aired": "2023-07-30"
+    },
+    {
+      "ep": 1071,
+      "type": "manga_canon",
+      "title": "Luffy's Peak - Attained! Gear Five",
+      "aired": "2023-08-06"
+    },
+    {
+      "ep": 1072,
+      "type": "manga_canon",
+      "title": "The Ridiculous Power! Gear Five in Full Play",
+      "aired": "2023-08-13"
+    },
+    {
+      "ep": 1073,
+      "type": "manga_canon",
+      "title": "No Way Out! A Hellish Scene on Onigashima",
+      "aired": "2023-08-20"
+    },
+    {
+      "ep": 1074,
+      "type": "manga_canon",
+      "title": "I Trust Momo - Luffy's Final Powerful Technique!",
+      "aired": "2023-09-03"
+    },
+    {
+      "ep": 1075,
+      "type": "manga_canon",
+      "title": "20 Years Worth of Prayer! Take Back the Land Wano",
+      "aired": "2023-09-10"
+    },
+    {
+      "ep": 1076,
+      "type": "manga_canon",
+      "title": "The World That Luffy Wants!",
+      "aired": "2023-09-17"
+    },
+    {
+      "ep": 1077,
+      "type": "manga_canon",
+      "title": "The Curtain Falls! The Winner, Straw Hat Luffy!",
+      "aired": "2023-09-24"
+    },
+    {
+      "ep": 1078,
+      "type": "manga_canon",
+      "title": "He Returns! The Shogun of the Land of Wano, Kozuki Momonosuke",
+      "aired": "2023-10-01"
+    },
+    {
+      "ep": 1079,
+      "type": "manga_canon",
+      "title": "The Morning Comes! Luffy and the Others Rest!",
+      "aired": "2023-10-15"
+    },
+    {
+      "ep": 1080,
+      "type": "manga_canon",
+      "title": "A Celebration Banquet! The New Emperors of the Sea!",
+      "aired": "2023-10-22"
+    },
+    {
+      "ep": 1081,
+      "type": "manga_canon",
+      "title": "The World Will Burn! The Onslaught of a Navy Admiral!",
+      "aired": "2023-10-29"
+    },
+    {
+      "ep": 1082,
+      "type": "manga_canon",
+      "title": "The Coming of the New Era! The Red-Haired's Imperial Rage",
+      "aired": "2023-11-05"
+    },
+    {
+      "ep": 1083,
+      "type": "manga_canon",
+      "title": "The World That Moves On! A New Organization, Cross Guild",
+      "aired": "2023-11-12"
+    },
+    {
+      "ep": 1084,
+      "type": "anime_canon",
+      "title": "Time to Depart - The Land of Wano and the Straw Hats",
+      "aired": "2023-11-19"
+    },
+    {
+      "ep": 1085,
+      "type": "manga_canon",
+      "title": "The Last Curtain! Luffy and Momonosuke's Vow",
+      "aired": "2023-11-26"
+    },
+    {
+      "ep": 1086,
+      "type": "manga_canon",
+      "title": "A New Emperor! Buggy the Genius Jester!",
+      "aired": "2023-12-03"
+    },
+    {
+      "ep": 1087,
+      "type": "manga_canon",
+      "title": "The War on the Island of Women! A Case Involving Koby the Hero",
+      "aired": "2023-12-10"
+    },
+    {
+      "ep": 1088,
+      "type": "manga_canon",
+      "title": "Luffy's Dream",
+      "aired": "2023-12-17"
+    },
+    {
+      "ep": 1089,
+      "type": "manga_canon",
+      "title": "Entering a New Chapter! Luffy and Sabo's Paths!",
+      "aired": "2024-01-07"
+    },
+    {
+      "ep": 1090,
+      "type": "manga_canon",
+      "title": "A New Island! Future Island Egghead",
+      "aired": "2024-01-14"
+    },
+    {
+      "ep": 1091,
+      "type": "manga_canon",
+      "title": "Brimming with the Future! An Adventure on the Island of Science!",
+      "aired": "2024-01-21"
+    },
+    {
+      "ep": 1092,
+      "type": "manga_canon",
+      "title": "Bonney's Lamentation! Darkness Lurking on the Future Island",
+      "aired": "2024-01-28"
+    },
+    {
+      "ep": 1093,
+      "type": "manga_canon",
+      "title": "The Winner Takes All! Law vs. Blackbeard!",
+      "aired": "2024-02-11"
+    },
+    {
+      "ep": 1094,
+      "type": "manga_canon",
+      "title": "The Mystery Deepens! Egghead Labophase!",
+      "aired": "2024-02-18"
+    },
+    {
+      "ep": 1095,
+      "type": "manga_canon",
+      "title": "The Brain of a Genius - Six Vegapunks!",
+      "aired": "2024-02-25"
+    },
+    {
+      "ep": 1096,
+      "type": "manga_canon",
+      "title": "A Forbidden Piece of History! A Theory Concerning a Kingdom",
+      "aired": "2024-03-03"
+    },
+    {
+      "ep": 1097,
+      "type": "manga_canon",
+      "title": "The Will of Ohara! The Inherited Research",
+      "aired": "2024-03-17"
+    },
+    {
+      "ep": 1098,
+      "type": "manga_canon",
+      "title": "The Eccentric Dream of a Genius!",
+      "aired": "2024-03-24"
+    },
+    {
+      "ep": 1099,
+      "type": "manga_canon",
+      "title": "Preparations for Interception! Rob Lucci Strikes!",
+      "aired": "2024-03-31"
+    },
+    {
+      "ep": 1100,
+      "type": "manga_canon",
+      "title": "Powers on a Different Level! Luffy vs. Lucci!",
+      "aired": "2024-04-07"
+    },
+    {
+      "ep": 1101,
+      "type": "manga_canon",
+      "title": "The Strongest Form of Humanity! The Seraphim's Powers!",
+      "aired": "2024-04-21"
+    },
+    {
+      "ep": 1102,
+      "type": "manga_canon",
+      "title": "Sinister Schemes! The Operation to Escape Egghead",
+      "aired": "2024-04-28"
+    },
+    {
+      "ep": 1103,
+      "type": "manga_canon",
+      "title": "Turn Back My Father! Bonney's Futile Wish!",
+      "aired": "2024-05-05"
+    },
+    {
+      "ep": 1104,
+      "type": "manga_canon",
+      "title": "A Desperate Situation! The Seraphim's All-out Attack!",
+      "aired": "2024-05-12"
+    },
+    {
+      "ep": 1105,
+      "type": "manga_canon",
+      "title": "A Beautiful Act of Treason! The Spy, Stussy",
+      "aired": "2024-05-19"
+    },
+    {
+      "ep": 1106,
+      "type": "manga_canon",
+      "title": "Trouble Occurs! Seek Dr. Vegapunk!",
+      "aired": "2024-05-26"
+    },
+    {
+      "ep": 1107,
+      "type": "manga_canon",
+      "title": "A Shudder! The Evil Hand Creeping Up on the Laboratory",
+      "aired": "2024-06-02"
+    },
+    {
+      "ep": 1108,
+      "type": "manga_canon",
+      "title": "Incomprehensible! The Seraphim's Rebellion!",
+      "aired": "2024-06-09"
+    },
+    {
+      "ep": 1109,
+      "type": "manga_canon",
+      "title": "A Tough Decision! An Unusual United Front!",
+      "aired": "2024-06-23"
+    },
+    {
+      "ep": 1110,
+      "type": "manga_canon",
+      "title": "Survive! Deadly Combat with the Strongest Form of Humanity!",
+      "aired": "2024-06-30"
+    },
+    {
+      "ep": 1111,
+      "type": "manga_canon",
+      "title": "The Second Ohara! The Mastermind's Ambition!",
+      "aired": "2024-07-07"
+    },
+    {
+      "ep": 1112,
+      "type": "manga_canon",
+      "title": "Clash! Shanks vs. Eustass Kid",
+      "aired": "2024-07-14"
+    },
+    {
+      "ep": 1113,
+      "type": "manga_canon",
+      "title": "Run, Koby! A Desperate Escape Strategy!",
+      "aired": "2024-07-28"
+    },
+    {
+      "ep": 1114,
+      "type": "manga_canon",
+      "title": "For the Beloved Pupil - The Fist of Vice Admiral Garp!",
+      "aired": "2024-08-04"
+    },
+    {
+      "ep": 1115,
+      "type": "manga_canon",
+      "title": "The Navy Surprised! The Navy Headquarters' Former Admiral, Kuzan",
+      "aired": "2024-08-11"
+    },
+    {
+      "ep": 1116,
+      "type": "manga_canon",
+      "title": "Let's Go Get It! Buggy's Big Declaration",
+      "aired": "2024-08-18"
+    },
+    {
+      "ep": 1117,
+      "type": "manga_canon",
+      "title": "Sabo Returns - The Shocking Truth to Be Told!",
+      "aired": "2024-09-01"
+    },
+    {
+      "ep": 1118,
+      "type": "manga_canon",
+      "title": "The Holy Land in Tumult! Sai and Leo's Full-Power Blow!",
+      "aired": "2024-09-08"
+    },
+    {
+      "ep": 1119,
+      "type": "manga_canon",
+      "title": "The Entrusted Message! King Cobra's Resolve",
+      "aired": "2024-09-15"
+    },
+    {
+      "ep": 1120,
+      "type": "manga_canon",
+      "title": "The World Is Shaken! The Ruler's Judgment and the Five Elders' Actions!",
+      "aired": "2024-09-22"
+    },
+    {
+      "ep": 1121,
+      "type": "manga_canon",
+      "title": "Garp and Kuzan - A Master and a Pupil's Beliefs Clash",
+      "aired": "2024-10-06"
+    },
+    {
+      "ep": 1122,
+      "type": "manga_canon",
+      "title": "The Last Lesson! Impact Inherited",
+      "aired": "2024-10-13"
+    },
+    {
+      "ep": 1123,
+      "type": "manga_canon",
+      "title": "The World Shakes! The Straw Hats' Hostage Situation",
+      "aired": "2025-04-05"
+    },
+    {
+      "ep": 1124,
+      "type": "manga_canon",
+      "title": "Completely Surrounded! The Operation to Escape Egghead",
+      "aired": "2025-04-06"
+    },
+    {
+      "ep": 1125,
+      "type": "manga_canon",
+      "title": "A Clash of Two Men's Determination! Kizaru and Sentomaru",
+      "aired": "2025-04-13"
+    },
+    {
+      "ep": 1126,
+      "type": "manga_canon",
+      "title": "Looming Despair! Admiral Kizaru's Depressing Mission",
+      "aired": "2025-04-20"
+    },
+    {
+      "ep": 1127,
+      "type": "manga_canon",
+      "title": "Luffy Vs. Kizaru! A Fierce Kaleidoscopic Battle",
+      "aired": "2025-04-27"
+    },
+    {
+      "ep": 1128,
+      "type": "manga_canon",
+      "title": "The Nightmare Strikes - Godhead of Science & Defense, St. Saturn",
+      "aired": "2025-05-04"
+    },
+    {
+      "ep": 1129,
+      "type": "manga_canon",
+      "title": "Kuma's Past - Better Off Dead in This World",
+      "aired": "2025-05-18"
+    },
+    {
+      "ep": 1130,
+      "type": "manga_canon",
+      "title": "A History Erased! God Valley of Despair",
+      "aired": "2025-05-25"
+    },
+    {
+      "ep": 1131,
+      "type": "manga_canon",
+      "title": "A Fleeting Moment of Happiness - Kumachi and Ginny",
+      "aired": "2025-06-01"
+    },
+    {
+      "ep": 1132,
+      "type": "manga_canon",
+      "title": "A Pledge to Ginny - Kuma Becomes a Father",
+      "aired": "2025-06-08"
+    },
+    {
+      "ep": 1133,
+      "type": "manga_canon",
+      "title": "To Save His Daughter - Kuma the Timid Pacifist",
+      "aired": "2025-06-15"
+    },
+    {
+      "ep": 1134,
+      "type": "manga_canon",
+      "title": "Cruel Fate - Kuma's Decision as a Father",
+      "aired": "2025-06-29"
+    },
+    {
+      "ep": 1135,
+      "type": "manga_canon",
+      "title": "To the Sea Where My Father is! The Future Bonney Chooses",
+      "aired": "2025-07-06"
+    },
+    {
+      "ep": 1136,
+      "type": "manga_canon",
+      "title": "Kuma's Life",
+      "aired": "2025-07-13"
+    },
+    {
+      "ep": 1137,
+      "type": "manga_canon",
+      "title": "I'm Sorry, Dad - Bonney's Tears and Kuma's Fist",
+      "aired": "2025-07-27"
+    },
+    {
+      "ep": 1138,
+      "type": "manga_canon",
+      "title": "Thank You, Dad - Bonney and Kuma's Warm Embrace",
+      "aired": "2025-08-03"
+    },
+    {
+      "ep": 1139,
+      "type": "manga_canon",
+      "title": "Destroy Egghead - The Buster Call is Invoked",
+      "aired": "2025-08-10"
+    },
+    {
+      "ep": 1140,
+      "type": "manga_canon",
+      "title": "An Admired Hero - The Warrior of Liberation Who Saves Bonney",
+      "aired": "2025-08-17"
+    },
+    {
+      "ep": 1141,
+      "type": "manga_canon",
+      "title": "Reliable Reinforcements! Dorry and Brogy Arrive!",
+      "aired": "2025-08-24"
+    },
+    {
+      "ep": 1142,
+      "type": "manga_canon",
+      "title": "Come in, World - Vegapunk's Message",
+      "aired": "2025-09-07"
+    },
+    {
+      "ep": 1143,
+      "type": "manga_canon",
+      "title": "Vegapunk's Secret Plan - A Tense Worldwide Broadcast",
+      "aired": "2025-09-14"
+    },
+    {
+      "ep": 1144,
+      "type": "manga_canon",
+      "title": "The Worst Nightmare - The Five Elders Come Together",
+      "aired": "2025-09-21"
+    },
+    {
+      "ep": 1145,
+      "type": "manga_canon",
+      "title": "Friends Fight Together! Luffy and the Warriors of Elbaph",
+      "aired": "2025-09-28"
+    },
+    {
+      "ep": 1146,
+      "type": "manga_canon",
+      "title": "An Imminent Threat - Stussy and Edison's Resolve",
+      "aired": "2025-10-19"
+    },
+    {
+      "ep": 1147,
+      "type": "manga_canon",
+      "title": "A Stunning Conclusion - Vegapunk's Great Prediction",
+      "aired": "2025-10-26"
+    },
+    {
+      "ep": 1148,
+      "type": "manga_canon",
+      "title": "The Lost History - Joyboy, the First Pirate",
+      "aired": "2025-11-02"
+    },
+    {
+      "ep": 1149,
+      "type": "manga_canon",
+      "title": "The Void Century - A Revelation About a Sinking World",
+      "aired": "2025-11-09"
+    },
+    {
+      "ep": 1150,
+      "type": "manga_canon",
+      "title": "Get the Ship Moving! The Iron Giant Activates",
+      "aired": "2025-11-16"
+    },
+    {
+      "ep": 1151,
+      "type": "manga_canon",
+      "title": "Her and Her Father's Dream! Bonney's Free Future",
+      "aired": "2025-11-30"
+    },
+    {
+      "ep": 1152,
+      "type": "manga_canon",
+      "title": "Her Father and Mother's Legacy! Bonney's Nika Punch",
+      "aired": "2025-12-07"
+    },
+    {
+      "ep": 1153,
+      "type": "manga_canon",
+      "title": "The Upheaval of an Era! The Color of the Supreme King That Leads Luffy",
+      "aired": "2025-12-14"
+    },
+    {
+      "ep": 1154,
+      "type": "manga_canon",
+      "title": "The Truth Behind the Secret Plan - Vegapunk Claims Victory",
+      "aired": "2025-12-21"
+    },
+    {
+      "ep": 1155,
+      "type": "manga_canon",
+      "title": "The Promised Horizon - Off to the Long-Awaited Elbaph!",
+      "aired": "2025-12-28"
+    },
+    {
+      "ep": 1156,
+      "type": "manga_canon",
+      "title": "The Long-sought Elbaph! The Big Reunion Banquet!",
+      "aired": "2026-04-05"
+    },
+    {
+      "ep": 1157,
+      "type": "manga_canon",
+      "title": "Nami in a Fix! An Adventure in Block Kingdom",
+      "aired": "2026-04-12"
+    },
+    {
+      "ep": 1158,
+      "type": "manga_canon",
+      "title": "A Quest in the Land of Mystery! The Secret of the Sun God",
+      "aired": "2026-04-19"
+    },
+    {
+      "ep": 1159,
+      "type": "manga_canon",
+      "title": "Destroy the Miniature Garden - Escape Block Kingdom",
+      "aired": "2026-04-26"
+    },
+    {
+      "ep": 1160,
+      "type": "manga_canon",
+      "title": "An Encounter on a Snowfield - Loki, the Accursed Prince",
+      "aired": "2026-05-03"
+    },
+    {
+      "ep": 1161,
+      "type": "manga_canon",
+      "title": "A Dangerous Deal! Loki of the Underworld and Luffy",
+      "aired": "2026-05-10"
+    },
+    {
+      "ep": 1162,
+      "type": "manga_canon",
+      "title": "A Gargantuan Wave of Emotion - The Dreamlike Scenery of Elbaph",
+      "aired": "2026-05-17"
+    },
+    {
+      "ep": 1163,
+      "type": "manga_canon",
+      "title": "I Want You to Praise Me - The Reunion of Robin and Saul",
+      "aired": "2026-05-24"
+    },
+    {
+      "ep": 1164,
+      "type": "manga_canon",
+      "title": "Saul's Resolve - The Inherited Will of Ohara",
+      "aired": "2026-05-31"
+    },
+    {
+      "ep": 1165,
+      "type": "manga_canon",
+      "title": "A Welcome with Friends' Cups and Intruders Seeking Loki",
+      "aired": "2026-06-07"
+    },
+    {
+      "ep": 1166,
+      "type": "manga_canon",
+      "title": "Encountering Loki - Gunko of the Knights of God",
+      "aired": "2026-06-14"
+    },
+    {
+      "ep": 1167,
+      "type": "manga_canon",
+      "title": "Shamrock Appears - Commander of the Knights of God",
+      "aired": "2026-06-21"
+    },
+    {
+      "ep": 1168,
+      "type": "manga_canon",
+      "title": "Ancient History - The Harley Passed Down by Elbaph",
+      "aired": "2026-06-28"
+    }
+  ]
+}
