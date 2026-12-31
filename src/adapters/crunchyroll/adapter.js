@@ -26,6 +26,7 @@ import {
 } from '../../core/episode-matcher.js';
 import {
   SESSION_CHAIN_KEY,
+  SESSION_SEASONS_KEY,
   SESSION_TOAST_KEY,
   allowEpisodeInSession,
   isEpisodeAllowedInSession,
@@ -35,6 +36,156 @@ import {
 } from '../../core/storage.js';
 import { showToast } from '../../ui/toast.js';
 import { removeBadge, renderBadge } from '../../ui/badge.js';
+
+const CR_MAX_EPISODE_META_CACHE = 500;
+const CR_MAX_SERIES_SEASONS_CACHE = 5;
+const CR_MAX_SEASON_EPISODES_CACHE = 20;
+const CR_SESSION_SEASONS_MAX_ENTRIES = 3;
+const CR_SESSION_SEASONS_TTL_MS = 30 * 60 * 1000;
+const CR_DEFAULT_CMS_TIMEOUT_MS = 8000;
+const CR_DEFAULT_SEASON_CONCURRENCY = 6;
+
+const CR_STRONG_VERIFY_REASONS = new Set([
+  'verified-by-airdate',
+  'verified-by-title',
+  'fingerprinted-by-airdate',
+  'fingerprinted-by-title',
+]);
+
+function crLruGet(map, key) {
+  if (!map.has(key)) return undefined;
+  const val = map.get(key);
+  map.delete(key);
+  map.set(key, val);
+  return val;
+}
+
+function crLruSet(map, key, value, maxSize) {
+  if (map.has(key)) map.delete(key);
+  map.set(key, value);
+  while (map.size > maxSize) {
+    const oldestKey = map.keys().next().value;
+    map.delete(oldestKey);
+  }
+}
+
+async function crMapWithConcurrency(items, concurrency, worker, signal) {
+  const results = new Array(items.length);
+  if (items.length === 0) return results;
+  const limit = Math.max(1, Math.min(concurrency, items.length));
+  let nextIdx = 0;
+
+  async function runWorker() {
+    while (nextIdx < items.length) {
+      if (signal && signal.aborted) return;
+      const idx = nextIdx++;
+      results[idx] = await worker(items[idx], idx);
+    }
+  }
+
+  const workers = [];
+  for (let i = 0; i < limit; i++) {
+    workers.push(runWorker());
+  }
+  await Promise.all(workers);
+  return results;
+}
+
+function crSelectSeasonsToFetch(allSeasons, audioLocale, currentSeasonId) {
+  if (!Array.isArray(allSeasons) || allSeasons.length === 0) return [];
+
+  const matchesLocale = (s, loc) => {
+    if (!loc) return true;
+    if (s.audio_locale === loc) return true;
+    if (Array.isArray(s.audio_locales) && s.audio_locales.includes(loc)) return true;
+    if (Array.isArray(s.versions) && s.versions.some((v) => v.audio_locale === loc)) return true;
+    return false;
+  };
+
+  const sortBySeasonNum = (arr) =>
+    arr.slice().sort((a, b) => (Number(a.season_number) || 0) - (Number(b.season_number) || 0));
+
+  if (audioLocale) {
+    const matching = allSeasons.filter((s) => s && matchesLocale(s, audioLocale));
+    if (matching.length > 0) return sortBySeasonNum(matching);
+  }
+
+  // Avoid hammering dozens of unmatched dub seasons when audioLocale is absent or unmatched:
+  // 1. Prefer seasons matching currentSeasonId's audio_locale when available.
+  if (currentSeasonId) {
+    const curSeason = allSeasons.find(
+      (s) =>
+        s &&
+        (s.id === currentSeasonId ||
+          (Array.isArray(s.versions) && s.versions.some((v) => v.guid === currentSeasonId)))
+    );
+    const curLocale =
+      curSeason?.audio_locale ||
+      (Array.isArray(curSeason?.versions)
+        ? curSeason.versions.find((v) => v.guid === currentSeasonId)?.audio_locale
+        : '');
+    if (curLocale) {
+      const curMatching = allSeasons.filter((s) => s && matchesLocale(s, curLocale));
+      if (curMatching.length > 0) return sortBySeasonNum(curMatching);
+    }
+  }
+
+  // 2. If multiple distinct locales exist across seasons, pick ja-JP (or the first locale seen).
+  const locales = new Set(allSeasons.map((s) => s?.audio_locale).filter(Boolean));
+  if (locales.size > 1) {
+    const preferredLocale = locales.has('ja-JP') ? 'ja-JP' : locales.values().next().value;
+    const preferred = allSeasons.filter((s) => s && matchesLocale(s, preferredLocale));
+    if (preferred.length > 0) return sortBySeasonNum(preferred);
+  }
+
+  return sortBySeasonNum(allSeasons.filter(Boolean));
+}
+
+function crCompactSeasonsForStorage(orderedSeasons) {
+  return orderedSeasons.map((s) => ({
+    id: s.id,
+    rawId: s.rawId,
+    seasonNumber: s.seasonNumber,
+    title: s.title || '',
+    episodes: (s.episodes || []).map((e) => ({
+      id: e.id,
+      slugTitle: e.slugTitle || '',
+      title: e.title || '',
+      seasonId: e.seasonId || s.id,
+      seasonNumber: e.seasonNumber || s.seasonNumber || 0,
+      aired: e.aired || '',
+      episodeNumber: e.episodeNumber,
+    })),
+  }));
+}
+
+function crReadSessionSeasonsStore() {
+  const raw = readSessionJson(SESSION_SEASONS_KEY, null);
+  if (!Array.isArray(raw)) return [];
+  const now = Date.now();
+  return raw.filter(
+    (entry) =>
+      entry &&
+      typeof entry.key === 'string' &&
+      Array.isArray(entry.seasons) &&
+      entry.seasons.length > 0 &&
+      now - (Number(entry.ts) || 0) <= CR_SESSION_SEASONS_TTL_MS
+  );
+}
+
+function crWriteSessionSeasonsStore(entries) {
+  let list = entries.slice(-CR_SESSION_SEASONS_MAX_ENTRIES);
+  while (list.length > 0) {
+    try {
+      sessionStorage.setItem(SESSION_SEASONS_KEY, JSON.stringify(list));
+      return true;
+    } catch (_) {
+      // QuotaExceededError or restricted storage — evict oldest entry and retry
+      list = list.slice(1);
+    }
+  }
+  return false;
+}
 
 export function getLocalePrefix(pathname = window.location.pathname) {
   const m = String(pathname).match(/^(\/[a-z]{2}(?:-[a-z]{2})?)(?=\/(?:watch|series)\/)/i);
@@ -110,6 +261,8 @@ export function createCrunchyrollController({
   dataClient,
   onStatusChange = null,
   fetchImpl = null,
+  cmsTimeoutMs = CR_DEFAULT_CMS_TIMEOUT_MS,
+  seasonConcurrency = CR_DEFAULT_SEASON_CONCURRENCY,
 }) {
   const doFetch =
     typeof fetchImpl === 'function'
@@ -118,15 +271,21 @@ export function createCrunchyrollController({
         ? window.fetch.bind(window)
         : (...args) => fetch(...args);
   let capturedAuthHeader = null;
-  const episodeMetaCache = new Map(); // episodeId -> normalized episode
-  const seriesSeasonsCache = new Map(); // `${seriesId}|${audioLocale}` -> orderedSeasons[]
+  const episodeMetaCache = new Map(); // LRU (max 500): episodeId -> normalized episode
+  const seriesSeasonsCache = new Map(); // LRU (max 5): `${seriesId}|${audioLocale}` -> orderedSeasons[]
+  const seasonEpisodesCache = new Map(); // LRU (max 20): seasonId -> normalized episodes[]
+  const inFlightSeasons = new Map(); // cacheKey -> { promise, controller, waiters }
 
   let debounceTimer = null;
-  let isEvaluating = false;
+  let evalGeneration = 0;
+  let activeEvalEpisodeId = null;
+  let activeEvalAbortController = null;
   let lastSkippedEpisodeId = null;
   let lastSkippedDomSignature = null;
   let lastSkipAt = 0;
   let evaluatedSafeEpisodeId = null;
+  let urlCheckInterval = null;
+  let mutationObserver = null;
   let lastEmittedStatus = null;
 
   let currentStatus = {
@@ -170,7 +329,7 @@ export function createCrunchyrollController({
     }
   }
 
-  function ingestCmsPayload(payload) {
+  function ingestCmsPayload(payload, sourceUrl = '') {
     if (!payload || typeof payload !== 'object') return;
     const items = Array.isArray(payload)
       ? payload
@@ -179,123 +338,372 @@ export function createCrunchyrollController({
         : payload.data
           ? [payload.data]
           : [];
+    const normalizedBatch = [];
     for (const item of items) {
       if (item && (item.type === 'episode' || item.episode_metadata || item.episode_number !== undefined)) {
         const norm = normalizeCmsEpisode(item);
         if (norm && norm.id && norm.episodeNumber !== null) {
-          episodeMetaCache.set(norm.id, norm);
+          crLruSet(episodeMetaCache, norm.id, norm, CR_MAX_EPISODE_META_CACHE);
+          normalizedBatch.push(norm);
         }
+      }
+    }
+    if (sourceUrl && normalizedBatch.length > 0) {
+      const seasonMatch = String(sourceUrl).match(/\/content\/v2\/cms\/seasons\/([^/?]+)\/episodes/i);
+      if (seasonMatch) {
+        try {
+          const sid = decodeURIComponent(seasonMatch[1]);
+          crLruSet(seasonEpisodesCache, sid, normalizedBatch, CR_MAX_SEASON_EPISODES_CACHE);
+        } catch (_) {}
       }
     }
   }
 
-  async function cmsGetJson(pathWithQuery) {
+  function getCachedOrderedSeasons(seriesId, audioLocale) {
+    if (!seriesId) return null;
+    const cacheKey = `${seriesId}|${audioLocale || 'any'}`;
+    const mem = crLruGet(seriesSeasonsCache, cacheKey);
+    if (mem) return mem;
+
+    const entries = crReadSessionSeasonsStore();
+    const idx = entries.findIndex((e) => e.key === cacheKey);
+    if (idx >= 0) {
+      const hit = entries[idx];
+      crLruSet(seriesSeasonsCache, cacheKey, hit.seasons, CR_MAX_SERIES_SEASONS_CACHE);
+      // Refresh LRU order in sessionStorage
+      entries.splice(idx, 1);
+      entries.push({ ...hit, ts: Date.now() });
+      crWriteSessionSeasonsStore(entries);
+      return hit.seasons;
+    }
+    return null;
+  }
+
+  function persistOrderedSeasons(cacheKey, orderedSeasons) {
+    crLruSet(seriesSeasonsCache, cacheKey, orderedSeasons, CR_MAX_SERIES_SEASONS_CACHE);
+    const entries = crReadSessionSeasonsStore().filter((e) => e.key !== cacheKey);
+    entries.push({
+      key: cacheKey,
+      ts: Date.now(),
+      seasons: crCompactSeasonsForStorage(orderedSeasons),
+    });
+    crWriteSessionSeasonsStore(entries);
+  }
+
+  async function cmsGetJson(pathWithQuery, { signal = null, timeoutMs = cmsTimeoutMs, outStatus = null } = {}) {
     if (!capturedAuthHeader) return null;
+    if (signal && signal.aborted) return null;
+
     const sep = pathWithQuery.includes('?') ? '&' : '?';
     const url = pathWithQuery.startsWith('http')
       ? pathWithQuery
       : `${window.location.origin}${pathWithQuery}${sep}locale=en-US`;
-    const res = await doFetch(url, {
-      credentials: 'include',
-      headers: {
-        Authorization: capturedAuthHeader,
-        Accept: 'application/json',
-      },
-    });
-    if (!res.ok) return null;
-    return res.json();
+
+    const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    let timerId = null;
+
+    const onExternalAbort = () => {
+      try {
+        controller?.abort();
+      } catch (_) {}
+    };
+
+    if (controller) {
+      if (signal) {
+        if (signal.aborted) {
+          controller.abort();
+          return null;
+        }
+        signal.addEventListener('abort', onExternalAbort, { once: true });
+      }
+      if (timeoutMs > 0) {
+        timerId = setTimeout(() => {
+          if (outStatus) outStatus.timedOut = true;
+          try {
+            controller.abort();
+          } catch (_) {}
+        }, timeoutMs);
+      }
+    }
+
+    try {
+      const fetchOpts = {
+        credentials: 'include',
+        headers: {
+          Authorization: capturedAuthHeader,
+          Accept: 'application/json',
+        },
+      };
+      if (controller) fetchOpts.signal = controller.signal;
+      const res = await doFetch(url, fetchOpts);
+      if (!res.ok) return null;
+      return await res.json();
+    } catch (_) {
+      return null;
+    } finally {
+      if (timerId !== null) clearTimeout(timerId);
+      if (signal && controller) {
+        try {
+          signal.removeEventListener('abort', onExternalAbort);
+        } catch (_) {}
+      }
+    }
   }
 
-  async function fetchEpisodeMetaViaCms(episodeId) {
+  async function fetchEpisodeMetaViaCms(episodeId, signal = null) {
     if (!episodeId) return null;
-    if (episodeMetaCache.has(episodeId)) return episodeMetaCache.get(episodeId);
+    const cached = crLruGet(episodeMetaCache, episodeId);
+    if (cached) return cached;
     if (!capturedAuthHeader) return null;
+    if (signal && signal.aborted) return null;
 
     for (const path of [
       `/content/v2/cms/objects/${encodeURIComponent(episodeId)}`,
       `/content/v2/cms/episodes/${encodeURIComponent(episodeId)}`,
     ]) {
+      if (signal && signal.aborted) return null;
+      const status = { timedOut: false };
       try {
-        const json = await cmsGetJson(path);
+        const json = await cmsGetJson(path, { signal, outStatus: status });
+        if (signal && signal.aborted) return null;
         ingestCmsPayload(json);
-        if (episodeMetaCache.has(episodeId)) return episodeMetaCache.get(episodeId);
+        const found = crLruGet(episodeMetaCache, episodeId);
+        if (found) return found;
+        // If the primary endpoint timed out (hung/blackholed CMS), fail fast to DOM fallback
+        if (status.timedOut) break;
       } catch (_) {}
     }
     return null;
   }
 
-  async function loadOrderedSeasonsForSeries(seriesId, audioLocale, currentSeasonId) {
-    const cacheKey = `${seriesId}|${audioLocale || 'any'}`;
-    if (seriesSeasonsCache.has(cacheKey)) {
-      return seriesSeasonsCache.get(cacheKey);
+  async function loadSingleSeasonEpisodes(seasonId, seasonNumber = 0, seasonTitle = '', signal = null) {
+    if (!seasonId || !capturedAuthHeader) return null;
+    if (signal && signal.aborted) return null;
+
+    const cachedEps = crLruGet(seasonEpisodesCache, seasonId);
+    if (cachedEps) {
+      return {
+        id: seasonId,
+        rawId: seasonId,
+        seasonNumber: Number(seasonNumber) || 0,
+        title: seasonTitle || '',
+        episodes: cachedEps,
+      };
     }
-    if (!capturedAuthHeader || !seriesId) return [];
 
-    const orderedSeasons = [];
+    const epRes = await cmsGetJson(`/content/v2/cms/seasons/${encodeURIComponent(seasonId)}/episodes`, { signal });
+    if (signal && signal.aborted) return null;
+    if (!epRes || !Array.isArray(epRes.data)) return null;
+
+    const eps = epRes.data.map(normalizeCmsEpisode).filter((e) => e && e.id);
+    for (const e of eps) {
+      crLruSet(episodeMetaCache, e.id, e, CR_MAX_EPISODE_META_CACHE);
+    }
+    crLruSet(seasonEpisodesCache, seasonId, eps, CR_MAX_SEASON_EPISODES_CACHE);
+    return {
+      id: seasonId,
+      rawId: seasonId,
+      seasonNumber: Number(seasonNumber) || 0,
+      title: seasonTitle || '',
+      episodes: eps,
+    };
+  }
+
+  async function fetchOrderedSeasonsImpl(seriesId, audioLocale, currentSeasonId, cacheKey, sharedSignal) {
+    let orderedSeasons = [];
+    let seasonsListSucceeded = false;
+
     try {
-      const seasonsRes = await cmsGetJson(`/content/v2/cms/series/${encodeURIComponent(seriesId)}/seasons`);
+      const seasonsRes = await cmsGetJson(`/content/v2/cms/series/${encodeURIComponent(seriesId)}/seasons`, {
+        signal: sharedSignal,
+      });
+      if (sharedSignal && sharedSignal.aborted) return [];
+
       const allSeasons = Array.isArray(seasonsRes?.data) ? seasonsRes.data : [];
-
-      const matching = allSeasons
-        .filter((s) => {
-          if (!audioLocale) return true;
-          if (s.audio_locale === audioLocale) return true;
-          if (Array.isArray(s.audio_locales) && s.audio_locales.includes(audioLocale)) return true;
-          if (Array.isArray(s.versions) && s.versions.some((v) => v.audio_locale === audioLocale)) return true;
-          return false;
-        })
-        .sort((a, b) => (Number(a.season_number) || 0) - (Number(b.season_number) || 0));
-
-      const chosen = matching.length > 0 ? matching : allSeasons;
-
-      for (const s of chosen) {
-        if (!s || !s.id) continue;
-        let fetchSeasonId = s.id;
-        if (audioLocale && Array.isArray(s.versions)) {
-          const ver = s.versions.find((v) => v.audio_locale === audioLocale && v.guid);
-          if (ver) fetchSeasonId = ver.guid;
-        }
-        try {
-          const epRes = await cmsGetJson(`/content/v2/cms/seasons/${encodeURIComponent(fetchSeasonId)}/episodes`);
-          const eps = (epRes?.data || [])
-            .map(normalizeCmsEpisode)
-            .filter((e) => e && e.id);
-          for (const e of eps) {
-            episodeMetaCache.set(e.id, e);
-          }
-          orderedSeasons.push({
-            id: fetchSeasonId,
-            rawId: s.id,
-            seasonNumber: Number(s.season_number) || 0,
-            title: s.title || '',
-            episodes: eps,
-          });
-        } catch (_) {}
+      if (allSeasons.length > 0) {
+        seasonsListSucceeded = true;
+        const chosen = crSelectSeasonsToFetch(allSeasons, audioLocale, currentSeasonId);
+        const fetched = await crMapWithConcurrency(
+          chosen,
+          seasonConcurrency,
+          async (s) => {
+            if (!s || !s.id) return null;
+            if (sharedSignal && sharedSignal.aborted) return null;
+            let fetchSeasonId = s.id;
+            if (audioLocale && Array.isArray(s.versions)) {
+              const ver = s.versions.find((v) => v.audio_locale === audioLocale && v.guid);
+              if (ver) fetchSeasonId = ver.guid;
+            }
+            const cachedEps = crLruGet(seasonEpisodesCache, fetchSeasonId);
+            if (cachedEps) {
+              return {
+                id: fetchSeasonId,
+                rawId: s.id,
+                seasonNumber: Number(s.season_number) || 0,
+                title: s.title || '',
+                episodes: cachedEps,
+              };
+            }
+            const epRes = await cmsGetJson(
+              `/content/v2/cms/seasons/${encodeURIComponent(fetchSeasonId)}/episodes`,
+              { signal: sharedSignal }
+            );
+            if (sharedSignal && sharedSignal.aborted) return null;
+            if (!epRes || !Array.isArray(epRes.data)) return null;
+            const eps = epRes.data.map(normalizeCmsEpisode).filter((e) => e && e.id);
+            for (const e of eps) {
+              crLruSet(episodeMetaCache, e.id, e, CR_MAX_EPISODE_META_CACHE);
+            }
+            crLruSet(seasonEpisodesCache, fetchSeasonId, eps, CR_MAX_SEASON_EPISODES_CACHE);
+            return {
+              id: fetchSeasonId,
+              rawId: s.id,
+              seasonNumber: Number(s.season_number) || 0,
+              title: s.title || '',
+              episodes: eps,
+            };
+          },
+          sharedSignal
+        );
+        if (sharedSignal && sharedSignal.aborted) return [];
+        orderedSeasons = fetched.filter(Boolean);
       }
     } catch (_) {}
 
     // Fallback: if /seasons failed, at least load current season's episodes
-    if (orderedSeasons.length === 0 && currentSeasonId) {
-      try {
-        const epRes = await cmsGetJson(`/content/v2/cms/seasons/${encodeURIComponent(currentSeasonId)}/episodes`);
-        const eps = (epRes?.data || []).map(normalizeCmsEpisode).filter((e) => e && e.id);
-        for (const e of eps) episodeMetaCache.set(e.id, e);
-        orderedSeasons.push({
-          id: currentSeasonId,
-          rawId: currentSeasonId,
-          seasonNumber: 1,
-          title: '',
-          episodes: eps,
-        });
-      } catch (_) {}
+    if (orderedSeasons.length === 0 && currentSeasonId && !(sharedSignal && sharedSignal.aborted)) {
+      const single = await loadSingleSeasonEpisodes(currentSeasonId, 1, '', sharedSignal);
+      if (single && !(sharedSignal && sharedSignal.aborted)) {
+        orderedSeasons = [single];
+      }
     }
 
-    if (orderedSeasons.length > 0) {
-      seriesSeasonsCache.set(cacheKey, orderedSeasons);
+    if (seasonsListSucceeded && orderedSeasons.length > 0 && !(sharedSignal && sharedSignal.aborted)) {
+      persistOrderedSeasons(cacheKey, orderedSeasons);
     }
     return orderedSeasons;
   }
 
+  async function loadOrderedSeasonsForSeries(seriesId, audioLocale, currentSeasonId, signal = null) {
+    if (!capturedAuthHeader || !seriesId) return [];
+    if (signal && signal.aborted) return [];
+
+    const cached = getCachedOrderedSeasons(seriesId, audioLocale);
+    if (cached) return cached;
+
+    const cacheKey = `${seriesId}|${audioLocale || 'any'}`;
+    let entry = inFlightSeasons.get(cacheKey);
+    if (!entry) {
+      const sharedController = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      entry = {
+        controller: sharedController,
+        waiters: 0,
+        promise: null,
+      };
+      entry.promise = fetchOrderedSeasonsImpl(
+        seriesId,
+        audioLocale,
+        currentSeasonId,
+        cacheKey,
+        sharedController ? sharedController.signal : null
+      ).finally(() => {
+        if (inFlightSeasons.get(cacheKey) === entry) {
+          inFlightSeasons.delete(cacheKey);
+        }
+      });
+      inFlightSeasons.set(cacheKey, entry);
+    }
+
+    entry.waiters++;
+    let released = false;
+    const releaseWaiter = (didAbort) => {
+      if (released) return;
+      released = true;
+      entry.waiters--;
+      if (didAbort && entry.waiters <= 0 && entry.controller) {
+        try {
+          entry.controller.abort();
+        } catch (_) {}
+      }
+    };
+
+    if (!signal) {
+      try {
+        return await entry.promise;
+      } finally {
+        releaseWaiter(false);
+      }
+    }
+
+    let onAbort = null;
+    const abortPromise = new Promise((resolve) => {
+      onAbort = () => {
+        releaseWaiter(true);
+        resolve([]);
+      };
+      if (signal.aborted) {
+        onAbort();
+      } else {
+        signal.addEventListener('abort', onAbort, { once: true });
+      }
+    });
+
+    try {
+      return await Promise.race([entry.promise, abortPromise]);
+    } finally {
+      if (onAbort) {
+        try {
+          signal.removeEventListener('abort', onAbort);
+        } catch (_) {}
+      }
+      releaseWaiter(signal.aborted);
+    }
+  }
+
+  /**
+   * Look up the Crunchyroll episode object for `targetAbsoluteEp` using the O(1)/WeakMap-indexed
+   * `findTargetEpisodeInSeasons` matcher. When `partial: true` (single current-season lookup),
+   * requires strong title/air-date verification if the season looks like a per-season reset
+   * (S2+ starting at Ep 1) so we never mis-jump without full season offsets.
+   */
+  function findTargetEpisodeForSkip(
+    orderedSeasons,
+    currentMeta,
+    targetAbsoluteEp,
+    showDetails,
+    { partial = false } = {}
+  ) {
+    if (!Array.isArray(orderedSeasons) || orderedSeasons.length === 0) return null;
+
+    let requireStrongVerify = false;
+    if (partial && orderedSeasons.length === 1) {
+      const season = orderedSeasons[0];
+      const intEps = (season.episodes || [])
+        .map((e) => e.episodeNumber)
+        .filter((n) => Number.isInteger(n) && n > 0);
+      const minInSeason = intEps.length > 0 ? Math.min(...intEps) : 1;
+      const seasonNum = Number(currentMeta?.seasonNumber || season.seasonNumber || 0);
+      if (seasonNum > 1 && minInSeason <= 1) {
+        requireStrongVerify = true;
+      }
+    }
+
+    const candidate = findTargetEpisodeInSeasons({
+      orderedSeasons,
+      targetAbsoluteEp,
+      showDetails,
+    });
+    if (!candidate) return null;
+
+    if (requireStrongVerify) {
+      const res = resolveAbsoluteEpisode({ currentMeta: candidate, orderedSeasons, showDetails });
+      if (!(res.epNum === targetAbsoluteEp && res.verified && CR_STRONG_VERIFY_REASONS.has(res.reason))) {
+        return null;
+      }
+    }
+
+    return candidate;
+  }
   function getDomSignature() {
     const h1 =
       document.querySelector('.erc-current-media-info h1')?.textContent ||
@@ -439,9 +847,28 @@ export function createCrunchyrollController({
     });
   }
 
+  function abortActiveEvaluation() {
+    if (activeEvalAbortController) {
+      try {
+        activeEvalAbortController.abort();
+      } catch (_) {}
+      activeEvalAbortController = null;
+    }
+    activeEvalEpisodeId = null;
+    evalGeneration++;
+  }
+
+  function cancelStaleEvaluationForCurrentUrl() {
+    const epId = getWatchEpisodeId();
+    if (activeEvalAbortController && activeEvalEpisodeId && epId !== activeEvalEpisodeId) {
+      abortActiveEvaluation();
+    }
+  }
+
   async function evaluateCurrentPage(force = false) {
     const episodeId = getWatchEpisodeId();
     if (!episodeId) {
+      abortActiveEvaluation();
       removeBadge();
       publishStatus({ state: 'not-watching', episodeId: null });
       return;
@@ -450,19 +877,39 @@ export function createCrunchyrollController({
     maybeShowPendingToast(episodeId);
 
     if (!force && episodeId === evaluatedSafeEpisodeId) return;
-    if (isEvaluating) return;
     if (!force && episodeId === lastSkippedEpisodeId && Date.now() - lastSkipAt < 4000) return;
 
-    isEvaluating = true;
+    // If an evaluation is already running for THIS exact episode and not forced, don't duplicate it.
+    // If an evaluation is running for a DIFFERENT episode (stale SPA nav) or forced, abort it immediately!
+    if (activeEvalAbortController) {
+      if (!force && activeEvalEpisodeId === episodeId) return;
+      abortActiveEvaluation();
+    }
+
+    const generation = ++evalGeneration;
+    const evalController = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    const signal = evalController ? evalController.signal : null;
+    activeEvalEpisodeId = episodeId;
+    activeEvalAbortController = evalController;
+
+    const isStale = () =>
+      generation !== evalGeneration ||
+      Boolean(signal && signal.aborted) ||
+      getWatchEpisodeId() !== episodeId;
+
     try {
       const settings = await loadSettings(storage);
+      if (isStale()) return;
+
       const [indexData, mappings] = await Promise.all([
         dataClient.getIndex(),
         dataClient.getCrunchyrollMappings(),
       ]);
+      if (isStale()) return;
 
       // 1. Prefer CMS metadata keyed directly to the URL's episodeId
-      let meta = await fetchEpisodeMetaViaCms(episodeId);
+      let meta = await fetchEpisodeMetaViaCms(episodeId, signal);
+      if (isStale()) return;
       let detectionMode = meta ? 'cms' : 'dom';
 
       if (!meta) {
@@ -510,19 +957,44 @@ export function createCrunchyrollController({
 
       const showSummary = indexData?.shows?.[resolved.slug] || null;
       const showDetails = await dataClient.getShowDetails(resolved.slug);
+      if (isStale()) return;
       const showTitle = showSummary?.title || showDetails?.title || meta.seriesTitle || resolved.slug;
 
-      // Load season layout when CMS is available so we can handle S2 E1 resets & 1-hop skips
+      // 2. Lazy season loading: start from memory/sessionStorage cache (0 network requests).
       let orderedSeasons = [];
       if (detectionMode === 'cms' && meta.seriesId) {
-        orderedSeasons = await loadOrderedSeasonsForSeries(meta.seriesId, meta.audioLocale, meta.seasonId);
+        orderedSeasons = getCachedOrderedSeasons(meta.seriesId, meta.audioLocale) || [];
       }
 
-      const epResolution = resolveAbsoluteEpisode({
+      let epResolution = resolveAbsoluteEpisode({
         currentMeta: meta,
         orderedSeasons,
         showDetails,
       });
+
+      // Only load full season layout BEFORE classification when numbering could be a per-season
+      // reset (seasonNumber !== 1) and title/air-date didn't positively verify the episode number.
+      const needsSeasonsForVerification =
+        detectionMode === 'cms' &&
+        Boolean(meta.seriesId) &&
+        orderedSeasons.length === 0 &&
+        meta.seasonNumber !== 1 &&
+        (!epResolution.verified || !CR_STRONG_VERIFY_REASONS.has(epResolution.reason));
+
+      if (needsSeasonsForVerification) {
+        orderedSeasons = await loadOrderedSeasonsForSeries(
+          meta.seriesId,
+          meta.audioLocale,
+          meta.seasonId,
+          signal
+        );
+        if (isStale()) return;
+        epResolution = resolveAbsoluteEpisode({
+          currentMeta: meta,
+          orderedSeasons,
+          showDetails,
+        });
+      }
 
       const absEp = epResolution.epNum;
       const classified = classifyEpisode(showSummary, showDetails, absEp);
@@ -531,6 +1003,8 @@ export function createCrunchyrollController({
         autoSkipAllowed &&
         epResolution.verified &&
         shouldSkipType(classified.type, settings.watchMode);
+
+      if (isStale()) return;
 
       publishStatus({
         state: shouldSkip ? 'skipping' : 'watching',
@@ -605,30 +1079,75 @@ export function createCrunchyrollController({
               rangeEnd: block.end,
             };
 
+      // Stop the filler video immediately while resolving the 1-hop destination
+      pauseVideos();
+
+      // 3. 1-hop instant CMS jump directly to the next canon/mixed episode!
+      let target = null;
+      if (block.nextWatchableEp) {
+        if (orderedSeasons.length > 0) {
+          target = findTargetEpisodeForSkip(orderedSeasons, meta, block.nextWatchableEp, showDetails);
+        }
+
+        // Step A: Current-season-first lookup (1 CMS request handles most intra-season skips!)
+        if (!target && detectionMode === 'cms' && meta.seasonId && orderedSeasons.length === 0) {
+          const currentSeason = await loadSingleSeasonEpisodes(
+            meta.seasonId,
+            meta.seasonNumber,
+            meta.seasonTitle,
+            signal
+          );
+          if (isStale()) return;
+          if (currentSeason && currentSeason.episodes.length > 0) {
+            target = findTargetEpisodeForSkip(
+              [currentSeason],
+              meta,
+              block.nextWatchableEp,
+              showDetails,
+              { partial: true }
+            );
+          }
+        }
+
+        // Step B: Cross-season lookup — fetch remaining seasons in parallel with bounded concurrency
+        if (!target && detectionMode === 'cms' && meta.seriesId && orderedSeasons.length === 0) {
+          orderedSeasons = await loadOrderedSeasonsForSeries(
+            meta.seriesId,
+            meta.audioLocale,
+            meta.seasonId,
+            signal
+          );
+          if (isStale()) return;
+          if (orderedSeasons.length > 0) {
+            target = findTargetEpisodeForSkip(orderedSeasons, meta, block.nextWatchableEp, showDetails);
+          }
+        }
+      }
+
+      if (isStale()) return;
+      if (isEpisodeAllowedInSession(resolved.slug, absEp, episodeId)) {
+        evaluatedSafeEpisodeId = episodeId;
+        lastSkippedDomSignature = null;
+        writeSessionJson(SESSION_CHAIN_KEY, null);
+        return;
+      }
+
       lastSkippedEpisodeId = episodeId;
       lastSkippedDomSignature = getDomSignature();
       lastSkipAt = Date.now();
       pauseVideos();
 
-      // 1-hop instant CMS jump directly to the next canon/mixed episode!
-      if (block.nextWatchableEp && orderedSeasons.length > 0) {
-        const target = findTargetEpisodeInSeasons({
-          orderedSeasons,
-          targetAbsoluteEp: block.nextWatchableEp,
-          showDetails,
+      if (target && target.id && target.id !== episodeId) {
+        writeSessionJson(SESSION_CHAIN_KEY, null);
+        writeSessionJson(SESSION_TOAST_KEY, {
+          ...originalFrom,
+          toEp: block.nextWatchableEp,
+          ts: Date.now(),
         });
-        if (target && target.id && target.id !== episodeId) {
-          writeSessionJson(SESSION_CHAIN_KEY, null);
-          writeSessionJson(SESSION_TOAST_KEY, {
-            ...originalFrom,
-            toEp: block.nextWatchableEp,
-            ts: Date.now(),
-          });
-          const prefix = getLocalePrefix();
-          const slugPart = target.slugTitle ? `/${target.slugTitle}` : '';
-          window.location.replace(`${prefix}/watch/${target.id}${slugPart}`);
-          return;
-        }
+        const prefix = getLocalePrefix();
+        const slugPart = target.slugTitle ? `/${target.slugTitle}` : '';
+        window.location.replace(`${prefix}/watch/${target.id}${slugPart}`);
+        return;
       }
 
       // Fallback: step forward via Crunchyroll's "Next Episode" control
@@ -647,13 +1166,20 @@ export function createCrunchyrollController({
 
       if (!clickNextEpisodeFallback()) {
         setTimeout(() => {
-          if (getWatchEpisodeId() === episodeId && !isEpisodeAllowedInSession(resolved.slug, absEp, episodeId)) {
+          if (
+            generation === evalGeneration &&
+            getWatchEpisodeId() === episodeId &&
+            !isEpisodeAllowedInSession(resolved.slug, absEp, episodeId)
+          ) {
             clickNextEpisodeFallback();
           }
         }, 1200);
       }
     } finally {
-      isEvaluating = false;
+      if (generation === evalGeneration) {
+        activeEvalAbortController = null;
+        activeEvalEpisodeId = null;
+      }
     }
   }
 
@@ -666,23 +1192,28 @@ export function createCrunchyrollController({
     }, delayMs);
   }
 
-  function start() {
-    let activePort = null;
-    const pendingPorts = [];
-    let portConnected = false;
+  let boundOnMessage = null;
+  let boundCheckUrl = null;
+  let boundOnFullscreen = null;
+  let activePort = null;
+  const pendingPorts = [];
+  let portConnected = false;
 
+  function start() {
     function handleMainMessage(msg) {
       if (!msg || msg.source !== 'afs-cr-main') return;
 
       if (msg.type === 'auth' && msg.token) {
+        const authChanged = msg.token !== capturedAuthHeader;
         capturedAuthHeader = msg.token;
-        scheduleEvaluation(120);
+        if (authChanged) scheduleEvaluation(120);
       } else if (msg.type === 'cms' && msg.data) {
-        ingestCmsPayload(msg.data);
+        ingestCmsPayload(msg.data, msg.url);
         if (String(msg.url || '').includes('/cms/objects/') || String(msg.url || '').includes('/cms/episodes/')) {
           scheduleEvaluation(120);
         }
       } else if (msg.type === 'route') {
+        cancelStaleEvaluationForCurrentUrl();
         const epId = getWatchEpisodeId();
         if (epId !== evaluatedSafeEpisodeId) evaluatedSafeEpisodeId = null;
         scheduleEvaluation(180);
@@ -708,6 +1239,7 @@ export function createCrunchyrollController({
               portConnected = true;
               activePort = port;
               window.removeEventListener('message', onWindowMessage);
+              boundOnMessage = null;
               for (const p of pendingPorts) {
                 if (p !== activePort) {
                   try {
@@ -752,35 +1284,41 @@ export function createCrunchyrollController({
 
     // Temporary window listener for fallback and late main-world ready;
     // removed immediately once MessagePort handshake-ack arrives.
+    boundOnMessage = onWindowMessage;
     window.addEventListener('message', onWindowMessage);
     sendHandshake();
 
     let lastHref = window.location.href;
-    const checkUrl = () => {
+    boundCheckUrl = () => {
       if (window.location.href !== lastHref) {
         lastHref = window.location.href;
+        cancelStaleEvaluationForCurrentUrl();
         const epId = getWatchEpisodeId();
         if (epId !== evaluatedSafeEpisodeId) evaluatedSafeEpisodeId = null;
         scheduleEvaluation(180);
       }
     };
 
-    window.addEventListener('popstate', checkUrl);
-    window.addEventListener('fullscreenchange', () => {
+    boundOnFullscreen = () => {
       if (document.fullscreenElement) removeBadge();
       else scheduleEvaluation(100, true);
-    });
-    setInterval(checkUrl, 500);
+    };
+
+    window.addEventListener('popstate', boundCheckUrl);
+    window.addEventListener('fullscreenchange', boundOnFullscreen);
+    urlCheckInterval = setInterval(boundCheckUrl, 500);
 
     const startObserver = () => {
       if (!document.documentElement) return;
-      const obs = new MutationObserver(() => {
-        const epId = getWatchEpisodeId();
-        if (epId && epId !== evaluatedSafeEpisodeId) {
-          scheduleEvaluation(350);
-        }
-      });
-      obs.observe(document.documentElement, { childList: true, subtree: true });
+      if (typeof MutationObserver !== 'undefined') {
+        mutationObserver = new MutationObserver(() => {
+          const epId = getWatchEpisodeId();
+          if (epId && epId !== evaluatedSafeEpisodeId) {
+            scheduleEvaluation(350);
+          }
+        });
+        mutationObserver.observe(document.documentElement, { childList: true, subtree: true });
+      }
       scheduleEvaluation(200);
     };
 
@@ -791,12 +1329,65 @@ export function createCrunchyrollController({
     }
   }
 
+  function stop() {
+    if (debounceTimer) {
+      clearTimeout(debounceTimer);
+      debounceTimer = null;
+    }
+    if (urlCheckInterval) {
+      clearInterval(urlCheckInterval);
+      urlCheckInterval = null;
+    }
+    if (mutationObserver) {
+      try {
+        mutationObserver.disconnect();
+      } catch (_) {}
+      mutationObserver = null;
+    }
+    if (activePort) {
+      try {
+        activePort.onmessage = null;
+        activePort.close();
+      } catch (_) {}
+      activePort = null;
+    }
+    for (const p of pendingPorts) {
+      try {
+        p.onmessage = null;
+        p.close();
+      } catch (_) {}
+    }
+    pendingPorts.length = 0;
+    portConnected = false;
+    if (boundOnMessage && typeof window.removeEventListener === 'function') {
+      window.removeEventListener('message', boundOnMessage);
+      boundOnMessage = null;
+    }
+    if (boundCheckUrl && typeof window.removeEventListener === 'function') {
+      window.removeEventListener('popstate', boundCheckUrl);
+      boundCheckUrl = null;
+    }
+    if (boundOnFullscreen && typeof window.removeEventListener === 'function') {
+      window.removeEventListener('fullscreenchange', boundOnFullscreen);
+      boundOnFullscreen = null;
+    }
+    abortActiveEvaluation();
+  }
+
   return {
     start,
+    stop,
+    evaluate: (force = false) => evaluateCurrentPage(force),
     reevaluate: () => {
       evaluatedSafeEpisodeId = null;
       scheduleEvaluation(50, true);
     },
     getStatus: () => ({ ...currentStatus }),
+    getCacheStats: () => ({
+      episodeMetaSize: episodeMetaCache.size,
+      seriesSeasonsSize: seriesSeasonsCache.size,
+      seasonEpisodesSize: seasonEpisodesCache.size,
+      inFlightSeasonsSize: inFlightSeasons.size,
+    }),
   };
 }
