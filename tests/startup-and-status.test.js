@@ -417,7 +417,7 @@ test('popup short-circuits non-CR tabs, lazy-populates datalist on focus, and av
         local: {
           async get(key) {
             calls.storageGet.push(key);
-            if (key === 'afs_cache_index_v1') {
+            if (key === 'afs_cache_index_v1' || key === null) {
               return {
                 afs_cache_index_v1: {
                   value: {

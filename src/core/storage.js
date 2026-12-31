@@ -33,6 +33,15 @@ export function createExtensionStorage(chromeApi) {
         await area.remove(key);
       } catch (_) {}
     },
+    async clearPrefix(prefix) {
+      try {
+        const all = await area.get(null);
+        const keys = Object.keys(all || {}).filter((k) => k.startsWith(prefix));
+        if (keys.length > 0) {
+          await area.remove(keys);
+        }
+      } catch (_) {}
+    },
   };
 }
 
@@ -74,11 +83,35 @@ export function createUserscriptStorage() {
         localStorage.removeItem(key);
       } catch (_) {}
     },
+    async clearPrefix(prefix) {
+      try {
+        if (typeof GM_listValues === 'function' && typeof GM_deleteValue === 'function') {
+          const keys = GM_listValues();
+          if (Array.isArray(keys)) {
+            for (const k of keys) {
+              if (typeof k === 'string' && k.startsWith(prefix)) {
+                GM_deleteValue(k);
+              }
+            }
+            return;
+          }
+        }
+      } catch (_) {}
+      try {
+        const toRemove = [];
+        for (let i = 0; i < localStorage.length; i++) {
+          const k = localStorage.key(i);
+          if (k && k.startsWith(prefix)) toRemove.push(k);
+        }
+        for (const k of toRemove) localStorage.removeItem(k);
+      } catch (_) {}
+    },
   };
 }
 
-export async function loadSettings(storage) {
-  const saved = await storage.get(SETTINGS_STORAGE_KEY, null);
+const settingsMemoryCache = new WeakMap();
+
+function normalizeSettings(saved) {
   if (!saved || typeof saved !== 'object') {
     return {
       ...DEFAULT_SETTINGS,
@@ -94,8 +127,41 @@ export async function loadSettings(storage) {
   };
 }
 
+function cloneSettings(settings) {
+  return {
+    ...settings,
+    disabledSeries: { ...(settings.disabledSeries || {}) },
+    manualOverrides: { ...(settings.manualOverrides || {}) },
+  };
+}
+
+export function invalidateSettingsCache(storage, nextRawSettings) {
+  if (!storage || typeof storage !== 'object') return;
+  if (nextRawSettings !== undefined) {
+    settingsMemoryCache.set(storage, normalizeSettings(nextRawSettings));
+  } else {
+    settingsMemoryCache.delete(storage);
+  }
+}
+
+export async function loadSettings(storage) {
+  if (storage && typeof storage === 'object' && settingsMemoryCache.has(storage)) {
+    return cloneSettings(settingsMemoryCache.get(storage));
+  }
+  const saved = await storage.get(SETTINGS_STORAGE_KEY, null);
+  const normalized = normalizeSettings(saved);
+  if (storage && typeof storage === 'object') {
+    settingsMemoryCache.set(storage, normalized);
+  }
+  return cloneSettings(normalized);
+}
+
 export async function saveSettings(storage, settings) {
-  await storage.set(SETTINGS_STORAGE_KEY, settings);
+  const normalized = normalizeSettings(settings);
+  if (storage && typeof storage === 'object') {
+    settingsMemoryCache.set(storage, normalized);
+  }
+  await storage.set(SETTINGS_STORAGE_KEY, normalized);
 }
 
 export function readSessionJson(key, fallback = null) {

@@ -158,8 +158,22 @@ function initPopup() {
     if (datalistLoading) return datalistLoading;
     datalistLoading = (async () => {
       try {
-        const cached = await extApi.storage.local.get(CACHE_INDEX_KEY);
-        const indexShows = cached?.[CACHE_INDEX_KEY]?.value?.shows || {};
+        let indexShows = null;
+        try {
+          const bgRes = await extApi.runtime.sendMessage({
+            type: 'AFS_CACHE_GET',
+            key: CACHE_INDEX_KEY,
+          });
+          if (bgRes && bgRes.ok && bgRes.value?.value?.shows) {
+            indexShows = bgRes.value.value.shows;
+          }
+        } catch (_) {}
+
+        if (!indexShows) {
+          const cached = await extApi.storage.local.get(CACHE_INDEX_KEY);
+          indexShows = cached?.[CACHE_INDEX_KEY]?.value?.shows || {};
+        }
+
         const slugs = Object.keys(indexShows).sort();
         const frag = document.createDocumentFragment();
         for (const slug of slugs) {
@@ -278,7 +292,16 @@ function initPopup() {
       } catch (_) {}
     }
     if (!handledByTab) {
-      await extApi.storage.local.remove(['afs_cache_index_v1', 'afs_cache_mappings_v1']);
+      try {
+        await extApi.runtime.sendMessage({ type: 'AFS_CACHE_CLEAR' });
+      } catch (_) {}
+      try {
+        const all = await extApi.storage.local.get(null);
+        const legacyKeys = Object.keys(all || {}).filter((k) => k.startsWith('afs_cache_'));
+        if (legacyKeys.length > 0) {
+          await extApi.storage.local.remove(legacyKeys);
+        }
+      } catch (_) {}
     }
     setFeedback('Filler cache cleared & refreshing');
   });
