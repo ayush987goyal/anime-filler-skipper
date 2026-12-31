@@ -105,7 +105,18 @@ export function isStatusSemanticallyEqual(a, b) {
   return true;
 }
 
-export function createCrunchyrollController({ storage, dataClient, onStatusChange = null }) {
+export function createCrunchyrollController({
+  storage,
+  dataClient,
+  onStatusChange = null,
+  fetchImpl = null,
+}) {
+  const doFetch =
+    typeof fetchImpl === 'function'
+      ? fetchImpl
+      : typeof window !== 'undefined' && typeof window.fetch === 'function'
+        ? window.fetch.bind(window)
+        : (...args) => fetch(...args);
   let capturedAuthHeader = null;
   const episodeMetaCache = new Map(); // episodeId -> normalized episode
   const seriesSeasonsCache = new Map(); // `${seriesId}|${audioLocale}` -> orderedSeasons[]
@@ -161,7 +172,13 @@ export function createCrunchyrollController({ storage, dataClient, onStatusChang
 
   function ingestCmsPayload(payload) {
     if (!payload || typeof payload !== 'object') return;
-    const items = Array.isArray(payload.data) ? payload.data : payload.data ? [payload.data] : [];
+    const items = Array.isArray(payload)
+      ? payload
+      : Array.isArray(payload.data)
+        ? payload.data
+        : payload.data
+          ? [payload.data]
+          : [];
     for (const item of items) {
       if (item && (item.type === 'episode' || item.episode_metadata || item.episode_number !== undefined)) {
         const norm = normalizeCmsEpisode(item);
@@ -178,7 +195,7 @@ export function createCrunchyrollController({ storage, dataClient, onStatusChang
     const url = pathWithQuery.startsWith('http')
       ? pathWithQuery
       : `${window.location.origin}${pathWithQuery}${sep}locale=en-US`;
-    const res = await fetch(url, {
+    const res = await doFetch(url, {
       credentials: 'include',
       headers: {
         Authorization: capturedAuthHeader,
@@ -650,10 +667,11 @@ export function createCrunchyrollController({ storage, dataClient, onStatusChang
   }
 
   function start() {
-    // Listen to passive MAIN-world messages
-    window.addEventListener('message', (event) => {
-      if (event.origin !== window.location.origin) return;
-      const msg = event.data;
+    let activePort = null;
+    const pendingPorts = [];
+    let portConnected = false;
+
+    function handleMainMessage(msg) {
       if (!msg || msg.source !== 'afs-cr-main') return;
 
       if (msg.type === 'auth' && msg.token) {
@@ -669,12 +687,73 @@ export function createCrunchyrollController({ storage, dataClient, onStatusChang
         if (epId !== evaluatedSafeEpisodeId) evaluatedSafeEpisodeId = null;
         scheduleEvaluation(180);
       }
-    });
+    }
 
-    // Request replay of any auth/CMS messages captured before content script loaded
-    try {
-      window.postMessage({ source: 'afs-cr-isolated', type: 'handshake' }, window.location.origin);
-    } catch (_) {}
+    function sendHandshake() {
+      try {
+        if (typeof MessageChannel === 'function') {
+          const channel = new MessageChannel();
+          const port = channel.port1;
+          pendingPorts.push(port);
+          port.onmessage = (event) => {
+            const msg = event.data;
+            if (!msg || msg.source !== 'afs-cr-main') return;
+            if (msg.type === 'handshake-ack') {
+              if (portConnected) {
+                try {
+                  port.close();
+                } catch (_) {}
+                return;
+              }
+              portConnected = true;
+              activePort = port;
+              window.removeEventListener('message', onWindowMessage);
+              for (const p of pendingPorts) {
+                if (p !== activePort) {
+                  try {
+                    p.onmessage = null;
+                    p.close();
+                  } catch (_) {}
+                }
+              }
+              pendingPorts.length = 0;
+              return;
+            }
+            handleMainMessage(msg);
+          };
+          window.postMessage(
+            { source: 'afs-cr-isolated', type: 'handshake' },
+            window.location.origin,
+            [channel.port2]
+          );
+          return;
+        }
+      } catch (_) {
+        // Fall through to legacy window.postMessage handshake if MessageChannel is unavailable
+      }
+      try {
+        window.postMessage({ source: 'afs-cr-isolated', type: 'handshake' }, window.location.origin);
+      } catch (_) {}
+    }
+
+    function onWindowMessage(event) {
+      if (event.origin !== window.location.origin) return;
+      if (event.source && event.source !== window) return;
+      const msg = event.data;
+      if (!msg || msg.source !== 'afs-cr-main') return;
+      if (msg.type === 'ready') {
+        if (!portConnected && pendingPorts.length < 3) {
+          sendHandshake();
+        }
+        return;
+      }
+      handleMainMessage(msg);
+    }
+
+    // Temporary window listener for fallback and late main-world ready;
+    // removed immediately once MessagePort handshake-ack arrives.
+    window.addEventListener('message', onWindowMessage);
+    sendHandshake();
 
     let lastHref = window.location.href;
     const checkUrl = () => {
