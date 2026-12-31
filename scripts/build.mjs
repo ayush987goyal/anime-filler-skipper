@@ -119,6 +119,9 @@ function buildUserscript() {
   // In Tampermonkey, run the passive main-world hook on `unsafeWindow` (page window)
   const mainWorldPrefix = `  // --- Inline Crunchyroll passive fetch/route hook on page window ---\n  (function (window) {\n${mainWorldRaw}\n  })(typeof unsafeWindow !== 'undefined' ? unsafeWindow : window);`;
 
+  const releaseScriptUrl =
+    'https://github.com/ayush987goyal/anime-filler-skipper/releases/latest/download/anime-filler-skipper.user.js';
+
   const banner = `// ==UserScript==
 // @name         Anime Filler Skipper (Crunchyroll)
 // @namespace    https://github.com/ayush987goyal/anime-filler-skipper
@@ -126,6 +129,10 @@ function buildUserscript() {
 // @description  Automatically skip pure anime filler episodes on Crunchyroll in 1 hop (keeps Manga Canon & Mixed episodes), with Watch Anyway toast and status badges.
 // @author       Ayush Goyal
 // @license      MIT
+// @homepageURL  https://github.com/ayush987goyal/anime-filler-skipper
+// @supportURL   https://github.com/ayush987goyal/anime-filler-skipper/issues
+// @downloadURL  ${releaseScriptUrl}
+// @updateURL    ${releaseScriptUrl}
 // @match        https://www.crunchyroll.com/*
 // @run-at       document-start
 // @connect      cdn.jsdelivr.net

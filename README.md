@@ -21,37 +21,24 @@ Built from one zero-dependency modular codebase targeting:
 
 ---
 
-## Installation
+## Installation (No Build Required)
 
-### 1. Build Locally (Zero Dependencies, Node 20+)
+Download the ready-to-use files directly from the [**Latest GitHub Release**](https://github.com/ayush987goyal/anime-filler-skipper/releases/latest):
 
-```bash
-git clone https://github.com/ayush987goyal/anime-filler-skipper.git
-cd anime-filler-skipper
-npm run build
-```
-
-This generates:
-- `dist/chrome/` — Chrome / Brave / Edge unpacked MV3 extension
-- `dist/firefox/` — Firefox unpacked MV3 extension
-- `dist/anime-filler-skipper.user.js` — Tampermonkey / Violentmonkey userscript
-
-*(You can also download the pre-built `anime-filler-skipper-dist` artifact from the latest successful **CI** workflow run in the Actions tab.)*
-
-### 2. Load in Chrome / Brave / Edge
-1. Open `chrome://extensions/`
-2. Enable **Developer mode** (top right)
-3. Click **Load unpacked** and select `dist/chrome/`
+### Chrome / Brave / Edge (MV3 Extension)
+1. Download [**`anime-filler-skipper-chrome.zip`**](https://github.com/ayush987goyal/anime-filler-skipper/releases/latest/download/anime-filler-skipper-chrome.zip) and unzip it into a folder.
+2. Open `chrome://extensions/` and enable **Developer mode** (top right).
+3. Click **Load unpacked** and select the unzipped folder.
 4. Open any anime episode on Crunchyroll!
 
-### 3. Load in Firefox
-1. Open `about:debugging#/runtime/this-firefox`
-2. Click **Load Temporary Add-on…** and select `dist/firefox/manifest.json`
-*(Note: temporary add-ons reset on Firefox restart unless self-signed as an unlisted add-on via AMO.)*
+### Firefox (MV3 Extension, Firefox 128+)
+1. Download [**`anime-filler-skipper-firefox.zip`**](https://github.com/ayush987goyal/anime-filler-skipper/releases/latest/download/anime-filler-skipper-firefox.zip) and unzip it.
+2. Open `about:debugging#/runtime/this-firefox` → **Load Temporary Add-on…** → select `manifest.json` from the unzipped folder.
+*(Temporary add-ons reset when Firefox restarts unless self-signed as an unlisted add-on on AMO.)*
 
-### 4. Install as a Tampermonkey Userscript
-1. Open Tampermonkey → **Create a new script…**
-2. Paste the contents of `dist/anime-filler-skipper.user.js` and save.
+### Tampermonkey / Violentmonkey (1-Click Userscript)
+1. With Tampermonkey or Violentmonkey installed, click [**`anime-filler-skipper.user.js`**](https://github.com/ayush987goyal/anime-filler-skipper/releases/latest/download/anime-filler-skipper.user.js).
+2. Click **Install** — Tampermonkey will automatically check GitHub Releases for future updates.
 
 ---
 
