@@ -19,7 +19,11 @@ import {
   isSeriesAutoSkipEnabled,
   shouldSkipType,
 } from '../../core/filler-engine.js';
-import { resolveAbsoluteEpisode, resolveAflSlug } from '../../core/episode-matcher.js';
+import {
+  findTargetEpisodeInSeasons,
+  resolveAbsoluteEpisode,
+  resolveAflSlug,
+} from '../../core/episode-matcher.js';
 import {
   SESSION_CHAIN_KEY,
   SESSION_TOAST_KEY,
@@ -273,32 +277,6 @@ export function createCrunchyrollController({ storage, dataClient, onStatusChang
       seriesSeasonsCache.set(cacheKey, orderedSeasons);
     }
     return orderedSeasons;
-  }
-
-  /**
-   * Build a map of absoluteEpisodeNumber -> Crunchyroll episode object for 1-hop jumping.
-   */
-  function findTargetEpisodeInSeasons(orderedSeasons, currentMeta, targetAbsoluteEp, showDetails) {
-    // Pass 1: direct match by episodeNumber when numbering is continuous
-    for (const season of orderedSeasons) {
-      for (const ep of season.episodes) {
-        if (ep.episodeNumber === targetAbsoluteEp) {
-          // Verify if this season uses reset numbering: only direct-match when continuous or season 1
-          const res = resolveAbsoluteEpisode({ currentMeta: ep, orderedSeasons, showDetails });
-          if (res.epNum === targetAbsoluteEp) return ep;
-        }
-      }
-    }
-
-    // Pass 2: walk every episode across seasons using resolveAbsoluteEpisode (handles S2 E1 resets!)
-    for (const season of orderedSeasons) {
-      for (const ep of season.episodes) {
-        const res = resolveAbsoluteEpisode({ currentMeta: ep, orderedSeasons, showDetails });
-        if (res.epNum === targetAbsoluteEp) return ep;
-      }
-    }
-
-    return null;
   }
 
   function getDomSignature() {
@@ -617,7 +595,11 @@ export function createCrunchyrollController({ storage, dataClient, onStatusChang
 
       // 1-hop instant CMS jump directly to the next canon/mixed episode!
       if (block.nextWatchableEp && orderedSeasons.length > 0) {
-        const target = findTargetEpisodeInSeasons(orderedSeasons, meta, block.nextWatchableEp, showDetails);
+        const target = findTargetEpisodeInSeasons({
+          orderedSeasons,
+          targetAbsoluteEp: block.nextWatchableEp,
+          showDetails,
+        });
         if (target && target.id && target.id !== episodeId) {
           writeSessionJson(SESSION_CHAIN_KEY, null);
           writeSessionJson(SESSION_TOAST_KEY, {

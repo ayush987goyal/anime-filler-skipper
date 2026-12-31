@@ -29,6 +29,9 @@ jobs:
           npm run build
           npm test
 
+      - name: Lint Firefox add-on with Mozilla addons-linter
+        run: npx --yes addons-linter dist/firefox --warnings-as-errors
+
       - name: Package Chrome & Firefox release zips
         run: |
           mkdir -p release-assets
