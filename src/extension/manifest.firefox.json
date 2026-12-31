@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Anime Filler Skipper",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Automatically skip pure anime filler on Crunchyroll in one hop (keeps Manga Canon & Mixed), with Watch Anyway controls.",
   "homepage_url": "https://github.com/ayush987goyal/anime-filler-skipper",
   "browser_specific_settings": {
